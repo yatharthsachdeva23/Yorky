@@ -126,6 +126,7 @@ CRITICAL: Do NOT write custom scripts or patch files. Do NOT use conversational 
 3. **No `COALESCE` shortcuts**: If data is missing from YouTube Studio, verify whether Studio actually exposes it. Never bandage queries with `COALESCE(%(field)s, existing)` to mask extraction failures.
 4. **Always use relative paths**: `data/payload_short{short_id}.json`. Never use `/c/` or absolute Windows paths that create phantom directories.
 5. **No unhandled conversational turns**: Subagents must call tools; conversational text without a tool call aborts the delegation.
+6. **Strict Profile Isolation**: Never execute naked `chrome.exe` commands or interact with the user's default Chrome profile. All browser interactions are strictly confined to CDP port 9222 (Profile 8).
 
 ---
 

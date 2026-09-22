@@ -9,11 +9,8 @@ echo ========================================================
 :: 1. Rapidly check if Chrome CDP is already actively listening
 C:\Windows\System32\curl.exe -s --connect-timeout 1 http://127.0.0.1:9222/json/version >nul 2>&1
 if %errorlevel% equ 0 (
-    echo [*] Chrome CDP is ALREADY running and responding on port 9222!
-    echo [*] Bringing up YouTube Studio...
-    powershell -NoProfile -ExecutionPolicy Bypass -Command "Start-Process 'C:\Program Files\Google\Chrome\Application\chrome.exe' -ArgumentList 'https://studio.youtube.com'" >nul 2>&1
-    echo [+] YouTube Studio ready: https://studio.youtube.com
-    ping 127.0.0.1 -n 3 >nul 2>&1
+    echo [*] Chrome CDP is ALREADY running and responding on port 9222 [Profile 8]
+    echo [+] Safe and ready. No new browser process needed.
     exit /b 0
 )
 
