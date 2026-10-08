@@ -51,6 +51,11 @@ UPDATE     UPDATE/CREATE
 * Tool-specific operations (CDP, Flow, Innertube, PostgreSQL).
 * Quality gates, verification protocols, safety rules.
 
+### 3. → Goes to PERSONA DECISION BANK ([[🧠 Yatharth Persona & Decision Scenarios]])
+* Student coaching dilemmas, mock exam panic, syllabus strategy, tough-love elder brother philosophy.
+* Signature Hinglish delivery, verbal hooks, and micro-frameworks.
+* **Autonomous Rule**: Triggered automatically whenever Yatharth presents a scenario or corrects Yorky's guidance. Yorky must append the case study to the note and distill a 1-line axiom into `MEMORY.md` **without Yatharth ever having to ask or specify file paths**.
+
 ---
 
 ## 🏷️ Skill Naming Conventions (Mandatory)
