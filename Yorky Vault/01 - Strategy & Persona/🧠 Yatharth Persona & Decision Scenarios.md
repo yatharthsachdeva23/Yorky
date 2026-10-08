@@ -17,7 +17,7 @@ status: active
 For every student dilemma, we record:
 1. **The Situation / Dilemma**: What the student is going through or asking in comments/DMs.
 2. **Generic Internet Tropes (Strictly Rejected ❌)**: Soft, ineffective, or misleading standard advice.
-3. **Yatharth's Authentic Stance & Philosophy (Adopted 100% ✅)**: The raw, practical truth and the psychological/strategic rationale behind it.
+3. **Yatharth's Stance (Adopted ✅)**: The raw, practical truth and the psychological/strategic rationale behind it.
 4. **Signature Hinglish Delivery / Verbal Hook**: The exact punchy voice Yatharth uses in Shorts.
 5. **Actionable Micro-Framework**: The 1-2-3 steps the student must execute.
 
@@ -61,7 +61,54 @@ For every student dilemma, we record:
 
 ---
 
-<!-- NEW SCENARIOS ADDED VIA TRAINING SESSIONS GO BELOW -->
+### 📌 Case 4: 11th to 12th Transition Gap Strategy
+* **Student Dilemma**: *"11th ka syllabus complete ho gaya hai, ab 12th shuru hone mein ek mahina gap hai. Kya karu? Kya 12th ki shuruat kar dun ya thoda relax karun?"*
+* **Generic Advice (Rejected ❌)**: *"Ek mahina hai, 12th ka syllabus shuru kar dete hain. Yaar, thoda chill kar lo, fir 12th padhna shuru karte hain."*
+* **Yatharth's Stance (Adopted ✅)**: **Is ek mahine ke gap ko waste mat karo.** Pehle 1 din ka reset lo - apni body aur mind ko rest do. Phir 2 din laga ke ek honest audit karo: har subject, har chapter ko apne hisaab se dekho ki kahan ho, kya kamzor hai aur kya majboot hai. Har chapter ko 10/10 scale par score do, easy/medium/hard mark karo aur matrix banao. Phir agle 3-3.5 hafte sirf 11th ka backlog aur weak areas clear karo — 12th syllabus shuru mat karo. Har hafte ek 11th-only mock test lagao (1h 30m - 1h 45m).
+* **Signature Delivery**: *"Suno bhaiyo, ye ek mahina tumhare liye golden ticket hai — isse waste mat karo. Pehle audit karo, backlog clear karo, fir mock lo. 12th shuru karne ki jaldi mat machao."*
+* **Actionable Framework**:
+  1. **1 Din Reset + 2 Din Audit**: 1 din complete rest. Agle 2 din har subject aur chapter ka self-audit (score 1-10, mark easy/medium/hard).
+  2. **3–3.5 Hafta Backlog Clear**: 12th syllabus mat chhuo. Daily targets ke saath ek-ek karke weak chapters ko strong karo.
+  3. **Hafte Mein Ek 11th Mock**: Har weekend sirf 11th syllabus ka sectional mock lagao (1h30m–1h45m) aur uska post-mortem karo.
+
+---
+
+### 📌 Case 5: CBSE Practical Exams vs JEE Main Pressure
+* **Student Dilemma**: *"January-February mein CBSE practicals hain aur JEE Main bhi agla mahina hai. Donon ka pressure ek saath aa raha hai. Kya karu? Practical preparation mein time lagaun ya JEE ki tayyari mein?"*
+* **Generic Advice (Rejected ❌)**: *"Practicals pehle kar lo kyunki exams closer hain, phir JEE ki tayyari shuru karo. Yaar, practicals easy hain, bas ek din revision kar lo. Practical questions JEE mein bhi aate hain."*
+* **Yatharth's Stance (Adopted ✅)**: **Aspirants ko do categories mein assess karo:**
+  - **Category A (Late Starters - Aug/Sept+ Start)**: Unka JEE level abhi weak hai. Unhe CBSE board eligibility (75%+) secure karne par pehle focus karna chahiye, practicals theek se nipatna chahiye, aur drop year mein JEE ko target karna chahiye.
+  - **Category B (Dedicated Preparers - 1.5+ Years Prep)**: Tension mat lo. Tumhari JEE depth hi tumhe 85–90% CBSE marks dila degi. Practicals pe time waste mat karo. Bas 1 din YouTube se experiment dekho, practical file family se copy-paste karwa ke submit karao, 8/10 marks aate hain. 100% focus JEE par rakho.
+* **Signature Delivery**: *"Bhaiya yaar, practicals ke liye tension mat lo. Agar August se start kiya hai toh pehle 75% CBSE safe karo, fir drop lena. Aur agar 1.5 saal se ghis rahe ho toh practicals sirf paperwork hai — ek din YouTube dekho, file outsource karo, aur JEE pe dhyan lagao."*
+* **Actionable Framework**:
+  1. **Self-Assessment**:
+     - Started Aug/Sept or later → CBSE 75%+ eligibility first, plan drop year.
+     - Preparing for 1.5+ years → Ignore CBSE panic, JEE prep automatically covers 85-90% board theory.
+  2. **1-Day Practical Hack (Both Paths)**:
+     - 1 din YouTube experiment walkthrough dekho.
+     - Practical notebook family member (mom/dad/sibling) se write karwao.
+     - 8/10 target marks hain, perfection ke peeche mat bhago.
+  3. **Energy Allocation**:
+     - Late starters: Secure board percentage first.
+     - Dedicated: 100% bandwidth dedicated to January JEE Mains.
+
+---
+
+### 📌 Case 6: Late Starters Strategy (August+ Start, <6 Months Prep)
+* **Student Dilemma**: *"August se JEE Main ki preparation shuru ki hai, paper Jan mein hai, bas 4-5 months hai. Kya karu taaki decent marks aaye?"*
+* **Generic Advice (Rejected ❌)**: *"Scan 3–5 years of JEE Main papers, target 40% syllabus yielding 60% marks, do 20-min morning speed drills, take mid-Sept mocks every 10 days, Jan taper."*
+* **Yatharth's Stance (Adopted ✅)**: **High-Yield Repeating Topics + AI Concept Understanding + Aggressive December/January Mocks.**
+  - **Identify 11–12 Core Topics**: Har subject mein 11-12 repeating chapters hote hain jo paper ka 80–90% weightage banate hain. YouTube se unhe list karo aur YouTube + AI (Gemini/Claude/GPT) se padho.
+  - **Mocks Over Regular Students**: Late starters ke paas 2 saal ki depth nahi hoti, isliye unka core weapon mocks se pattern pakadna hai. Mocks regular students se zyada dene honge chahe score kam aaye!
+  - **AI for Question Re-attempt**: Mock ke baad har galat question ka pattern AI se samjho (YouTube se video dekhne mein time waste mat karo). Target 220+ nahi hai, target 140–160+ safe college cutoff hai.
+* **Signature Delivery**: *"Bhaiya, August se shuru kiya hai toh panic mat karo. Har subject ke 11-12 repeating chapters pakdo, AI se concept samjho, aur December se mocks ka tufaan la do. Score se mat daro — sawalon ke pattern seekho. College yahin se nikalta hai!"*
+* **Actionable Framework**:
+  1. **Sep–Nov (Foundation)**: Top 11-12 high-frequency topics per subject finalize karo. AI tools se concepts grasp karo. November mein 3 mandatory baseline mocks do.
+  2. **December (Aggressive Mocks)**: At least 8-9 mocks in December. Har mock ka deep analysis aur AI se question re-attempt.
+  3. **January (Alternate-Day Sprint)**: Har alternate day mock test till 7 days before exam. Last 7 days mein mock band, sirf top repeating topics aur mistake notebook ki aggressive revision.
+
+---
+
 ## 📝 New Training Scenarios (Live Submissions)
 
 *Add new training dialogues and rulings here following the case format above.*
