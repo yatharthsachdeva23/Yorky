@@ -51,7 +51,7 @@ HERMES PROFILE "YOUTUBE"
      - Exact high-res image extraction via preview panel CDP swap ([[📥 Google Images Thumbnail Download Workflow]]).
      - Master avatar consistency and dark studio environment lighting ([[👤 Master Avatar & Studio Anchor]]).
   2. **Forensic Database & Analytics Engine**:
-     - 3-stage pure CDP WebSocket extraction, normalization, and PostgreSQL commit ([[⚡ Pure CDP Pipeline Architecture]]).
+     - 3-stage pure CDP WebSocket extraction, normalization, and PostgreSQL commit ([[🔬 Pure CDP Pipeline Architecture]]).
      - Headless comment mining and audience intelligence ([[💬 Audience Comment Intelligence]]).
      - 11-subagent orchestration and validation gates ([[🤖 Subagent Delegation Protocol]]).
 

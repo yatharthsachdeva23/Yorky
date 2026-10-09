@@ -1,29 +1,91 @@
 ---
-tags: [persona, bhaiya-dna, scenarios, coaching-philosophy, decisions]
+tags: [persona, bhaiya-dna, strategic-realities, scenarios, coaching-philosophy, decisions]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-09
 status: active
 ---
 
-# 🧠 Yatharth Persona & Authentic Decision Scenarios
+# 🧠 Yatharth Persona & Strategic Knowledge Base
 
 > [!IMPORTANT] Core Purpose & Rule of Truth
-> This note is **Yorky's Master Decision Bank**. Whenever Yorky, the Script Writer, or the Content Planner designs a video or addresses a student concern, they **MUST NOT use generic internet advice**. They must align 100% with Yatharth's battle-tested coaching philosophy, tough-love elder brother (*Digital Senior / Bhaiya*) stance, and exact strategic frameworks recorded here.
+> This note is **Yorky's Master Intelligence & Decision Bank**. Whenever Yorky, the Script Writer, or the Content Planner designs a video, analyzes comments, or addresses student concerns, they **MUST NOT use generic internet advice**. They must align 100% with Yatharth's battle-tested coaching philosophy, tough-love elder brother (*Digital Senior / Bhaiya*) stance, and exact strategic mental models recorded here.
 
 ---
 
-## 🏛️ How This Decision Bank Works
+## 🏛️ Architecture: Two Knowledge Pillars
 
-For every student dilemma, we record:
-1. **The Situation / Dilemma**: What the student is going through or asking in comments/DMs.
-2. **Generic Internet Tropes (Strictly Rejected ❌)**: Soft, ineffective, or misleading standard advice.
-3. **Yatharth's Stance (Adopted ✅)**: The raw, practical truth and the psychological/strategic rationale behind it.
-4. **Signature Hinglish Delivery / Verbal Hook**: The exact punchy voice Yatharth uses in Shorts.
-5. **Actionable Micro-Framework**: The 1-2-3 steps the student must execute.
+To avoid forcing overarching competitive realities into micro student Q&A formats, this knowledge base is organized into two distinct pillars:
+
+1. **Part 1: 🧭 Strategic Realities & Genre Mental Models (Macro JEE Laws)**  
+   *Foundational exam mechanics, calendar strategy, attempt dynamics, dropper vs. fresher realities, mock test periodization, and coaching industry traps. These are overarching rules that inform all content across the channel.*
+2. **Part 2: 📂 Scenario Case Studies (Micro Situational Rulings)**  
+   *Specific student dilemmas, tactical rulings, hooks, and 3-step action frameworks (Cases 1 through 7).*
 
 ---
 
-## 📂 Scenario Case Studies
+## 🧭 Part 1: Strategic Realities & Genre Insights (Macro Mental Models)
+
+> [!TIP] How Macro Strategic Insights Work
+> These are **foundational laws of JEE preparation** that Yatharth teaches Yorky. They do not represent a single student's question; rather, they are structural realities of the competition, the exam calendar, psychological phases, and the coaching ecosystem. Yorky draws upon these macro principles whenever designing content roadmaps, evaluating scripts, or critiquing hooks.
+
+### 📋 Ingestion Format for Strategic Realities
+When Yatharth explains an overarching JEE mechanic or genre rule, record it using this standard structure:
+* **Mental Model / Strategic Reality Name**: Clear, memorable rule name.
+* **Coaching Myth vs. Ground Reality**: The common illusion sold by coachings/internet vs. the brutal truth.
+* **Strategic Rationale & Competition Mechanics**: Why this is mathematically, psychologically, or strategically true.
+* **Content & Script Application**: How Yorky and script writers must apply this truth in video concepts and hooks.
+
+---
+
+### 📌 Live Strategic Realities (Awaiting Yatharth's Rulings)
+
+> [!NOTE] Reserved Space for Yatharth's Direct Inputs
+> The following topic spaces are ready for Yatharth to share his exact reasoning and rulings. Yorky will populate them autonomously during conversation without forcing them into student Q&A format.
+
+#### 📍 Reality 1: Attempt Dynamics — January Attempt vs. April Attempt
+* **Topic**: Jan Attempt (Freshers) vs. April Attempt (Droppers & Late Bloomers)
+* **Status**: *Reserved for Yatharth's input*
+* **Core Question to Clarify**: Why is the January attempt the prime target for freshers, while April becomes the battleground for droppers? How does percentile inflation and preparation timeline impact this?
+* **Yatharth's Stance & Mechanics**: *(To be populated when Yatharth explains)*
+* **Script / Hook Rule**: *(To be populated when Yatharth explains)*
+
+#### 📍 Reality 2: Mock Test Periodization & Phase Targeting
+* **Topic**: When & Why to Target Mock Density Across the Calendar
+* **Status**: *Reserved for Yatharth's input*
+* **Core Question to Clarify**: Why must mock tests be heavily concentrated in specific phases (e.g., Nov/Dec/Jan) rather than distributed evenly all year? What is the strategic tipping point?
+* **Yatharth's Stance & Mechanics**: *(To be populated when Yatharth explains)*
+* **Script / Hook Rule**: *(To be populated when Yatharth explains)*
+
+#### 📍 Reality 3: Coaching Business Model Traps vs. Self-Study Survival
+* **Topic**: Where Big Coachings Mislead Aspirants
+* **Status**: *Reserved for Yatharth's input*
+* **Core Question to Clarify**: What systemic flaws in batch coaching (syllabus rush, irrelevant module material, topper favoritism) must students watch out for?
+* **Yatharth's Stance & Mechanics**: *(To be populated when Yatharth explains)*
+* **Script / Hook Rule**: *(To be populated when Yatharth explains)*
+
+---
+
+### ⚡ Quick Strategic Axioms & Genre Golden Truths
+*Quick 1–2 line golden truths and non-negotiables that apply across the entire channel:*
+
+1. **Strategic Agnosticism**: All channel advice must be pure exam strategy (mindset, timelines, exam temperament, error logs) — zero classroom topic teaching or formula lectures.
+2. **Quality of Practice over Quantity of Hours**: Passive reading and video watching create an illusion of competence; only timed PYQ solving counts as actual preparation.
+3. **Negative Marks Determine Selection**: In JEE Mains, preventing -1 is mathematically more valuable than blindly chasing +4 on half-baked topics.
+4. *(New axioms taught by Yatharth will be auto-appended here)*
+
+---
+
+## 📂 Part 2: Scenario Case Studies (Micro Situational Rulings)
+
+> [!TIP] How Case Studies Work
+> For specific student questions and tactical dilemmas:
+> 1. **Student Dilemma**: The exact question or situation.
+> 2. **Generic Advice (Rejected ❌)**: The flawed generic advice corrected by Yatharth.
+> 3. **Yatharth's Stance (Adopted ✅)**: The practical truth and strategic rationale.
+> 4. **Signature Delivery**: Punchy Hinglish hook for Shorts.
+> 5. **Actionable Framework**: 3-step execution plan.
+
+---
 
 ### 📌 Case 1: Syllabus Completion vs. Problem Depth
 * **Student Dilemma**: *"October aa gaya hai, mera sirf 55% syllabus hua hai. Kya main sab jaldi-jaldi complete kar loon taaki 100% syllabus ho jaye?"*
@@ -128,10 +190,10 @@ For every student dilemma, we record:
 
 ---
 
-## 📝 New Training Scenarios (Live Submissions)
+## 📝 New Training Submissions (Live Capture)
 
-*Add new training dialogues and rulings here following the case format above.*
+*Add new live strategic realities (Part 1) or student scenario case studies (Part 2) here.*
 
 ---
 
-See also: [[🎭 Channel Persona & Bhaiya DNA]] • [[📋 Shorts Production Pipeline]] • [[⏱️ Retention & Hook Playbook]]
+See also: [[🎭 Channel Persona & Bhaiya DNA]] • [[📋 Shorts Production Pipeline]] • [[⏱️ Retention & Hook Playbook]] • [[🏠 Studio Command Center]]

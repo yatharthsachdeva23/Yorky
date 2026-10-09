@@ -38,4 +38,4 @@ created: 2026-09-20
 * **The Reality Check Interrupt**:  
   *"Generic advice bhool jao..."* / *"Hard truth suno..."*
 
-See also: [[🎨 Brand Kit & Visuals]] • [[🎯 Audience - JEE Aspirants]] • [[⏱️ Retention & Hook Playbook]]
+See also: [[🧠 Yatharth Persona & Decision Scenarios]] • [[🎨 Brand Kit & Visuals]] • [[🎯 Audience - JEE Aspirants]] • [[⏱️ Retention & Hook Playbook]]
