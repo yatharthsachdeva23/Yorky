@@ -84,7 +84,7 @@ UPDATE     UPDATE/CREATE
 Whenever memory or skills evolve, Yorky must execute this complete 4-step sequence:
 1. **Create the dedicated documentation note** in the appropriate domain folder (never stop at a 1-line bullet in session history).
 2. **Update [[⚙️ Active Skills Architecture]]** so the documented list exactly matches `hermes --profile youtube skills list`.
-3. **Cross-link with wikilinks** `[[Note Name]]` from [[🏠 Studio Command Center]] and relevant domain master guides.
+3. **Cross-link with wikilinks** (`\[\[Note Title\]\]`) from [[🏠 Studio Command Center]] and relevant domain master guides.
 4. **Update timestamps** in frontmatter (`updated: YYYY-MM-DD`).
 
 ---
