@@ -28,8 +28,12 @@ To avoid forcing overarching competitive realities into micro student Q&A format
 > [!TIP] How Macro Strategic Insights Work
 > These are **foundational laws of JEE preparation** that Yatharth teaches Yorky. They do not represent a single student's question; rather, they are structural realities of the competition, the exam calendar, psychological phases, and the coaching ecosystem. Yorky draws upon these macro principles whenever designing content roadmaps, evaluating scripts, or critiquing hooks.
 
-### 📋 Ingestion Format for Strategic Realities
-When Yatharth explains an overarching JEE mechanic or genre rule, record it using this standard structure:
+### 📋 Ingestion Format & Autonomous Pattern Directive
+
+> [!IMPORTANT] Yorky Autonomous Pattern Extraction Directive
+> Whenever Yorky observes recurring advice, common rulings, or meta-principles across 2 or more case studies, Yorky **MUST automatically synthesize and record them in this section** and update `MEMORY.md` without waiting to be prompted. This ensures generalizable strategic wisdom is continuously consolidated.
+
+When Yatharth explains an overarching JEE mechanic or genre rule, or when Yorky synthesizes recurring patterns, record it using this standard structure:
 * **Mental Model / Strategic Reality Name**: Clear, memorable rule name.
 * **Coaching Myth vs. Ground Reality**: The common illusion sold by coachings/internet vs. the brutal truth.
 * **Strategic Rationale & Competition Mechanics**: Why this is mathematically, psychologically, or strategically true.
@@ -37,7 +41,41 @@ When Yatharth explains an overarching JEE mechanic or genre rule, record it usin
 
 ---
 
-### 📌 Live Strategic Realities (Awaiting Yatharth's Rulings)
+### 🧬 Synthesized Meta-Patterns & Foundational Laws (Extracted from Case Studies)
+
+#### 📍 Meta-Pattern 1: The 7-Day Pre-Exam Mock Freeze & Taper Law
+* **Source Cases**: [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 6: Late Starters Strategy (August+ Start, <6 Months Prep)|Case 6]] & [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 7: Normal Preparer Strategy (May Start, 8-9 Months Prep)|Case 7]]
+* **Coaching Myth vs. Ground Reality**: Coaching institutes and panicking students keep writing full-length mocks until the day before the exam. Ground reality: Mocks test conditioning; they cannot teach last-minute content. Testing right before the exam exhausts the nervous system and creates confidence-destroying panic if a hard paper hits.
+* **Strategic Rationale & Competition Mechanics**: Exactly 7 days before the exam date (e.g. if the exam is on the 21st, full stop on the 14th), all mock testing is strictly HALTED. No new concepts, no score testing. The final 7 days are dedicated 100% to emotional stabilization, calm revision of the Mistake Notebook, and formula/NCERT memory consolidation.
+* **Content & Script Application**: High-retention reality-check hook: *"Agar exam se 3 din pehle mock test de rahe ho, toh tum score improve nahi kar rahe, apna rank drop kara rahe ho. 7 din pehle strictly full stop lagao!"*
+
+#### 📍 Meta-Pattern 2: Mistake Notebook Supremacy (Post-Mortem > Test Itself)
+* **Source Cases**: [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 2: Mock Test Post-Mortem & Timing|Case 2]], [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 6: Late Starters Strategy (August+ Start, <6 Months Prep)|Case 6]], & [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 7: Normal Preparer Strategy (May Start, 8-9 Months Prep)|Case 7]]
+* **Coaching Myth vs. Ground Reality**: Students boast about test volume ("Maine 35 mocks diye"). Ground reality: Writing a 3-hour test without an immediate post-mortem is 3 hours wasted, not invested. Fixing errors from previous mocks IS the real revision.
+* **Strategic Rationale & Competition Mechanics**: A mock test only diagnoses leaks; the post-mortem fixes them. Testing without logging errors repeats the same subconscious blunders in the actual exam. By the final month, the student's personal Mistake Notebook is the most high-value revision material in existence.
+* **Content & Script Application**: Signature verbal hook: *"Mock test dene se marks nahi badhte. Test ke baad jo 2 ghante tum apni mistakes ka post-mortem karte ho, selection wahan se nikalta hai."*
+
+#### 📍 Meta-Pattern 3: The 70/30 High-Yield Core Rule (Selection = Avoiding Negative Marks)
+* **Source Cases**: [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 1: Syllabus Completion vs. Problem Depth|Case 1]] & [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 6: Late Starters Strategy (August+ Start, <6 Months Prep)|Case 6]]
+* **Coaching Myth vs. Ground Reality**: "Complete 100% syllabus through one-shots to maximize score." Ground reality: 100% rush leads to superficial knowledge, zero solving depth, and massive negative marks.
+* **Strategic Rationale & Competition Mechanics**: JEE Mains papers are disproportionately concentrated in 11–12 repeating core chapters per subject (~70% of high-yield syllabus) which account for 80–90% of scoring opportunities. In JEE Mains, preventing -1 on half-prepared topics is mathematically far superior to chasing an uncertain +4. Mastering 70% with 5-year PYQs guarantees a 99+ percentile.
+* **Content & Script Application**: Signature verbal hook: *"100% syllabus complete karne ki andhi daud tumhe drop year ki taraf le jaayegi. JEE Mains selection marks se nahi, negative marks rokne se aate hain."*
+
+#### 📍 Meta-Pattern 4: The Baseline Mock Diagnostic Shock (<50 Marks is Normal)
+* **Source Cases**: [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 6: Late Starters Strategy (August+ Start, <6 Months Prep)|Case 6]] & [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 7: Normal Preparer Strategy (May Start, 8-9 Months Prep)|Case 7]]
+* **Coaching Myth vs. Ground Reality**: Students expect decent scores from their very first full-length mocks; when they score <50 marks, they panic, assume their prep failed, and quit mocks entirely.
+* **Strategic Rationale & Competition Mechanics**: Early baseline mocks (in October/November) are meant to be diagnostic shocks to expose time traps, fatigue, and question-selection flaws—not to validate preparation level. A score of <50 marks is mathematically and psychologically normal for first-time full mock takers.
+* **Content & Script Application**: Comforting elder-brother hook: *"Pehle mock mein agar 40 marks aaye hain toh darr ke mocks chhodna mat. Ye fail hona nahi hai, ye tumhare weaknesses ka pehla honest X-ray hai."*
+
+#### 📍 Meta-Pattern 5: The NCERT Utility Boundary
+* **Source Cases**: [[🧠 Yatharth Persona & Decision Scenarios#📌 Case 3: NCERT Reading for Physics & Maths|Case 3]]
+* **Coaching Myth vs. Ground Reality**: "NCERT is the bible for all three subjects in JEE Mains."
+* **Strategic Rationale & Competition Mechanics**: Chemistry (especially Inorganic and Organic) is a direct recall domain where NCERT text is tested verbatim. Physics and Maths require rapid problem application and pattern recognition—reading textbooks creates an illusion of competence with zero problem-solving ability.
+* **Content & Script Application**: Warning hook: *"Chemistry ke alawa agar Physics aur Maths mein NCERT ki line-by-line chaat rahe ho, toh paper crack nahi, time pass kar rahe ho."*
+
+---
+
+### 📌 Live Strategic Realities (Awaiting Yatharth's Direct Rulings)
 
 > [!NOTE] Reserved Space for Yatharth's Direct Inputs
 > The following topic spaces are ready for Yatharth to share his exact reasoning and rulings. Yorky will populate them autonomously during conversation without forcing them into student Q&A format.
@@ -66,12 +104,16 @@ When Yatharth explains an overarching JEE mechanic or genre rule, record it usin
 ---
 
 ### ⚡ Quick Strategic Axioms & Genre Golden Truths
-*Quick 1–2 line golden truths and non-negotiables that apply across the entire channel:*
+*Quick 1–2 line golden truths and non-negotiables distilled across the channel:*
 
 1. **Strategic Agnosticism**: All channel advice must be pure exam strategy (mindset, timelines, exam temperament, error logs) — zero classroom topic teaching or formula lectures.
 2. **Quality of Practice over Quantity of Hours**: Passive reading and video watching create an illusion of competence; only timed PYQ solving counts as actual preparation.
 3. **Negative Marks Determine Selection**: In JEE Mains, preventing -1 is mathematically more valuable than blindly chasing +4 on half-baked topics.
-4. *(New axioms taught by Yatharth will be auto-appended here)*
+4. **The 7-Day Hard Stop**: Exactly 7 days before JEE Mains, all mock testing stops completely. No new topics; 100% focus on calmness and the Mistake Notebook.
+5. **Post-Mortem > Test Itself**: A mock test without same-day analysis is 3 hours wasted. Analysis is twice as important as the test.
+6. **The Diagnostic Normal**: Scoring <50 marks in early baseline mocks is completely normal; mocks are for finding leaks, not showing off marks.
+7. **NCERT Boundary**: Word-for-word NCERT is strictly for Chemistry. Physics and Maths require direct problem application.
+8. *(New axioms taught by Yatharth or synthesized by Yorky will be auto-appended here)*
 
 ---
 
