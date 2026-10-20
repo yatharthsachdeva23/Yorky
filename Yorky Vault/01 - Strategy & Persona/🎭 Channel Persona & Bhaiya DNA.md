@@ -16,6 +16,9 @@ created: 2026-09-20
 * **Tone**: Confident, empathetic, authoritative, zero fluff.
 * **Language**: Natural **Hinglish** code-switching (*"October shuru ho chuka hai, agle 30 seconds dhyan se sunna"*).
 * **Respect the Viewer**: Never treat JEE aspirants like casual school kids; treat them like high-performance competitive athletes.
+* **Authority Anchor**: **DTU IT 2023-2027 batch (4th year)** — lived the JEE journey, knows campus reality, JAC Delhi admission, DTU culture from inside.
+
+---
 
 ---
 
