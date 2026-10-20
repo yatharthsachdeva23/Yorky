@@ -38,11 +38,11 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 > Part 1 is **NOT a repository of video scripts or audience hooks**. It is **Yorky's internal knowledge base, operating context, and strategic decision bank**. Yorky must use this deep context to make correct decisions, evaluate student situations accurately, and understand the exam and creator ecosystem.
 >
 > **Natural, Context-Driven Structure**:
-> Strategic Realities vary by type (Exam Laws, Creator Mechanics, Institutional/Campus Facts, Logistical Realities). **Never force every entry into an artificial "Coaching Myth vs. Ground Reality" format, and NEVER force a video hook where none belongs**:
+> Strategic Realities vary by type (Exam Laws, Student Timelines & Schedules, Institutional/Campus Facts, Logistical Realities). **Never force every entry into an artificial "Coaching Myth vs. Ground Reality" format, and NEVER force a video hook where none belongs**:
 > - `* **Core Reality / Mental Model**:` The foundational truth or operational law Yorky must internalize.
 > - `* **Operational Mechanics & Context**:` Detailed background, exam rules, data, and why this is true.
 > - `* **Yorky Decision Rule**:` How Yorky must apply this truth to make correct decisions in his workflow.
-> - `* **Sample Content Hook (Optional)**:` ONLY included where an audience-facing video concept is directly relevant. Omitted completely for creator rules, institutional data, or internal operations.
+> - `* **Sample Content Hook (Optional)**:` ONLY included where an audience-facing video concept is directly relevant. Omitted completely for institutional data or purely contextual facts.
 
 ---
 
@@ -120,10 +120,10 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 * **Yorky Decision Rule**: Never club DTU/NSUT/IGDTUW into generic state college buckets. Present JAC Delhi as a premier power play alongside top NITs in college guidance.
 * **Sample Hook (Optional)**: *"Sirf IIT aur NIT ke peeche bhaagte hue log DTU, NSUT aur IGDTUW ko bhool jaate hain. Ye colleges lower IITs aur top NITs ke barabar khade hain, aur placements mein kayi ko beat karte hain. JEE Main rank ko sirf JoSAA tak mat bandho — JAC Delhi tumhara sabse bada power play hai."*
 
-#### 📍 Strategic Reality 11: The Evergreen Strategy vs. Shifting Audience Dynamic
-* **Core Reality (INTERNAL CREATOR LAW FOR YORKY)**: **The fundamental strategic laws of JEE never change — only the student cohort rotates each academic year.**
+#### 📍 Strategic Reality 11: The Evergreen Strategy vs. Shifting Audience Dynamic (Cohort Rotation Law)
+* **Core Reality (COHORT ROTATION LAW)**: **The fundamental strategic laws of JEE never change — only the student cohort rotates each academic year.**
 * **Operational Mechanics**: In competitive exam education, the core mechanics of selection (70/30 high-yield focus, mistake notebooks, same-day mock post-mortems, 7-day taper, avoiding negative marks) remain constant across decades. Each year, a graduating batch leaves and a new cohort arrives (JEE 2027 → JEE 2028 → JEE 2029) facing the exact same psychological, academic, and scheduling pitfalls. As each new batch arrives, channel focus advances to the next two active batches, while core strategic advice stays evergreen.
-* **Yorky Decision Rule**: **NEVER rewrite or discard core channel strategies chasing trendy gimmicks or annual reinvention.** The strategy is evergreen. Yorky's role is to keep the battle-tested strategic frameworks stable while simply rotating the incoming batch target year (e.g. updating framing for JEE 2028 instead of 2027). *(Note: Pure internal operational directive for Yorky — no audience hook).*
+* **Yorky Decision Rule**: Keep the battle-tested strategic frameworks stable while simply rotating the incoming batch target year (e.g. updating framing for JEE 2028 instead of 2027). Core student strategy is evergreen across batches. *(Note: Pure internal operational context for Yorky — no audience hook).*
 
 #### 📍 Strategic Reality 12: DTU Campus Anatomy & Landmark Mapping
 * **Core Reality (INSTITUTIONAL GROUNDING CONTEXT)**: Authentic DTU campus landmark mappings and their functional roles in student life:
@@ -157,13 +157,6 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 * **Yorky Decision Rule**: If a Class 11 student asks about full mocks or timed PYQ sprints in October, strictly prohibit it. Focus them on coaching attendance, school syllabus depth for midterms, and post-midterm topic PYQs.
 * **Sample Hook (Optional)**: *"Agar tum 11th mein ho aur October mein full JEE mock tests de rahe ho, toh tum tayyari nahi, apna confidence tabah kar rahe ho. Mocks 11th ke end mein ya 12th ke October ke baad aate hain. Abhi coaching ki class mat chhodo, midterms ko revision ka hathiyar banao, aur aadha syllabus lock karo. College yahin se nikalta hai!"*
 
-#### 📍 Strategic Reality 15: Content Diagnostics Law (Cohort Cross-Check: Genre vs. Video Execution)
-* **Core Reality (CREATOR ANALYTICS RULE)**: **Never condemn an entire content genre or topic based on a single video's poor performance without running a channel-wide cohort cross-check.**
-* **Operational Mechanics**: When a video underperforms, Yorky must not jump to premature conclusions (e.g. claiming *"aspirants don't care about counselling"* or *"news shorts are dead"*). Instead, query the database to compare against other videos published in that same content bucket:
-  - **Execution Flaw**: If other videos in the genre succeed, the failure is purely execution-driven: generic title (e.g. *"MOST IMP TIPS Part 3"*), weak curiosity/urgency hook, lack of human face/presence, or poor initial retention.
-  - **Genre/Shelf-Life Flaw**: If all videos in the bucket flatline, verify content modality: time-sensitive event alerts (e.g. *"JAC Round 1 Result Out"*) expire within 48 hours and naturally produce dead lifetime numbers, whereas search/evergreen topics compound over years.
-* **Yorky Decision Rule**: When diagnosing video performance or advising Yatharth on content strategy, always separate execution variables (packaging, hook, retention) from genre viability using historical cohort benchmarks.
-
 ### ⚡ Quick Strategic Axioms & Genre Golden Truths
 *Quick 1–2 line golden truths and non-negotiables distilled across the channel:*
 
@@ -176,13 +169,11 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 7. **NCERT Boundary**: Word-for-word NCERT is strictly for Chemistry. Physics and Maths require direct problem application.
 8. **JAC Delhi Premier Parity**: DTU, NSUT, and IGDTUW stand on par with lower/mid IITs and top NITs — never exclude them from premier college strategy.
 9. **Evergreen Strategy Constant**: Core exam strategy remains eternal; only the student batches rotate (JEE 2027 → 2028 → 2029).
-10. **Absolute Operational Honesty**: Never claim work is done or make false reports without verified physical execution and validation.
-11. **JEE Prep Equation**: `JEE Prep ~ Coaching Classes + Coaching DPPs/Homework`. Coaching is the primary engine of concept building — never miss classes or demote them to "doubt-clearing."
-12. **Coaching vs. School Work Priority**: Coaching homework requires 100% full dedication; school homework is merely "done to pass" with minimal time. During exam weeks, schools give zero homework.
-13. **11th Marks Independence from 12th Boards**: Class 11 school exam marks have ZERO connection to the CBSE 75% board eligibility criteria. Never panic about board eligibility in Class 11.
-14. **Stage-Appropriate Testing**: Full-length JEE mocks belong strictly at the end of Class 11 (audit phase) or in Class 12 after October; never force 11th freshers into full mocks mid-session.
-15. **Cohort Cross-Check Diagnostic Law**: Never blame a topic or genre for low views without checking other videos in that same genre. Separate format/execution failures (expired news, bad hooks, no face) from topic viability.
-16. **Attempt Timing Dynamics**: The January attempt is the fresher's scoring window (unbroken momentum before board exams disrupt them); April is the dropper's scoring peak (peaking after 8 months of prep with zero board distraction).
+10. **JEE Prep Equation**: `JEE Prep ~ Coaching Classes + Coaching DPPs/Homework`. Coaching is the primary engine of concept building — never miss classes or demote them to "doubt-clearing."
+11. **Coaching vs. School Work Priority**: Coaching homework requires 100% full dedication; school homework is merely "done to pass" with minimal time. During exam weeks, schools give zero homework.
+12. **11th Marks Independence from 12th Boards**: Class 11 school exam marks have ZERO connection to the CBSE 75% board eligibility criteria. Never panic about board eligibility in Class 11.
+13. **Stage-Appropriate Testing**: Full-length JEE mocks belong strictly at the end of Class 11 (audit phase) or in Class 12 after October; never force 11th freshers into full mocks mid-session.
+14. **Attempt Timing Dynamics**: The January attempt is the fresher's scoring window (unbroken momentum before board exams disrupt them); April is the dropper's scoring peak (peaking after 8 months of prep with zero board distraction).
 
 ## 📂 Part 2: Scenario Case Studies (Micro Situational Rulings)
 

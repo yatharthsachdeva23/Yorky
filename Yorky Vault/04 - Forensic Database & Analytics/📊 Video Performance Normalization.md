@@ -120,8 +120,32 @@ WHERE pm.views IS NOT NULL;
 
 ---
 
+## 🔍 Content Performance Diagnostic Protocol (Genre vs. Execution Failure)
+
+> [!IMPORTANT] Cohort Cross-Check Law
+> **Never condemn an entire content genre or topic based on a single video's poor performance without running a channel-wide cohort cross-check.**
+
+### Diagnostic Decision Flow:
+When a video underperforms or reports low $V_{norm}$, never jump to premature conclusions (e.g. claiming *"aspirants don't care about counselling"* or *"news shorts are dead"*). Always query the database to compare against other videos published in that same content bucket:
+
+1. **Execution Failure vs. Topic Viability**:
+   - If other videos in the genre succeed with healthy $V_{norm}$ and VVSA $\ge 70\%$, the failure is purely **execution-driven**:
+     - Generic, uncompelling title (e.g. *"MOST IMP TIPS Part 3"*)
+     - Weak curiosity/urgency hook in the opening 3 seconds
+     - Lack of human face/presence on screen
+     - Low initial retention (APV < 70%)
+2. **Genre / Shelf-Life Reality (Content Modality)**:
+   - If all videos in the bucket flatline, verify content modality:
+     - **Time-sensitive event alerts** (e.g. *"JAC Round 1 Result Out"*) expire within 24–48 hours and naturally produce flat lifetime curves.
+     - **Search / evergreen topics** compound steadily over months and years.
+3. **Action Rule for Yorky**:
+   - Always isolate packaging, title, hook, and retention variables from underlying topic interest before making strategic recommendations on content topics.
+
+---
+
 ## 📝 Changelog
 
 | Date | Change |
 |------|--------|
 | 2026-10-20 | Created — Expert-validated replacement for flawed piecewise exponential formula |
+| 2026-10-20 | Added Content Performance Diagnostic Protocol (Cohort Cross-Check Law) |
