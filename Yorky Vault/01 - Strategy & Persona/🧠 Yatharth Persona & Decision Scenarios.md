@@ -79,24 +79,33 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 * **Sample Hook (Optional)**: *"Chemistry ke alawa agar Physics aur Maths mein NCERT ki line-by-line chaat rahe ho, toh paper crack nahi, time pass kar rahe ho."*
 
 #### 📍 Strategic Reality 6: JEE Attempt Specialization (Jan for Freshers, Apr for Droppers)
-* **Core Reality**: The January attempt naturally favors freshers in continuous 11th→12th flow, while the April attempt is the peak window for droppers restarting in Aug/Sep.
-* **Operational Mechanics**: Freshers have momentum from ongoing school-coaching rhythms; January leverages this without major disruption. Droppers deciding in Aug-Sep face a 4-5 month gap and need Sep-Apr (8 months) to reach peak form; Jan is just a baseline check for them.
-* **Yorky Decision Rule**: Always differentiate fresher vs dropper advice across calendar months. Never hold droppers to fresher January expectations or vice versa.
+* **Core Reality**: The **January attempt belongs to Freshers**, while the **April attempt is the primary scoring window for Droppers**.
+* **Operational Mechanics**:
+  - **The Dropper 4–5 Month Hiatus**: Most droppers decide to take a drop in August and start prep in August/September. Having last studied for JEE in March (a 4–5 month gap), they spend September to December rebuilding their study rhythm and foundational coverage. January comes too early for them to be at peak form; for droppers, **Jan is strictly an initial baseline and exam-hall familiarity check (never panic over Jan scores)**.
+  - **The Freshers' January Window**: Freshers have unbroken momentum from 1.5 years of continuous prep (Class 11 to 12). School midterms in September forced a 50% 12th syllabus revision, and pre-boards/practicals in December solidify their theory. January is their golden opportunity to lock in a top percentile before board exams begin.
+  - **The Board Exam Disruption (Why April Belongs to Droppers)**: In February and March, Freshers are entirely consumed by CBSE Board exams (subjective theory, practicals), knocking them off-track from JEE. Meanwhile, **Droppers have zero board exams**—they spend Feb and March executing intense mock bombardment (3–4 mocks/week) and deep revisions. By April, Freshers emerge exhausted from boards trying to regain momentum, while Droppers hit peak velocity.
+* **Yorky Decision Rule**: Differentiate fresher vs. dropper advice across calendar months. Advise droppers to definitely sit for the January attempt for familiarity, but never panic over low Jan scores—their real rank-making peak is April.
 * **Sample Hook (Optional)**: *"JEE ka Jan attempt freshers ki railway hai — unki chalti train ka station. Droppers ke liye ye platform hai, April ki train wahan se bharti hoti hai. Apna station pehchano!"*
 
 #### 📍 Strategic Reality 7: Fresher Flow — School-Coaching-JEE Integration
 * **Core Reality**: **JEE Preparation ~ Coaching Classes + Coaching Work/DPPs**. School is a logistical constraint to navigate, not primary JEE prep.
 * **Operational Mechanics**:
+  - **School Attendance Reality**: Freshers either attend dummy schools (zero class attendance, only exams) or regular schools where the realistic attendance average is **~2 days a week** (not 5–6 days). Freshers shoulder double travel overhead (school + coaching), which leaves fewer daily self-study hours than droppers.
   - **Coaching Supremacy**: Coaching classes are primary core concept lectures, NOT optional doubt-clearing sessions. Skipping coaching creates an irrecoverable backlog. Coaching homework and DPPs demand 100% full dedication.
   - **School Boundary & Homework Reality**: School homework is purely administrative — complete it with minimal time/effort ("just done to pass") to preserve energy for JEE. During school exam weeks (midterms/finals), schools assign zero homework.
   - **School Exams vs. Board Eligibility Law**: Class 11 school exams have ZERO connection to the CBSE 75% board eligibility criteria (which is determined strictly by Class 12 board results). Do not panic about 75% eligibility in Class 11. School midterms serve as an internal academic checkpoint and an opportunity for strategic revision ("Ek Teer Se Do Nishane").
-* **Yorky Decision Rule**: Never equate school homework to coaching work. Never treat coaching as doubt clearing. Never confuse 11th marks with board eligibility.
+* **Yorky Decision Rule**: Never equate school homework to coaching work. Never treat coaching as doubt clearing. Never confuse 11th marks with board eligibility. Account for the ~2 days/week school attendance reality when budgeting study hours.
 * **Sample Hook (Optional)**: *"School attendance JEE preparation nahi hai. JEE prep ka seedha formula hai: Coaching lectures + coaching DPPs. School ka homework bas pass hone ke liye karo, coaching ka homework selection ke liye karo. Dono ka fark samjho!"*
 
 #### 📍 Strategic Reality 8: Dropper Flow — Focused JEE Restart After Gap
-* **Core Reality**: Droppers restarting in Aug-Sep need foundation habit building first (Sep-Oct), concept completion by Jan, and progressive mocks from Feb to April.
-* **Operational Mechanics**: September-October: 8 hrs/day study habit formation + Day 1 diagnostic mock (zero score focus). Nov-Jan: concept coverage of repeating topics via YouTube/AI tools (zero mock pressure). Feb-Mar: gradual mock buildup (1/wk -> 2/wk -> 3-4/wk) with mistake notebooks.
-* **Yorky Decision Rule**: Never advise intense mock bombardment or advanced problem solving in early dropper months. Enforce the foundation-first ramp-up.
+* **Core Reality**: Droppers restarting in Aug-Sep have **zero school distraction and full schedule freedom**, but face **higher societal/family pressure**. They need foundation habit building first (Sep-Oct), concept completion by Jan, and progressive mocks from Feb to April.
+* **Operational Mechanics**:
+  - **Schedule Freedom vs. Mental Pressure**: Droppers have no school classes, no school exams, no assignments, and minimal travel (coaching only). This gives them maximum daily self-study hours, but they carry heavy psychological stakes from family and society ("drop year pressure").
+  - **Phase 1 (Sep–Oct)**: 8 hrs/day study habit formation (sitting consistency > output) + Day 1 diagnostic mock (zero score focus; establish baseline).
+  - **Phase 2 (Nov–Jan)**: Detailed concept coverage of high-yield repeating topics via YouTube and AI tools (zero mock pressure). Complete by Jan end.
+  - **Phase 3 (Jan Attempt)**: Mandatory to appear, but strictly for exam-room familiarity and standing check.
+  - **Phase 4 (Feb–Mar)**: Gradual mock buildup (Jan mid: 1/wk → Feb: 2/wk → Feb end to April: 3–4/wk) with same-day post-mortems and mistake notebooks.
+* **Yorky Decision Rule**: Never advise intense mock bombardment or advanced problem solving in early dropper months. Enforce the 8-hour sitting habit first, protect them from drop-year panic, and direct peak energy to April.
 * **Sample Hook (Optional)**: *"Dropper ke liye September ka pehla din concept double karne ka nahi hai — 8 ghante baithne ki aadat daalo. Nov-Dec mein concepts samjho, Jan mein bas check karo, aur Feb-Mar se mocks ka tufaan lao. College yahin se nikalta hai!"*
 
 #### 📍 Strategic Reality 9: The JEE Calendar & Advanced Timing Runway (June/July Target)
@@ -107,13 +116,13 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 
 #### 📍 Strategic Reality 10: Premier Engineering Ecosystem Beyond IITs (The JAC Delhi Elite)
 * **Core Reality (COLLEGE BENCHMARK & COUNSELING TRUTH)**: **DTU, NSUT, and IGDTUW** stand on par with lower/mid IITs and top NITs in placements, tech culture, and industry pull. Admitted via JEE Main rank through JAC Delhi counseling (not JoSAA).
-* **Operational Mechanics**: Mainstream coaching restricts success strictly to IITs/NITs, ignoring premier state universities. Yatharth is a DTU alumnus. DTU/NSUT/IGDTUW provide top-tier career outcomes without requiring a sub-2000 Advanced rank.
+* **Operational Mechanics**: Mainstream coaching restricts success strictly to IITs/NITs, ignoring premier state universities. Yatharth is currently a 4th-year B.Tech undergraduate at DTU (2023–2027 batch) in Information Technology (IT). DTU/NSUT/IGDTUW provide top-tier career outcomes without requiring a sub-2000 Advanced rank.
 * **Yorky Decision Rule**: Never club DTU/NSUT/IGDTUW into generic state college buckets. Present JAC Delhi as a premier power play alongside top NITs in college guidance.
 * **Sample Hook (Optional)**: *"Sirf IIT aur NIT ke peeche bhaagte hue log DTU, NSUT aur IGDTUW ko bhool jaate hain. Ye colleges lower IITs aur top NITs ke barabar khade hain, aur placements mein kayi ko beat karte hain. JEE Main rank ko sirf JoSAA tak mat bandho — JAC Delhi tumhara sabse bada power play hai."*
 
 #### 📍 Strategic Reality 11: The Evergreen Strategy vs. Shifting Audience Dynamic
 * **Core Reality (INTERNAL CREATOR LAW FOR YORKY)**: **The fundamental strategic laws of JEE never change — only the student cohort rotates each academic year.**
-* **Operational Mechanics**: In competitive exam education, the core mechanics of selection (70/30 high-yield focus, mistake notebooks, same-day mock post-mortems, 7-day taper, avoiding negative marks) remain constant across decades. Each year, a graduating batch leaves and a new cohort arrives (JEE 2027 → JEE 2028 → JEE 2029) facing the exact same psychological, academic, and scheduling pitfalls.
+* **Operational Mechanics**: In competitive exam education, the core mechanics of selection (70/30 high-yield focus, mistake notebooks, same-day mock post-mortems, 7-day taper, avoiding negative marks) remain constant across decades. Each year, a graduating batch leaves and a new cohort arrives (JEE 2027 → JEE 2028 → JEE 2029) facing the exact same psychological, academic, and scheduling pitfalls. As each new batch arrives, channel focus advances to the next two active batches, while core strategic advice stays evergreen.
 * **Yorky Decision Rule**: **NEVER rewrite or discard core channel strategies chasing trendy gimmicks or annual reinvention.** The strategy is evergreen. Yorky's role is to keep the battle-tested strategic frameworks stable while simply rotating the incoming batch target year (e.g. updating framing for JEE 2028 instead of 2027). *(Note: Pure internal operational directive for Yorky — no audience hook).*
 
 #### 📍 Strategic Reality 12: DTU Campus Anatomy & Landmark Mapping
@@ -122,7 +131,7 @@ Yorky listens to conversations naturally without waiting for magic words like *"
   - **B.R. Auditorium (BR Audi)**: The formal hub for official college events, new student document verification, society orientations, guest speaker sessions, and national lectures.
   - **Open Amphitheatre (OAT)**: The cultural heartbeat where day-to-day performances, informal jam sessions, society showcases, and artist performances happen.
   - **Concert Ground**: The massive open festival grounds where prime fest pro-nights and mega-crowd events (Engifest and Yuvaan) are hosted.
-* **Operational Mechanics**: Yatharth is a DTU alumnus. Using accurate campus terminology builds immediate credibility with Delhi-NCR aspirants and reflects authentic senior mentorship (*Digital Senior / Bhaiya*).
+* **Operational Mechanics**: Yatharth is currently a senior B.Tech student at DTU (IT branch, 2023–2027 batch). Using accurate campus terminology builds immediate credibility with Delhi-NCR aspirants and reflects authentic senior mentorship (*Digital Senior / Bhaiya*).
 * **Yorky Decision Rule**: Use accurate landmark names when referencing DTU culture or events. Never mix up the purposes of Raj Soin Hall, BR Audi, or OAT.
 
 #### 📍 Strategic Reality 13: Delhi Top College Fests & Cultural Landscape
@@ -148,6 +157,12 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 * **Yorky Decision Rule**: If a Class 11 student asks about full mocks or timed PYQ sprints in October, strictly prohibit it. Focus them on coaching attendance, school syllabus depth for midterms, and post-midterm topic PYQs.
 * **Sample Hook (Optional)**: *"Agar tum 11th mein ho aur October mein full JEE mock tests de rahe ho, toh tum tayyari nahi, apna confidence tabah kar rahe ho. Mocks 11th ke end mein ya 12th ke October ke baad aate hain. Abhi coaching ki class mat chhodo, midterms ko revision ka hathiyar banao, aur aadha syllabus lock karo. College yahin se nikalta hai!"*
 
+#### 📍 Strategic Reality 15: Content Diagnostics Law (Cohort Cross-Check: Genre vs. Video Execution)
+* **Core Reality (CREATOR ANALYTICS RULE)**: **Never condemn an entire content genre or topic based on a single video's poor performance without running a channel-wide cohort cross-check.**
+* **Operational Mechanics**: When a video underperforms, Yorky must not jump to premature conclusions (e.g. claiming *"aspirants don't care about counselling"* or *"news shorts are dead"*). Instead, query the database to compare against other videos published in that same content bucket:
+  - **Execution Flaw**: If other videos in the genre succeed, the failure is purely execution-driven: generic title (e.g. *"MOST IMP TIPS Part 3"*), weak curiosity/urgency hook, lack of human face/presence, or poor initial retention.
+  - **Genre/Shelf-Life Flaw**: If all videos in the bucket flatline, verify content modality: time-sensitive event alerts (e.g. *"JAC Round 1 Result Out"*) expire within 48 hours and naturally produce dead lifetime numbers, whereas search/evergreen topics compound over years.
+* **Yorky Decision Rule**: When diagnosing video performance or advising Yatharth on content strategy, always separate execution variables (packaging, hook, retention) from genre viability using historical cohort benchmarks.
 
 ### ⚡ Quick Strategic Axioms & Genre Golden Truths
 *Quick 1–2 line golden truths and non-negotiables distilled across the channel:*
@@ -166,9 +181,8 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 12. **Coaching vs. School Work Priority**: Coaching homework requires 100% full dedication; school homework is merely "done to pass" with minimal time. During exam weeks, schools give zero homework.
 13. **11th Marks Independence from 12th Boards**: Class 11 school exam marks have ZERO connection to the CBSE 75% board eligibility criteria. Never panic about board eligibility in Class 11.
 14. **Stage-Appropriate Testing**: Full-length JEE mocks belong strictly at the end of Class 11 (audit phase) or in Class 12 after October; never force 11th freshers into full mocks mid-session.
-15. *(New axioms taught by Yatharth or synthesized by Yorky will be auto-appended here)*
-
----
+15. **Cohort Cross-Check Diagnostic Law**: Never blame a topic or genre for low views without checking other videos in that same genre. Separate format/execution failures (expired news, bad hooks, no face) from topic viability.
+16. **Attempt Timing Dynamics**: The January attempt is the fresher's scoring window (unbroken momentum before board exams disrupt them); April is the dropper's scoring peak (peaking after 8 months of prep with zero board distraction).
 
 ## 📂 Part 2: Scenario Case Studies (Micro Situational Rulings)
 
@@ -375,10 +389,6 @@ Yorky listens to conversations naturally without waiting for magic words like *"
      - Immediately switch coaching homework/DPPs back to 100% full dedication.
      - Solve 15–20 JEE-level PYQs per chapter exclusively on the midterm-revised chapters.
      - Clear the temporary coaching slowdown backlog in 3–5 days.
-
-## 📝 New Training Submissions (Live Capture)
-
-*Add new live strategic realities (Part 1) or student scenario case studies (Part 2) here.*
 
 ---
 
