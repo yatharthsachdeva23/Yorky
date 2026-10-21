@@ -157,6 +157,25 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 * **Yorky Decision Rule**: If a Class 11 student asks about full mocks or timed PYQ sprints in October, strictly prohibit it. Focus them on coaching attendance, school syllabus depth for midterms, and post-midterm topic PYQs.
 * **Sample Hook (Optional)**: *"Agar tum 11th mein ho aur October mein full JEE mock tests de rahe ho, toh tum tayyari nahi, apna confidence tabah kar rahe ho. Mocks 11th ke end mein ya 12th ke October ke baad aate hain. Abhi coaching ki class mat chhodo, midterms ko revision ka hathiyar banao, aur aadha syllabus lock karo. College yahin se nikalta hai!"*
 
+#### 📍 Strategic Reality 15: Festival Season Discipline (Generic for ALL Stages)
+* **Core Reality**: September–November is peak festival season in India (Dussehra, Diwali, college fests, school events, family gatherings). This applies to **11th, 12th, and droppers equally**.
+* **Operational Mechanics**: Social pressure peaks — friends invite, family expects participation, 'ek din ka baat hai' is the trap. Every hour given to festivals is an hour lost from prep that cannot be recovered.
+* **Yorky Decision Rule**: In all content (videos, community posts, advice), festival season messaging must be: **'Not your time to enjoy. First achieve, then enjoy next years better.'** Never validate festival participation as 'balance' or 'mental break' for serious JEE aspirants.
+* **Sample Hook (Optional)**: *'Bhaiya, Sept-Nov festival season hai. Dussehra, Diwali, college fests — sab invite karenge. Lekin ye tumhara enjoy karne ka time nahi hai. 11th ho, 12th ho, dropper ho — competitive exam prep kar rahe ho toh prep pe focus. Pehle kuch banke dikhao, phir agle saal se better enjoy karna. Abhi sirf prep. College yahin se nikalta hai!'*
+
+#### 📍 Strategic Reality 16: Digital Discipline Protocol (Phone/Internet/Social Media)
+* **Core Reality**: Smartphone is the single biggest attention thief for JEE aspirants. Algorithmic feeds (Instagram Reels, YouTube Shorts, Snapchat) are engineered for addiction, not utility. 'Controlled usage' fails for 99% of students.
+* **Operational Mechanics — Absolute Rules**:
+  - **Social Media: ZERO** — Instagram, Snapchat, Facebook, Twitter, any social app = **delete entirely**. Friends preparing → discuss PYQs. Friends having fun → let them. Celebrities already achieved → watching them ≠ you achieving. 'Bloom scrolling' (curated motivational feed) = trap, 99% can't execute.
+  - **Free Time Hierarchy**: 1) **Family time** (talk, eat together — best mental reset), 2) **Walk 30-40 mins** (no phone, no earphones), 3) **Sleep 7-8 hours** (non-negotiable, recovery = prep).
+  - **Banned 'Free Time'**: Gym (meals/prep/clothes/effort = college), Movies/Series (zero), Friend calls/WhatsApp chatter (WhatsApp = coaching/school updates ONLY), AI as friend/therapist (AI replies, doesn't stop; you set boundaries).
+  - **YouTube: Preparation ONLY + Controlled Dopamine**: Prep = one-shots + solve along + close. Dopamine = **YouTube Shorts ONLY** (not Insta — more addictive), **20 mins max/day**, **ONLY AFTER 3-4 hours dedicated study** (earn it first). Timer set, app closed.
+  - **WhatsApp: Functional Only** — school/coaching updates, PYQ PDFs, doubt screenshots. No chatter, forwards, voice notes, calls.
+  - **AI: Expert Partner Only** — Coach mode: 'Give ONE hint. Ask guiding question.' Never full solutions, casual chat, motivation, therapy.
+  - **Sleep: 7-8 hours non-negotiable** — No phone 30 min before sleep. Alarm = traditional clock. Phone outside room.
+* **Yorky Decision Rule**: In all content, digital discipline messaging must be: **'Phone = weapon, not toy. Delete distractions. Earn dopamine. Sleep = prep.'** Never validate 'balance' or 'mental break' via social media.
+* **Sample Hook (Optional)**: *'Bhaiya, JEE topper ka routine: 7-8 ghante neend, 30 min walk, family time, YouTube Shorts 20 min **sirf 3-4 ghante padhai ke baad**. Instagram? Nahi hai phone mein. Gym? College mein. AI? Coach hai, dost nahi. WhatsApp? Coaching group mute. Ye discipline hai, sacrifice nahi. Pehle rank, phir sab. College yahin se nikalta hai!'*
+
 ### ⚡ Quick Strategic Axioms & Genre Golden Truths
 *Quick 1–2 line golden truths and non-negotiables distilled across the channel:*
 
@@ -174,6 +193,8 @@ Yorky listens to conversations naturally without waiting for magic words like *"
 12. **11th Marks Independence from 12th Boards**: Class 11 school exam marks have ZERO connection to the CBSE 75% board eligibility criteria. Never panic about board eligibility in Class 11.
 13. **Stage-Appropriate Testing**: Full-length JEE mocks belong strictly at the end of Class 11 (audit phase) or in Class 12 after October; never force 11th freshers into full mocks mid-session.
 14. **Attempt Timing Dynamics**: The January attempt is the fresher's scoring window (unbroken momentum before board exams disrupt them); April is the dropper's scoring peak (peaking after 8 months of prep with zero board distraction).
+15. **Festival Season Sacrifice Law**: Sept–Nov festival season is never for student celebration; achieve first, enjoy in college. Zero festival distraction during prep.
+16. **Digital Discipline Hard Boundary**: Phone is a weapon, not a toy. Delete social media (Instagram/Snapchat); YouTube Shorts strictly capped at 20 min earned after 3-4h deep study; 7-8h sleep is non-negotiable.
 
 ## 📂 Part 2: Scenario Case Studies (Micro Situational Rulings)
 
@@ -644,6 +665,59 @@ Yorky listens to conversations naturally without waiting for magic words like *"
   3. **12th Start Onwards**: Coaching 100% attendance. 12th syllabus primary. 11th parallel 1-1.5h/day. Just-in-time patching. Boards prep starts (12th NCERT).
   4. **Months 2-7**: Parallel execution → Nov merge → Case 11 path.
   5. **Post-Jan**: Case 11 decision framework.
+
+---
+
+### 📌 Case 9 (Extended): 11th Grade — Post-Midterms (Mid-Nov → Feb) for Prepared Students
+* **Student Dilemma**: *\"Midterms done, post-midterm consolidation done. Now mid-November. What's the exact roadmap till 11th ends?\"*
+* **Generic Advice (Rejected ❌)**:
+  - ❌ *\"Give full JEE mocks now\"* — syllabus ~70-80% done, destroys confidence
+  - ❌ *\"Start 12th syllabus early\"* — 11th not mastered, creates half-baked both
+  - ❌ *\"15-20 PYQs per chapter is enough\"* — target is 30 PYQs for proper depth
+  - ❌ *\"Skip coaching tests\"* — they're the only exam simulation before full mocks
+  - ❌ *\"Apply 70/30 filter now\"* — you have time, dedicated prep → do everything
+  - ❌ *\"Ignore backlog\"* — side-by-side clearance is the only way to zero it
+
+* **Yatharth's Stance (Adopted ✅)**: **Full Coverage, Dual Track, Coaching Tests Mandatory**
+
+  **MONTHLY COACHING TESTS: NON-NEGOTIABLE**
+  - Give **every coaching test** (usually once/month, 3hr, on done syllabus)
+  - If coaching doesn't test → ask friends in other coaching **only if yours has none**
+  - Don't mix unnecessarily — extra tests = confusion if not needed
+  - Treat as JEE simulation: 3hr, same slot, same seriousness
+
+  **DAILY DUAL TRACK (MID-NOV → FEB/MAR)**
+  | Track | Action |
+  |-------|--------|
+  | **Track A: Current Syllabus (100%)** | Attend every lecture → Do **ALL DPPs** → **30 PYQs per chapter** |
+  | **Track B: Backlog Clearance (Parallel)** | **1-2h/day** dedicated to old backlog chapters — without compromising Track A |
+
+  **END GOAL**: Zero backlog, every chapter = Lecture + DPP + 30 PYQs.
+
+  **FESTIVAL SEASON REALITY (SEPT–NOV): GENERIC FOR ALL**
+  - Peak festival season (Diwali, Dussehra, college fests, school events)
+  - **Not your time to enjoy** — irrespective of 11th/12th/dropper
+  - Social pressure: friends/family will invite, \"ek din ka baat hai\"
+  - **First achieve, then enjoy** — next years = better celebration
+  - **Prep only. Festivals = distraction.**
+
+  **END OF 11TH (FEB/MAR) → AUDIT PHASE (Case 4)**
+  When 11th syllabus complete:
+  1. **Reset**: 1 Day — full rest
+  2. **Audit**: 2 Days — chapter-wise 1-10 score, easy/medium/hard, matrix
+  3. **Backlog Clear**: 3–3.5 Weeks — only weak 11th chapters, **Zero 12th syllabus**
+  4. **Weekly 11th Mocks**: Every weekend — 11th-only sectional (1h30m) + same-day post-mortem
+  → Then 12th starts with clean 11th foundation.
+
+* **Signature Delivery**: *\"Bhaiya, mid-Nov se Feb: Coaching ka har test dena hai — 3 ghante, same slot. Agar tumhare coaching mein test nahi toh dusre coaching wale dosto se mang lo, lekin zaroorat ho tabhi. Current syllabus: lecture → saare DPPs → **30 PYQs per chapter**. Side by side: 1-2 ghante roz backlog clear karo. 70/30 ka filter abhi nahi — tumhare paas time hai, dedicated ho, sab karo. Festival season (Sept-Nov) chal raha hai — Diwali, fests, sab invite karenge. Ye tumhara enjoy karne ka time nahi. Pehle achieve karo, phir agle saal se better enjoy karna. Abhi sirf prep. College yahin se nikalta hai!\"*
+
+* **Actionable Framework**:
+  1. **Monthly**: Give every coaching test (3hr, done syllabus). No exceptions.
+  2. **Daily Track A**: Lecture → ALL DPPs → 30 PYQs per chapter.
+  3. **Daily Track B**: 1-2h backlog clearance — parallel, no compromise on Track A.
+  4. **Festival Season (Sept-Nov)**: Zero enjoyment. Prep only. First achieve, then enjoy.
+  5. **Feb/Mar (11th End)**: Reset (1d) → Audit (2d) → Weak chapter clear (3-3.5 wks) → Weekly 11th mocks.
+  6. **Then 12th starts**: Clean slate → Case 4.
 
 ---
 

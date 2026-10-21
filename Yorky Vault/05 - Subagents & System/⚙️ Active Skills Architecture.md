@@ -1,14 +1,14 @@
 ---
 tags: [skills, architecture, hermes, yorky]
 created: 2026-09-20
-updated: 2026-10-09
+updated: 2026-10-21
 status: active
 ---
 
 # ⚙️ Yorky Active Skills Architecture (Hermes Profile `youtube`)
 
 > [!SUCCESS] Consolidated Umbrella Architecture
-> Hermes operates on **2 unified, high-performance umbrella skills** for profile `youtube`. All legacy, fragmented sub-skills have been cleanly consolidated into these two master systems to maximize agent context efficiency and eliminate redundant tool loading.
+> Hermes operates on **3 unified, high-performance umbrella skills** for profile `youtube`. All per-channel, per-short, or fragmented sub-skills have been cleanly archived to maximize agent context efficiency and eliminate redundant tool loading.
 
 ---
 
@@ -22,9 +22,14 @@ HERMES PROFILE "YOUTUBE"
        │      ├── Pillar 2: Auto-Learning Protocol (Vault sync, memory vs skills)
        │      └── Pillar 3: Dev Environment (Chrome CDP port 9222, PostgreSQL youtube_shorts)
        │
-       └── 2. youtube-shorts-studio (youtube-studio)
-              ├── Pillar 1: Creative Production (Google Flow 3x10s clips, timeline assembly, thumbnails)
-              └── Pillar 2: Forensic Analytics (Pure CDP extraction, comment mining, subagent orchestration)
+       ├── 2. youtube-shorts-studio (youtube-studio)
+       │      ├── Pillar 1: Creative Production (Google Flow 3x10s clips, timeline assembly, thumbnails)
+       │      └── Pillar 2: Forensic Analytics (Pure CDP extraction, comment mining, subagent orchestration)
+       │
+       └── 3. youtube-channel-audit (youtube-studio)
+              ├── Pillar 1: Browser-First Research Protocol (About, Videos, Shorts, Web search)
+              ├── Pillar 2: Strategic Competitor Intelligence (Direct vs Indirect, Hooks, Gaps)
+              └── Pillar 3: Reference Database (Unified JSON & Markdown reports in references/)
 ```
 
 ---
@@ -57,10 +62,30 @@ HERMES PROFILE "YOUTUBE"
 
 ---
 
+## 🔍 Master Skill 3: `youtube-channel-audit` (Competitive Intelligence)
+
+* **Registered Path**: `C:\Users\DELL\AppData\Local\hermes\profiles\youtube\skills\youtube-studio\youtube-channel-audit`
+* **Category**: `youtube-studio`
+* **Operational Scope**:
+  1. **Browser-First Channel Audits**:
+     - 100% web browsing via `browser_navigate` and `search_web`.
+     - Direct extraction of channel metrics from public display elements (e.g. `436K subs`, `15K views`).
+     - Zero reliance on terminal, `subprocess`, or backend scraping (`yt-dlp`).
+  2. **Strategic Competitor Profiling**:
+     - Content classification (pure strategy vs teaching vs shortcuts).
+     - Hook dissection (titles, opening 3-second triggers, thumbnail concepts).
+     - Creator background verification (college, degree, JEE score via LinkedIn/web search).
+     - Competitive advantage, disadvantage, and whitespace analysis for Yatharth.
+  3. **Unified Reference Store**:
+     - All channel audit outputs (e.g., `sankalp_jauhari_audit_v2.json`, `sonali_iitian_patterns_2026-10-21.md`, `jeesociety-raghavendra-audit-2026-10-21.md`) live strictly in the skill's `references/` folder.
+     - **ANTI-BLOAT MANDATE**: Never create separate skill folders for individual channels (e.g., `sankalp_jauhari_audit_v2`, `jeesociety-audit-v3` are strictly forbidden). Channels are research entities, not skills.
+
+---
+
 ## 📊 Status Verification
 
 * **Runtime CLI Check**: `hermes --profile youtube skills list`
-* **Active Registered Skills**: `2 local — 2 enabled, 0 disabled`
+* **Active Registered Skills**: `3 local — 3 enabled, 0 disabled`
 * **Health**: `100% verified, 0 broken references, 0 redundancies`
 
 See also: [[🏠 Studio Command Center]] • [[⚡ Google Flow Master Guide]] • [[🧠 Yorky Auto-Learning Protocol]]
