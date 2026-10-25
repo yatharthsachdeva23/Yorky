@@ -16,22 +16,26 @@ for /f "tokens=1* delims=|" %%a in ('powershell -NoProfile -ExecutionPolicy Bypa
     set "LATEST_TITLE=%%b"
 )
 
-if not "%LATEST_ID%"=="" (
-    echo.
-    echo ============================================================
-    echo   🐕 Yorky [Sync ^& Resume]
-    echo   Resuming: "%LATEST_TITLE%"
-    echo ============================================================
-    echo.
-    hermes --profile youtube --accept-hooks --resume %LATEST_ID% --no-restore-cwd
-) else (
-    echo.
-    echo ============================================================
-    echo   🐕 Yorky [Starting fresh session]...
-    echo ============================================================
-    echo.
-    hermes --profile youtube --accept-hooks
-)
+if not "%LATEST_ID%"=="" goto :DO_RESUME
 
+:: If no previous session exists, start fresh once
+echo.
+echo ============================================================
+echo   🐕 Yorky [Starting fresh session]...
+echo ============================================================
+echo.
+hermes --profile youtube --accept-hooks
+goto :POST_CHAT
+
+:DO_RESUME
+echo.
+echo ============================================================
+echo   🐕 Yorky [Sync ^& Resume]
+echo   Resuming: "%LATEST_TITLE%"
+echo ============================================================
+echo.
+hermes --profile youtube --accept-hooks --resume %LATEST_ID% --no-restore-cwd
+
+:POST_CHAT
 :: 3. Auto-sync back to Google Drive upon chat close
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push
