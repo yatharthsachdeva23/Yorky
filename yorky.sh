@@ -19,8 +19,10 @@ if [ -f "$PKG" ]; then
         echo " [Yorky Sync] Newer brain & chat history found on Drive!"
         echo " Pulling updates into local profile..."
         echo "============================================================"
+        hermes -p youtube gateway stop >/dev/null 2>&1 || true
         mkdir -p "$PROFILE_DIR"
         tar -xzf "$PKG" -C "$PROFILE_DIR/"
+        touch -r "$PKG" "$PROFILE_DIR/state.db"
         echo " [Yorky Sync] Local brain is updated and ready!"
     else
         echo " [Yorky Sync] Local profile is up to date."
@@ -49,6 +51,7 @@ if [ $# -eq 0 ]; then
         echo " [Yorky Sync] Chat closed. Syncing updates to Google Drive..."
         echo "============================================================"
         cd "$PROFILE_DIR" && tar -czf "$PKG" SOUL.md config.yaml .env memories skills state.db
+        touch -r "$PKG" "$PROFILE_DIR/state.db"
         echo " [Yorky Sync] Synced successfully to Google Drive!"
         exit 0
     else
@@ -65,5 +68,6 @@ if [ -d "$DRIVE_DIR" ]; then
     echo " [Yorky Sync] Chat closed. Syncing updates to Google Drive..."
     echo "============================================================"
     cd "$PROFILE_DIR" && tar -czf "$PKG" SOUL.md config.yaml .env memories skills state.db
+    touch -r "$PKG" "$PROFILE_DIR/state.db"
     echo " [Yorky Sync] Synced successfully to Google Drive!"
 fi
