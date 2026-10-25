@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: JEE Nerds
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Indirect Competitor** | **Handle**: `@JEENerds` | **Audience**: `66.4K` | **Pedigree**: `UNAVAILABLE`
 
 ---
@@ -118,4 +118,4 @@ No verified JEE scores claimed; current student creators (not graduates); mixed 
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

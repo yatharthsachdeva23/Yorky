@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Anvesha Pal
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Indirect Competitor** | **Handle**: `@anvesha_pal` | **Audience**: `5.67K` | **Pedigree**: `IIIT Lucknow`
 
 ---
@@ -120,4 +120,4 @@ Content dilution - mixed niches reduce authority in pure strategy/advice; irregu
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

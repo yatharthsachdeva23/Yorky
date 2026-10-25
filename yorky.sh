@@ -41,10 +41,12 @@ if [ -f "$PKG" ]; then
         fi
     fi
     
-    # Update markdown/yaml configs if newer
+    # Update markdown/yaml configs if newer from incoming
     for item in SOUL.md config.yaml .env; do
         if [ -f "$TEMP_DIR/$item" ]; then
-            cp -n "$TEMP_DIR/$item" "$PROFILE_DIR/$item" 2>/dev/null || true
+            if [ ! -f "$PROFILE_DIR/$item" ] || [ "$TEMP_DIR/$item" -nt "$PROFILE_DIR/$item" ]; then
+                cp "$TEMP_DIR/$item" "$PROFILE_DIR/$item" 2>/dev/null || true
+            fi
         fi
     done
     for folder in memories skills; do
@@ -100,6 +102,9 @@ if [ -d "$DRIVE_DIR" ]; then
         fi
     fi
     rm -rf "$TEMP_DIR"
+    
+    # Flush SQLite WAL to state.db before archiving
+    "$PYTHON_BIN" -c "import sqlite3; c=sqlite3.connect('$PROFILE_DIR/state.db', timeout=30); c.execute('PRAGMA wal_checkpoint(PASSIVE)'); c.close()" 2>/dev/null || true
     
     cd "$PROFILE_DIR" && tar -czf "$PKG" SOUL.md config.yaml .env memories skills state.db
     echo " [Yorky Sync] Successfully pushed combined brain & history to Google Drive!"

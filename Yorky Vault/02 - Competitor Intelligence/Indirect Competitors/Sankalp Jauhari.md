@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Sankalp Jauhari
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Indirect Competitor** | **Handle**: `@SankalpJauhari` | **Audience**: `436K` | **Pedigree**: `Not explicitly verified from about page`
 
 ---
@@ -140,4 +140,4 @@ Narrow JEE-only niche; "Exposed" formats risk credibility; JEE Nerds collaborati
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

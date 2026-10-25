@@ -13,7 +13,7 @@ def merge_databases(local_db_path, incoming_db_path):
         shutil.copy2(incoming_p, local_p)
         return -1, -1
 
-    conn = sqlite3.connect(local_p)
+    conn = sqlite3.connect(local_p, timeout=30)
     cur = conn.cursor()
     cur.execute(f"ATTACH DATABASE '{incoming_p}' AS incoming")
     
@@ -40,6 +40,7 @@ def merge_databases(local_db_path, incoming_db_path):
                 INSERT INTO messages ({msg_cols_str})
                 SELECT {msg_cols_str} FROM incoming.messages
                 WHERE session_id = ?
+                ORDER BY id ASC
             """, (sid,))
             msg_count += cur.rowcount
 
@@ -49,7 +50,28 @@ def merge_databases(local_db_path, incoming_db_path):
     except Exception:
         pass
 
+    # 3. Merge session_model_usage to preserve token/cost analytics
+    try:
+        cur.execute("PRAGMA incoming.table_info(session_model_usage)")
+        usage_cols = [c[1] for c in cur.fetchall()]
+        if usage_cols:
+            u_cols_str = ", ".join(usage_cols)
+            cur.execute(f"""
+                INSERT OR IGNORE INTO session_model_usage ({u_cols_str})
+                SELECT {u_cols_str} FROM incoming.session_model_usage
+                WHERE session_id NOT IN (SELECT session_id FROM session_model_usage)
+            """)
+    except Exception:
+        pass
+
     conn.commit()
+
+    # 4. Checkpoint WAL so changes flush completely to state.db before packaging
+    try:
+        cur.execute("PRAGMA wal_checkpoint(PASSIVE)")
+    except Exception:
+        pass
+
     cur.execute("DETACH DATABASE incoming")
     conn.close()
     return len(new_sessions), msg_count

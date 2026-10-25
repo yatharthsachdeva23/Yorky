@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Rohit Shaw
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Direct Competitor** | **Handle**: `@RohitShawIITD` | **Audience**: `251K` | **Pedigree**: `IIT Delhi - Mathematics and Computing`
 
 ---
@@ -132,4 +132,4 @@ Inconsistent upload frequency + metadata (view counts) may not reflect true enga
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

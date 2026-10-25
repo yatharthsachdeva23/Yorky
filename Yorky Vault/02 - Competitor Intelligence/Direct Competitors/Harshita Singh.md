@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Harshita Singh
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Direct Competitor** | **Handle**: `@HarshitaSingh.iitian` | **Audience**: `136K` | **Pedigree**: `IIT ISM Dhanbad`
 
 ---
@@ -130,4 +130,4 @@ Irregular upload schedule with long gaps; mixed content focus (JEE + CBSE + vlog
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

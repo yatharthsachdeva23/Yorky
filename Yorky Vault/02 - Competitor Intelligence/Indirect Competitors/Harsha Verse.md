@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Harsha Verse
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Indirect Competitor** | **Handle**: `@harshaversetelugu` | **Audience**: `266K (266,000)` | **Pedigree**: `IIT Gandhinagar (verified - graduated student)`
 
 ---
@@ -119,4 +119,4 @@ Mixed content niche dilutes authority as pure strategy/advice channel; irregular
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

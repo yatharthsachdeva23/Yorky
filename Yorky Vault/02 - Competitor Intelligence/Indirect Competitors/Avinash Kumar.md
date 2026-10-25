@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Avinash Kumar
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Indirect Competitor** | **Handle**: `@astheticavi` | **Audience**: `4.69M` | **Pedigree**: `UNAVAILABLE`
 
 ---
@@ -118,4 +118,4 @@ Limited short-form content presence; about page shows 1K videos but shorts data 
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*

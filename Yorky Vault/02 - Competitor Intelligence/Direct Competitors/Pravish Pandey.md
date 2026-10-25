@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 # 🎯 Competitor Dossier: Pravish Pandey
 
-> **Quick Navigation**: [[🏠 Studio Command Center]] • [[00 - Master Competitor Radar]]
+> **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Direct Competitor** | **Handle**: `@PravishPandeyPP` | **Audience**: `75.1K` | **Pedigree**: `UNAVAILABLE - not verified from about page`
 
 ---
@@ -106,4 +106,4 @@ Unverified college background potentially limits credibility with some audience 
 *Generated from 2026-10-22 baseline audit. Update this file after each periodic re-audit.*
 
 ---
-*Back to Radar: [[00 - Master Competitor Radar]] | Studio Hub: [[🏠 Studio Command Center]]*
+*Back to Competitor Radar: [[00 - Master Competitor Radar]]*
