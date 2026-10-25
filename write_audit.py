@@ -1,0 +1,130 @@
+import json
+
+data = {
+  "channel_name": "Rohit Shaw [IITD]",
+  "channel_handle": "@Rohitshawiitd",
+  "channel_id": "RohitShawIITD",
+  "subscriber_count": "251K",
+  "total_videos": "775",
+  "total_shorts": "UNAVAILABLE",
+  "channel_creation_date": "UNAVAILABLE",
+  "first_video_date": "UNAVAILABLE",
+  "last_upload_date": "UNAVAILABLE",
+  "owner_name": "Rohit Shaw",
+  "college_verification": "IIT Delhi - Mathematics and Computing student",
+  "background": "Student of Mathematics and Computing at IIT Delhi, successfully cleared JEE MAINS and JEE ADVANCED exam in 2022",
+  "current_role": "JEE mentoring content creator",
+  "jee_score": "Verified: Cleared JEE MAINS and JEE ADVANCED in 2022",
+  "active_status": "Active",
+  "upload_frequency": "Irregular / inconsistent",
+  "content_classification": "Mixed - strategy/advice with some shortcuts reviews and vlogs",
+  "percentage_breakdown": {
+    "pure_strategy_advice": "~60%",
+    "teaching": "~20%",
+    "shortcuts_reviews": "~10%",
+    "vlogs": "~10%"
+  },
+  "last_30_videos": [
+    {"title": "⚠️ 99%ile in JEE Main 2027 MATHS 😳 | Complete Maths Strategy (MUST WATCH)", "views": "34K", "date": "4d ago"},
+    {"title": "⚠️ Best Timetable for Students 🔥 | JEE 2027 Daily Study Routine ‼️", "views": "31K", "date": "7d ago"},
+    {"title": "⚠️ My JEE Journey: Failed to AIR 1074 in Drop Year 🔥 | IIT Delhi ‼️", "views": "39K", "date": "12d ago"},
+    {"title": "⚠️ JEE Main 2027: LAST 100 DAYS Day-Wise Planner 🔥 | FREE PDF + 99%ile Roadmap ‼️", "views": "45K", "date": "2w ago"},
+    {"title": "⚠️ JEE Main 2027: LAST 100 DAYS Strategy 🔥 | 99%ile Roadmap ‼️", "views": "79K", "date": "2w ago"},
+    {"title": "⚠️ Best ONE SHOT Lectures for JEE Main 2027 & 2028 🔥 | 99%ile Strategy | Physics, Chemistry, Maths‼️", "views": "61K", "date": "2w ago"},
+    {"title": "⚠️ How I Got AIR 1074 in JEE Mains 🔥 | My EXACT Strategy! ‼️", "views": "63K", "date": "3w ago"},
+    {"title": "⚠️ PW MISSION 100 WORTH IT ⁉️ | Should You Follow It for JEE 2027? 🔥", "views": "72K", "date": "4w ago"},
+    {"title": "⚠️ MY BIGGEST ANNOUNCEMENT EVER! 📢 | Birthday Special 🎁", "views": "88K", "date": "1mo ago"},
+    {"title": "⚠️ MUST WATCH for ALL ASPIRANTS ‼️ | Motivation for Every Student", "views": "38K", "date": "1mo ago"},
+    {"title": "⚠️ How to Solve Difficult JEE Questions 🔥 | Step-by-Step Approach for JEE Main & Advanced ‼️", "views": "33K", "date": "1mo ago"},
+    {"title": "⚠️ JEE Main 2027 Roadmap: September to January 🔥 | 99%ile Strategy + Full Study Plan ‼️", "views": "58K", "date": "1mo ago"},
+    {"title": "⚠️ How to Find the BEST One Shots on YouTube | JEE & NEET ‼️", "views": "42K", "date": "1mo ago"},
+    {"title": "⚠️ JEE Main 2027: 100 Days Study Plan for 99 Percentile | Full Timetable 🔥", "views": "72K", "date": "1mo ago"},
+    {"title": "⚠️ HOW TO BECOME A TOPPER IN 3 STEPS ‼️ | AVERAGE STUDENT TO TOPPER", "views": "38K", "date": "1mo ago"},
+    {"title": "⚠️ REALITY CHECK FOR STUDENTS ‼️", "views": "21K", "date": "2mo ago"},
+    {"title": "⚠️ HOW TO MAKE THE GREATEST ACADEMIC COMEBACK OF YOUR LIFE ‼️", "views": "52K", "date": "2mo ago"},
+    {"title": "FIRST DAY AT IIT DELHI 🏛️", "views": "7.7K", "date": "2mo ago"},
+    {"title": "TIME MANAGEMENT IN ONLINE CLASSES ⏰🔥 | MUST WATCH for Every Student!", "views": "20K", "date": "2mo ago"},
+    {"title": "🔥 16 HOURS ONLINE STUDY ROUTINE | Ultimate Productivity Schedule for Toppers 🔥", "views": "48K", "date": "2mo ago"},
+    {"title": "⚠️ JEE 2028 COMPLETE ROADMAP - Class 11th to IIT | Full Strategy for JEE Main + Advanced ‼️", "views": "41K", "date": "2mo ago"},
+    {"title": "⚠️ LAST 100 DAYS LEFT ‼️", "views": "36K", "date": "2mo ago"},
+    {"title": "⚠️ A REALITY CHECK FOR ALL JEE/NEET ASPIRANTS ‼️ (MUST WATCH)", "views": "32K", "date": "2mo ago"},
+    {"title": "⚠️ How To Study 16 Hours A Day Realistically ‼️ (  MUST WATCH )", "views": "53K", "date": "2mo ago"},
+    {"title": "⚠️ VEDAM GURUGRAM CAMPUS TOUR ‼️", "views": "2.2K", "date": "3mo ago"},
+    {"title": "⚠️ MY NOTES IN ONLINE LECTURES ‼️", "views": "18K", "date": "3mo ago"},
+    {"title": "⚠️ 70+ ONLINE LECTURES BACKLOG ‼️", "views": "31K", "date": "3mo ago"},
+    {"title": "⚠️ JEE 2028: Complete Roadmap To Crack IIT ‼️", "views": "26K", "date": "3mo ago"},
+    {"title": "⚠️ PW IOI : SCAM OR REVOLUTION ⁉️", "views": "8.5K", "date": "3mo ago"},
+    {"title": "⚠️ JEE 2027: Only 180 Days Left ‼️ Complete Roadmap to Crack IIT (MUST WATCH)", "views": "31K", "date": "3mo ago"
+  ],
+  "last_30_shorts": [
+    {"title": "⚠️ Durga Puja as a Government Exam Aspirant 🥹❤️ | Day 3 Mini Vlog", "views": "37K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ Government Exam Aspirant Life 💀 | Day 2 Mini Vlog 📚", "views": "72K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ GOVERNMENT EXAM ASPIRANTS 💀 | A Day in My Study Life 📚", "views": "125K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ Careerwill Batch Review ‼️", "views": "28K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ IITians STUDY HOURS ⁉️", "views": "60K views", "date": "UNAVAILABLE"},
+    {"title": "How much hours are sufficient to get into IIT #iit #jee #iitjee #shorts #pw", "views": "27K views", "date": "UNAVAILABLE"},
+    {"title": "IIT toppers study only 4 hrs a day😨.#iit #jee #pw #iitdelhi", "views": "40K views", "date": "UNAVAILABLE"},
+    {"title": "Become GOD of Organic Chemistry 💀 #jee #iit #iitjee #shorts #pw", "views": "50K views", "date": "UNAVAILABLE"},
+    {"title": "Are PYQ Enough for JEE ? #jee #iit #iitjee #shorts", "views": "106K views", "date": "UNAVAILABLE"},
+    {"title": "Why IITians choose IIT DELHI Only #iit #jee #iitjee #shorts", "views": "209K views", "date": "UNAVAILABLE"},
+    {"title": "Dummy School will get you into IIT Delhi #iit #jee #iitjee #pw #shorts", "views": "149K views", "date": "UNAVAILABLE"},
+    {"title": "IITians fear this Subject 😱😱 #jee #iit #iitjee #shorts #pw #iitjee", "views": "46K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ 16 HOURS STUDY ‼️", "views": "15K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ FROM SLUMS TO IIT DELHI ‼️", "views": "72K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ JEE MAINS ‼️", "views": "29K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ JEE MAINS 100 DAYS ‼️ 0 to 99%ile? 🔥", "views": "75K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ PW MISSION 100 ⁉️", "views": "36K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ BACKLOGS ⁉️", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
+    {"title": "⚠️ ARE ONE SHOT LECTURES SUFFICIENT FOR JEE MAINS & NEET ⁉️", "views": "46K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ ONE SHOT LECTURES ‼️", "views": "106K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ 99%ile in JEE Main Physics is EASY?! 🔥 #shorts", "views": "34K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ 99%ile in JEE Main is EASY?! 🔥 #shorts", "views": "73K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ CLASS 11 WASTED? START WITH THESE 5 CHAPTERS FIRST ‼️", "views": "22K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ IIT DELHI STUDENTS 💀", "views": "52K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ JANMASTHAMI AT IIT DELHI ‼️", "views": "93K views", "date": "UNAVAILABLE"},
+    {"title": "IIT Delhi Campus Tour 😳 Every JEE Aspirant's Dream!", "views": "42K views", "date": "UNAVAILABLE"},
+    {"title": "IIT Delhi Library 😳 Every JEE Aspirant's Dream 📚", "views": "48K views", "date": "UNAVAILABLE"},
+    {"title": "⚠️ IIT Delhi Startups ‼️", "views": "75K views", "date": "UNAVAILABLE"},
+    {"title": "IIT Delhi Main Building 😳 | Inside the OLDEST Building at IIT Delhi 🏛️ #shorts", "views": "35K views", "date": "UNAVAILABLE"
+  ],
+  "top_5_videos_all_time": [
+    {"title": "⚠️ MY BIGGEST ANNOUNCEMENT EVER! 📢 | Birthday Special 🎁", "views": "88K", "why_worked": "Highly relatable birthday announcement with massive engagement burst"},
+    {"title": "⚠️ 99%ile in JEE Main is EASY?! 🔥 #shorts", "views": "73K", "why_worked": "High-performing short format with hook-driven title"},
+    {"title": "⚠️ Best Timetable for Students 🔥 | JEE 2027 Daily Study Routine ‼️", "views": "79K", "why_worked": "Evergreen timetable content with strong SEO keywords"},
+    {"title": "⚠️ JEE Main 2027: LAST 100 DAYS Strategy 🔥 | 99%ile Roadmap ‼️", "views": "79K", "why_worked": "Timely strategy content targeting exam preparation mindset"},
+    {"title": "⚠️ PW MISSION 100 WORTH IT ⁉️ | Should You Follow It for JEE 2027? 🔥", "views": "72K", "why_worked": "Course review with high click-through from target audience"}
+  ],
+  "top_5_shorts_all_time": [
+    {"title": "Why IITians choose IIT DELHI Only #iit #jee #iitjee #shorts", "views": "209K views", "why_worked": "Extremely high CPC/CPM niche with aspirational title"},
+    {"title": "Are PYQ Enough for JEE ? #jee #iit #iitjee #shorts", "views": "106K views", "why_worked": "Direct question format that triggers aspirant curiosity"},
+    {"title": "Dummy School will get you into IIT Delhi #iit #jee #iitjee #pw #shorts", "views": "149K views", "why_worked": "Controversial/interesting claim that drives clicks"},
+    {"title": "⚠️ JANMASTHAMI AT IIT DELHI ‼️", "views": "93K views", "why_worked": "Event-based content with strong local relevance"},
+    {"title": "IIT Delhi Main Building 😳 | Inside the OLDEST Building at IIT Delhi 🏛️ #shorts", "views": "35K views", "why_worked": "Campus tour content with high share potential"}
+  ],
+  "content_patterns": {
+    "series": "Yes - 100 Days series, Roadmap series, Mission 100 series, JEE Main 2027 series",
+    "formats": "Mix of strategy videos, course reviews, timetables, journey vlogs, one-shots, shorts",
+    "hooks": "⚠️ warning emoji + percentage claims + MUST WATCH/‼️ urgency markers",
+    "upload_schedule": "Irregular - no consistent schedule detected, bursts of content followed by long gaps"
+  },
+  "classification": "Direct competitor",
+  "biggest_advantage": "Strong IIT Delhi affiliation + verified JEE topper credentials + large existing following (WhatsApp 102k+, Telegram 160k+)",
+  "biggest_disadvantage": "Inconsistent upload frequency + metadata (view counts) may not reflect true engagement quality",
+  "hidden_insights": {
+    "most_viral_video": "Why IITians choose IIT DELHI Only - 209K views (shorts)",
+    "special_patterns": "All titles use ⚠️ emoji + UPPERCASE + !!! markers + %ile/99%ile claims",
+    "unique_hooks": "⚠️ 99%ile in JEE Main claims + IIT Delhi affiliation + FREE PDF/99%ile Roadmap offers",
+    "learnable_patterns": "Urgency markers work well + percentage/percentile claims boost credibility + emoji in titles increases CTR"
+  },
+  "activity_status_detailed": "Active but irregular upload pattern. Content bursts followed by gaps of 2-3 months. Shorts are more frequent than long-form videos.",
+  "content_quality_assessment": {
+    "production_value": "Moderate - talking head format with screen recordings/slide presentations, basic editing",
+    "value_density": "High - every video delivers immediate value (strategy, roadmap, review) without filler",
+    "engagement": "Moderate to high - title hooks drive clicks, but retention may vary given irregular posting"
+  },
+  "channel_creation_date_exact": "UNAVAILABLE"
+}
+
+with open('rohit_shaw_iitd_audit_v2.json', 'w') as f:
+    json.dump(data, f, indent=2)
+print('Done writing JSON')

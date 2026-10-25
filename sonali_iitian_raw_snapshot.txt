@@ -1,0 +1,52 @@
+ABOUT PAGE DATA (from browser_navigate):
+- Channel name: Sonali [IITian]
+- Handle: @Sonaliikri
+- Channel ID: UCVX-Gq2CvQ93uy63izL3I5g
+- Subscriber count: 902 (from about page "902 subscribers")
+- Total videos: 19 (from about page "19 videos")
+- Channel description: "Just here to help you become a better version of yourself✌. On this Channel, I'll be sharing career advice, my personal experiences, daily life vlogs and fashion ideas."
+
+FROM /about PAGE SNAPSHOT - additional data visible:
+- "5:54" upload dates for videos
+- Views counts for each video visible in the grid
+
+VIDEOS PAGE (/videos) - 19 videos listed with:
+1. Last 10 days = 50+ in Physics 🔥 | Scoring Chapters&2024 Paper Analysis | JEE Advanced 2025 #iit - 6:34, 2.1K views
+2. How to Score 50+/120 in Maths🔥 | Most Important Chapters&BonusTips | JEE Advanced 25 #iit #jee - 5:54, 4.2K views
+3. 91%ile to IIT🔥 | My last 15 days JEE Advanced Strategy | #jeeadvanced2025 #iit - 8:00, 16K views
+4. Best Timetable to score 200+ in JEE 2026 | Self Study of 10 hours - 11:10, 730 views
+5. 63%ile to IIT (Without Coaching) | Drop Year Strategy for JEE 2026🔥 - 6:57, 5.1K views
+6. Only 63 %ile in JEE? | Still Made it to IIT 🔥 | My Drop Year Experience - 6:40, 30K views
+7. Only 30 Days Left 🥲? Crack JEE Advanced 2025 with THIS Plan!🔥 - 5:50, 3.2K views
+8. They Said I Couldn't Crack JEE… But I Proved Them Wrong! | JEE Advanced 2025 Motivation 🔥🔥 - 2:55, 6.9K views
+9. GRWM for my IIT FAREWELL✨ #farewell #trending #iit #shortsfeed #motivation #shorts #viralvideo - 6.4K views
+10. Another Mini Vlog💃 #trending #iit #shorts #motivation #funny #memes #viralvideo #2025 - 3.3K views
+
+SHORTS PAGE (/shorts) - shorts listed:
+1. ⚠️Warning for JEE Advanced Aspirants! #iit #neet #shorts #motivation #trending - 1.7K views
+2. Goodbye, IIT 😭 #shorts #trending #college #iit #neet #motivation - 15K views
+3. GRWM for my IIT FAREWELL✨ #farewell #trending #iit #shortsfeed #motivation #shorts #viralvideo - 6.4K views
+4. Another Mini Vlog💃 #trending #iit #shorts #motivation #funny #memes #viralvideo #2025 - 3.3K views
+5. TOP 1% also Fail ❌ But... #motivation #aspirants #trending #jee #neet #shorts #iit #aiims #video - 5.6K views
+6. #shorts #motivation #trending #viralvideo #shortsfeed #trendingshorts #life - 2.5K views
+7. IIT Night Life🔥 | Mini Vlog #iit #funny #trending #memes #viralvideo #shortsfeed #girls #motivation - 4K views
+8. IITians Supremacy🔥🥶 | JEE Motivation #iit #trending #motivation #jee #viralvideo #viralshorts #girls - 60K views
+9. Just IIT Things ☠️ | IITs are worst #engineering #jokes #girls #trending #trendingshorts #iit #fun - 11K views
+10. IIT-JEE Book #physics #maths #jeeadvanced #memes #iit #trending #viralshorts #shortsfeed #music - 4.8K views
+
+LATEST PAGE - shows same videos in reverse chronological order
+
+FROM /about PAGE - creation/organic data visible:
+- The about page shows "902 subscribers" and "19 videos"
+- Channel description text visible
+- LinkedIn link present
+
+NOW I NEED:
+- Channel creation date (EXACT from about page "Joined MM YYYY" or first upload proxy)
+- First video upload date
+- Last upload date
+- Total shorts count
+- Exact last 30 videos (we have 19, so just 19)
+- Exact last 30 shorts (we have 10 visible, might be more)
+- Owner research data
+- etc.

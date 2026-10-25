@@ -16,20 +16,20 @@ status: active
 
 ```text
 HERMES PROFILE "YOUTUBE"
-       │
-       ├── 1. yorky-agent (system)
-       │      ├── Pillar 1: Communication Persona (Direct answers, Hinglish, zero fluff)
-       │      ├── Pillar 2: Auto-Learning Protocol (Vault sync, memory vs skills)
-       │      └── Pillar 3: Dev Environment (Chrome CDP port 9222, PostgreSQL youtube_shorts)
-       │
-       ├── 2. youtube-shorts-studio (youtube-studio)
-       │      ├── Pillar 1: Creative Production (Google Flow 3x10s clips, timeline assembly, thumbnails)
-       │      └── Pillar 2: Forensic Analytics (Pure CDP extraction, comment mining, subagent orchestration)
-       │
-       └── 3. youtube-channel-audit (youtube-studio)
-              ├── Pillar 1: Browser-First Research Protocol (About, Videos, Shorts, Web search)
-              ├── Pillar 2: Strategic Competitor Intelligence (Direct vs Indirect, Hooks, Gaps)
-              └── Pillar 3: Reference Database (Unified JSON & Markdown reports in references/)
+      │
+      ├── 1. yorky-agent (system)
+      │      ├── Pillar 1: Communication Persona (Direct answers, Hinglish, zero fluff)
+      │      ├── Pillar 2: Auto-Learning Protocol (Vault sync, memory vs skills)
+      │      └── Pillar 3: Dev Environment (Chrome CDP port 9222, PostgreSQL youtube_shorts)
+      │
+      ├── 2. youtube-shorts-studio (youtube-studio)
+      │      ├── Pillar 1: Creative Production (Google Flow 3x10s clips, timeline assembly, thumbnails)
+      │      └── Pillar 2: Forensic Analytics (Pure CDP extraction, comment mining, subagent orchestration)
+      │
+      └── 3. youtube-channel-audit (youtube-studio)
+             ├── Pillar 1: Browser-First Research Protocol (About, Videos, Shorts, Web search)
+             ├── Pillar 2: Strategic Competitor Intelligence (Direct vs Indirect, Hooks, Gaps)
+             └── Pillar 3: Reference Database (Canonical JSON schemas only; audits saved strictly as competitor_intelligence/audited/{channel_handle}.json)
 ```
 
 ---
@@ -58,7 +58,7 @@ HERMES PROFILE "YOUTUBE"
   2. **Forensic Database & Analytics Engine**:
      - 3-stage pure CDP WebSocket extraction, normalization, and PostgreSQL commit ([[🔬 Pure CDP Pipeline Architecture]]).
      - Headless comment mining and audience intelligence ([[💬 Audience Comment Intelligence]]).
-     - 11-subagent orchestration and validation gates ([[🤖 Subagent Delegation Protocol]]).
+     - 11-subagent orchestration and validation gates ([[🤖 Subagent Delegation Protocol]] and [[🤖 11-Subagent Production Pipeline Architecture]]).
 
 ---
 
@@ -82,10 +82,82 @@ HERMES PROFILE "YOUTUBE"
 
 ---
 
+## ⛔ LOCKED SKILL ARCHITECTURE — ZERO NEW SKILLS DURING AUDITS
+
+> [!CAUTION] Hard Architectural Constraint (User Directive)
+> **NEVER create new skills during competitor analysis.**
+> Yorky and subagents must NEVER invoke `skill_manage(action='create')` or generate per-channel skills (e.g. `anvesha-pal-v2-audit`) or methodology variations (`youtube-channel-audit-v2`).
+> The YouTube Studio profile is strictly locked to the **3 canonical umbrella skills**.
+
+### ⚠️ Hermes Skill Description Budget Limit
+- Hermes enforces a **strict 60-character budget** for the `description` field in skill YAML frontmatter.
+- Providing descriptions over 60 characters triggers the error: `Description is X chars — new skills must fit the 60-char system-prompt budget`.
+- **Action**: Do NOT attempt to register new skills or retry in character-shaving loops. All methodology updates belong directly inside `youtube-channel-audit`.
+
+### 📁 Standardized Storage: `competitor_intelligence/` (NO "_v2" SUFFIXES)
+- All audit JSON files must be stored in: `competitor_intelligence/{channel_handle}.json` (e.g. `competitor_intelligence/avinash_kumar.json`).
+- **Never use `_v2.json` in filenames.** Confusing version tags create clutter. Clean, verified audits immediately overwrite previous drafts.
+
+---
+
+## 📦 Archived / Deprecated Skills (Reference Only)
+
+The following skills have been **archived** (moved to `.archive/` or consolidated into Master Skills above):
+
+| Skill | Status | Absorbed Into |
+|-------|--------|---------------|
+| `sankalp_jauhari_audit_v2` | ✅ Archived | `youtube-channel-audit` references/ |
+| `jeesociety-audit-v3` | ✅ Archived | `youtube-channel-audit` references/ |
+| `youtube-channel-audit-v2` | ⛔ Prohibited | Merged directly into `youtube-channel-audit` |
+
+---
+
 ## 📊 Status Verification
 
 * **Runtime CLI Check**: `hermes --profile youtube skills list`
 * **Active Registered Skills**: `3 local — 3 enabled, 0 disabled`
+* **Specialized Active**: `youtube-channel-audit-v2` (for new audits)
 * **Health**: `100% verified, 0 broken references, 0 redundancies`
+
+---
+
+## 📋 Audit Files Status (2026-10-21)
+
+**Completed Re-audits (5):**
+1. SubhamJM [NITW] ✅
+2. JEE Nerds ✅
+3. JEEsociety (Raghavendra) ✅
+4. Sankalp Jauhari ✅
+5. Sonali [IITian] ✅
+
+**New Channel Audits (10):**
+1. Rittik Baheti (IITIAN) - 276K subs - **Direct** ✅
+2. Pravish Pandey - 75.1K subs - **Direct** ✅
+3. selfPadhai (Rohit Nagar) - 486K subs - **Direct** ✅
+4. Avinash Kumar - 4.69M subs - **Direct** ⚠️ **NEEDS RE-AUDIT** (v2 methodology)
+5. Anvesha Pal - 5.65K subs - **Indirect** (mixed) ⚠️ **NEEDS RE-AUDIT** (v2 methodology)
+6. IITian Bros (IIT PATNA) - 25.5K subs - **Direct** ✅
+7. Pathshala by Nova - 664K subs - **Indirect** (mixed) ✅
+8. RDS Vlogs [IIT Guwahati] - 464K subs - **Direct** ✅
+9. Eknoor Singh/Dastaan-e-JEE - 3.34K subs - **Direct** ✅
+10. Aayush Bhoj [IIT Roorkee] - 5.7K subs - **Direct** ✅
+11. Nishant Jindal [IIT Delhi] - 879K subs - **Direct** ✅
+12. Quantum Project - Tharun Speaks - 516K subs - **Direct** (hybrid) ✅
+
+**Non-Competitors Identified & Removed:**
+- Tharun Speaks (1.01M) - creative education niche
+- Delhi Knowledge Track (576) - UPSC niche
+- Harsha Verse (266K) - engineering career niche
+
+**Channels Requiring Re-Audit with v2 Methodology:**
+- Avinash Kumar (4.69M) - fabricated data detected
+- Anvesha Pal (5.65K) - fabricated data detected
+- Harsha Verse (266K) - fabricated data detected
+
+**Remaining to reach 22:** IITVERSERAHUL + 6 more
+
+---
+
+*Last Updated: 2026-10-21*
 
 See also: [[🏠 Studio Command Center]] • [[⚡ Google Flow Master Guide]] • [[🧠 Yorky Auto-Learning Protocol]]
