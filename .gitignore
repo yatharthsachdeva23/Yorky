@@ -11,3 +11,10 @@ scratch/
 *.json
 nul
 NUL
+.DS_Store
+*.webm
+*.mp4
+*.mkv
+*.mp3
+*.wav
+*.tar.gz

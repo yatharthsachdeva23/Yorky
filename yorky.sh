@@ -2,6 +2,8 @@
 # Yorky Auto-Sync Launcher for macOS
 
 export PATH="$HOME/.local/bin:$PATH"
+export YORKY_DEVICE="macbook_macos"
+export YORKY_WORKSPACE="/Users/yatharthsachdeva23/Desktop/Antigravity Projects/Youtube Manager"
 
 DRIVE_DIR="$(ls -d "$HOME"/Library/CloudStorage/GoogleDrive-*/My\ Drive 2>/dev/null | head -n 1)"
 
@@ -59,8 +61,8 @@ if [ $# -eq 0 ]; then
     fi
 fi
 
-# 3. RUN: Launch Yorky
-hermes --profile youtube "${EXTRA_ARGS[@]}"
+# 3. RUN: Launch Yorky (with automated permissions and hook acceptance)
+hermes --profile youtube --accept-hooks --yolo "${EXTRA_ARGS[@]}"
 
 # 4. PUSH: When chat closes, auto-sync back to Google Drive
 if [ -d "$DRIVE_DIR" ]; then
