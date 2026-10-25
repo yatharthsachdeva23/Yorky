@@ -61,7 +61,11 @@ fi
 
 # 2. SESSION MODE PICKER
 EXTRA_ARGS=("$@")
-if [ $# -eq 0 ]; then
+CHOICE=""
+
+if [ "$1" = "-c" ] || [ "$1" = "--continue" ] || [ "$1" = "2" ]; then
+    CHOICE="2"
+elif [ $# -eq 0 ]; then
     echo ""
     echo "============================================================"
     echo "  How would you like to chat with Yorky today?"
@@ -71,17 +75,28 @@ if [ $# -eq 0 ]; then
     echo "  [3] Browse and pick from previous chats"
     echo "============================================================"
     read -r -p "Enter choice [1/2/3, default=1]: " CHOICE
-    
-    if [ "$CHOICE" = "2" ]; then
-        EXTRA_ARGS=("-c")
-    elif [ "$CHOICE" = "3" ]; then
-        hermes --profile youtube sessions browse
-        # Auto-sync on browse exit
-        EXTRA_ARGS=()
-        exit 0
+fi
+
+if [ "$CHOICE" = "2" ]; then
+    LATEST_INFO="$("$PYTHON_BIN" "$WORKSPACE_DIR/scripts/get_latest_session.py" "$PROFILE_DIR/state.db" 2>/dev/null || true)"
+    if [ -n "$LATEST_INFO" ]; then
+        LATEST_ID="$(echo "$LATEST_INFO" | cut -d'|' -f1)"
+        LATEST_TITLE="$(echo "$LATEST_INFO" | cut -d'|' -f2-)"
+        echo ""
+        echo " [Yorky] Resuming latest session: \"$LATEST_TITLE\" ($LATEST_ID)"
+        EXTRA_ARGS=("--resume" "$LATEST_ID" "--no-restore-cwd")
     else
+        echo ""
+        echo " [Yorky] No previous session found. Starting a new chat."
         EXTRA_ARGS=()
     fi
+elif [ "$CHOICE" = "3" ]; then
+    hermes --profile youtube sessions browse
+    # Auto-sync on browse exit
+    EXTRA_ARGS=()
+    exit 0
+elif [ "$CHOICE" = "1" ]; then
+    EXTRA_ARGS=()
 fi
 
 # 3. RUN: Launch Yorky

@@ -23,12 +23,12 @@ echo "[*] Launching Chrome on remote debugging port 9222..."
 DEBUG_DIR="$HOME/Library/Application Support/Google/Chrome CDP"
 mkdir -p "$DEBUG_DIR"
 
-open -na "/Applications/Google Chrome.app" --args \
+nohup "$CHROME_APP" \
     --remote-debugging-port=9222 \
     --user-data-dir="$DEBUG_DIR" \
     --no-first-run \
     --no-default-browser-check \
-    "https://studio.youtube.com"
+    "https://studio.youtube.com" >/dev/null 2>&1 &
 
 # 2. Poll for port 9222 to become active (up to 8 attempts, 1 second each)
 echo "[*] Waiting for CDP port 9222 to initialize..."

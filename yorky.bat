@@ -9,6 +9,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Actio
 
 :: Step 2: Determine session mode
 set "EXTRA_ARGS=%*"
+set "CHOICE="
+
+if "%~1"=="-c" set "CHOICE=2"
+if "%~1"=="--continue" set "CHOICE=2"
+if "%~1"=="2" set "CHOICE=2"
 
 if "%~1"=="" (
     echo.
@@ -20,15 +25,29 @@ if "%~1"=="" (
     echo   [3] Browse and pick from previous chats
     echo ============================================================
     set /p "CHOICE=Enter choice [1/2/3, default=1]: "
-    
-    if "%CHOICE%"=="2" (
-        set "EXTRA_ARGS=-c"
-    ) else if "%CHOICE%"=="3" (
-        hermes --profile youtube sessions browse
-        goto :POST_CHAT
+)
+
+if "%CHOICE%"=="2" (
+    set "LATEST_ID="
+    set "LATEST_TITLE="
+    for /f "tokens=1* delims=|" %%a in ('powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action get-latest-id') do (
+        set "LATEST_ID=%%a"
+        set "LATEST_TITLE=%%b"
+    )
+    if not "%LATEST_ID%"=="" (
+        echo.
+        echo  [Yorky] Resuming latest session: "%LATEST_TITLE%" ^(%LATEST_ID%^)
+        set "EXTRA_ARGS=--resume %LATEST_ID% --no-restore-cwd"
     ) else (
+        echo.
+        echo  [Yorky] No previous session found. Starting a new chat.
         set "EXTRA_ARGS="
     )
+) else if "%CHOICE%"=="3" (
+    hermes --profile youtube sessions browse
+    goto :POST_CHAT
+) else if "%CHOICE%"=="1" (
+    set "EXTRA_ARGS="
 )
 
 :: Step 3: Run Hermes Yorky session (with automated permissions and hook acceptance)

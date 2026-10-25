@@ -1,6 +1,6 @@
 param (
     [Parameter(Mandatory=$true)]
-    [ValidateSet("pull", "push")]
+    [ValidateSet("pull", "push", "get-latest-id")]
     [string]$Action
 )
 
@@ -9,6 +9,7 @@ $LocalProfile = "C:\Users\DELL\AppData\Local\hermes\profiles\youtube"
 $StateDb = Join-Path $LocalProfile "state.db"
 $PythonExe = "C:\Users\DELL\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe"
 $MergeScript = Join-Path $PSScriptRoot "scripts\merge_sessions.py"
+$GetLatestScript = Join-Path $PSScriptRoot "scripts\get_latest_session.py"
 $TempDir = Join-Path $env:TEMP "yorky_merge_temp"
 
 if ($Action -eq "pull") {
@@ -94,5 +95,9 @@ if ($Action -eq "pull") {
         } finally {
             if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
         }
+    }
+} elseif ($Action -eq "get-latest-id") {
+    if (Test-Path $StateDb) {
+        & $PythonExe $GetLatestScript $StateDb
     }
 }
