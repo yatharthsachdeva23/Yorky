@@ -1,5 +1,6 @@
 @echo off
 setlocal
+chcp 65001 >nul
 
 set "YORKY_DEVICE=windows_laptop"
 set "YORKY_WORKSPACE=C:\Desktop\Antigravity Projects\YouTube Manager"
@@ -33,7 +34,7 @@ if "%CHOICE%"=="" (
 if "%CHOICE%"=="1" (
     echo.
     echo ============================================================
-    echo   🐕 Launching Yorky (Brand New Chat)...
+    echo   🐕 Launching Yorky [Brand New Chat]...
     echo ============================================================
     echo.
     set "EXTRA_ARGS="
@@ -58,7 +59,7 @@ if "%CHOICE%"=="1" (
     ) else (
         echo.
         echo ============================================================
-        echo   🐕 Launching Yorky (Starting fresh session)...
+        echo   🐕 Launching Yorky [Starting fresh session]...
         echo ============================================================
         echo.
         set "EXTRA_ARGS="

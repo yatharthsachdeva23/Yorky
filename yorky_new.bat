@@ -1,5 +1,6 @@
 @echo off
 setlocal
+chcp 65001 >nul
 
 set "YORKY_DEVICE=windows_laptop"
 set "YORKY_WORKSPACE=C:\Desktop\Antigravity Projects\YouTube Manager"
@@ -9,7 +10,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Actio
 
 echo.
 echo ============================================================
-echo   🐕 Yorky (Brand New Chat)
+echo   🐕 Yorky [Brand New Chat]
 echo   Starting a clean conversation...
 echo ============================================================
 echo.

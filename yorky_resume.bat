@@ -1,5 +1,6 @@
 @echo off
 setlocal
+chcp 65001 >nul
 
 set "YORKY_DEVICE=windows_laptop"
 set "YORKY_WORKSPACE=C:\Desktop\Antigravity Projects\YouTube Manager"
@@ -18,7 +19,7 @@ for /f "tokens=1* delims=|" %%a in ('powershell -NoProfile -ExecutionPolicy Bypa
 if not "%LATEST_ID%"=="" (
     echo.
     echo ============================================================
-    echo   🐕 Yorky (Sync ^& Resume)
+    echo   🐕 Yorky [Sync ^& Resume]
     echo   Resuming: "%LATEST_TITLE%"
     echo ============================================================
     echo.
@@ -26,7 +27,7 @@ if not "%LATEST_ID%"=="" (
 ) else (
     echo.
     echo ============================================================
-    echo   🐕 Yorky (Starting fresh session)...
+    echo   🐕 Yorky [Starting fresh session]...
     echo ============================================================
     echo.
     hermes --profile youtube --accept-hooks --yolo
