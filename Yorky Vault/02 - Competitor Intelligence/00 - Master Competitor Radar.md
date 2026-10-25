@@ -2,7 +2,7 @@
 
 > **Preservation Architecture**: Two isolated intelligence zones tracking pure peer mentors, admission counselors, and exam mechanics authorities.  
 > **Strict Rules**: **Zero Academic Teaching** (no classroom lectures). **Zero Pure Entertainment / Bike Vlogging**. Clean, immutable snapshots preserved by ISO date (`history/YYYY-MM-DD_audit.json`).
-> **Total Active Competitors Tracked**: **22 Channels** (16 Direct, 6 Indirect). Target Universe: 25 Channels.
+> **Total Active Competitors Tracked**: **21 Channels** (15 Direct, 6 Indirect). Target Universe: 25 Channels.
 
 ---
 
@@ -20,7 +20,7 @@
 | **Kalpit Veerwal** | `@kalpitveerwalyt` | IIT Bombay | `72.6k subscribers` | 2026-10-22 | Verified AIR 1 JEE 2017 - maximum credibility in JEE niche; IIT B... | [kalpit_veerwal](direct_competitors/kalpit_veerwal/active_insights.md) |
 | **Nishant Jindal [IIT Delhi]** | `@realnishantjindal` | IIT Delhi (verified from about page) | `879K` | 2026-10-22 | Access to experienced faculty (Vibrant Academy teachers), AIR 1 c... | [nishant_jindal](direct_competitors/nishant_jindal/active_insights.md) |
 | **Pravish Pandey** | `@PravishPandeyPP` | UNAVAILABLE - not verified from about page | `75.1K` | 2026-10-22 | Highly targeted audience (JEE/NEET/Class 10 students); strong eng... | [pravish_pandey](direct_competitors/pravish_pandey/active_insights.md) |
-| **RDS Vlogs [IIT Guwahati]** | `@in_rdssingh` | IIT Guwahati | `464K` | 2026-10-22 | IIT Guwahati graduate credibility + verified badge + consistent J... | [rds_vlogs](direct_competitors/rds_vlogs/active_insights.md) |
+
 | **Rittik Baheti(IITIAN)** | `@RittikBaheti` | IIT Dhanbad | `276K` | 2026-10-22 | Verified JEE qualified creator from IIT Dhanbad, massive audience... | [rittik_baheti](direct_competitors/rittik_baheti/active_insights.md) |
 | **Rohit Shaw [IITD]** | `@RohitShawIITD` | IIT Delhi - Mathematics and Computing | `251K` | 2026-10-22 | Strong IIT Delhi affiliation + verified JEE topper credentials + ... | [rohit_shaw](direct_competitors/rohit_shaw/active_insights.md) |
 | **selfPadhai - Rohit Nagar** | `@selfpadhai` | NSUT Delhi (Netaji Subhas University of Technology) | `486K` | 2026-10-22 | 100% pure strategy (no teaching); NSUT Delhi credibility; JEE 208... | [selfpadhai](direct_competitors/selfpadhai/active_insights.md) |
