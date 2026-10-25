@@ -1,0 +1,16 @@
+# Cross-platform Git line endings handling
+* text=auto
+
+# Scripts: Ensure correct line endings per platform
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Markdown and source files
+*.md text
+*.py text
+*.txt text
+*.yaml text
+*.yml text
+*.json text
