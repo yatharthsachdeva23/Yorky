@@ -16,7 +16,7 @@ echo ============================================================
 echo.
 
 :: 2. Launch new Hermes session
-hermes --profile youtube --accept-hooks --yolo
+hermes --profile youtube --accept-hooks
 
 :: 3. Auto-sync back to Google Drive upon chat close
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push

@@ -23,14 +23,14 @@ if not "%LATEST_ID%"=="" (
     echo   Resuming: "%LATEST_TITLE%"
     echo ============================================================
     echo.
-    hermes --profile youtube --accept-hooks --yolo --resume %LATEST_ID% --no-restore-cwd
+    hermes --profile youtube --accept-hooks --resume %LATEST_ID% --no-restore-cwd
 ) else (
     echo.
     echo ============================================================
     echo   🐕 Yorky [Starting fresh session]...
     echo ============================================================
     echo.
-    hermes --profile youtube --accept-hooks --yolo
+    hermes --profile youtube --accept-hooks
 )
 
 :: 3. Auto-sync back to Google Drive upon chat close

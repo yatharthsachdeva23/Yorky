@@ -67,7 +67,7 @@ if "%CHOICE%"=="1" (
 )
 
 :: Step 3: Run Hermes Yorky session
-hermes --profile youtube --accept-hooks --yolo %EXTRA_ARGS%
+hermes --profile youtube --accept-hooks %EXTRA_ARGS%
 
 :POST_CHAT
 :: Step 4: Auto-sync updated database and memory back to Google Drive

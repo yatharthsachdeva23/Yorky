@@ -8,7 +8,6 @@ def merge_databases(local_db_path, incoming_db_path):
     if not incoming_p.exists():
         return 0, 0
     if not local_p.exists():
-        # If local doesn't exist, just copy incoming
         import shutil
         shutil.copy2(incoming_p, local_p)
         return -1, -1
@@ -17,23 +16,22 @@ def merge_databases(local_db_path, incoming_db_path):
     cur = conn.cursor()
     cur.execute(f"ATTACH DATABASE '{incoming_p}' AS incoming")
     
-    # 1. Sessions to merge
+    # Get column names for messages (excluding auto-increment primary key 'id')
+    cur.execute("PRAGMA incoming.table_info(messages)")
+    msg_cols = [c[1] for c in cur.fetchall() if c[1] != 'id']
+    msg_cols_str = ", ".join(msg_cols)
+
+    # 1. Brand New Sessions to merge
     cur.execute("SELECT id FROM incoming.sessions WHERE id NOT IN (SELECT id FROM sessions)")
     new_sessions = [r[0] for r in cur.fetchall()]
     
     msg_count = 0
     if new_sessions:
-        # Get column names for sessions
         cur.execute("PRAGMA incoming.table_info(sessions)")
         sess_cols = [c[1] for c in cur.fetchall()]
         cols_str = ", ".join(sess_cols)
         
         cur.execute(f"INSERT OR IGNORE INTO sessions ({cols_str}) SELECT {cols_str} FROM incoming.sessions WHERE id NOT IN (SELECT id FROM sessions)")
-        
-        # Get column names for messages (excluding auto-increment primary key 'id')
-        cur.execute("PRAGMA incoming.table_info(messages)")
-        msg_cols = [c[1] for c in cur.fetchall() if c[1] != 'id']
-        msg_cols_str = ", ".join(msg_cols)
         
         for sid in new_sessions:
             cur.execute(f"""
@@ -43,6 +41,31 @@ def merge_databases(local_db_path, incoming_db_path):
                 ORDER BY id ASC
             """, (sid,))
             msg_count += cur.rowcount
+
+    # 1b. Intra-session merge for existing sessions continued on another device
+    cur.execute("SELECT id FROM incoming.sessions WHERE id IN (SELECT id FROM sessions)")
+    common_sessions = [r[0] for r in cur.fetchall()]
+    for sid in common_sessions:
+        cur.execute(f"""
+            INSERT INTO messages ({msg_cols_str})
+            SELECT {msg_cols_str} FROM incoming.messages im
+            WHERE im.session_id = ?
+              AND NOT EXISTS (
+                  SELECT 1 FROM messages m
+                  WHERE m.session_id = im.session_id
+                    AND m.timestamp = im.timestamp
+                    AND m.role = im.role
+              )
+            ORDER BY im.id ASC
+        """, (sid,))
+        if cur.rowcount > 0:
+            msg_count += cur.rowcount
+            cur.execute("""
+                UPDATE sessions
+                SET last_activity_at = MAX(sessions.last_activity_at, (SELECT last_activity_at FROM incoming.sessions WHERE id = sessions.id)),
+                    message_count = (SELECT count(*) FROM messages WHERE session_id = sessions.id)
+                WHERE id = ?
+            """, (sid,))
 
     # 2. Also merge system_prompts if present
     try:
@@ -81,4 +104,4 @@ if __name__ == "__main__":
         print("Usage: merge_sessions.py <local_db> <incoming_db>")
         sys.exit(1)
     sess_c, msg_c = merge_databases(sys.argv[1], sys.argv[2])
-    print(f"Merged {sess_c} sessions and {msg_c} messages successfully.")
+    print(f"Merged {sess_c} new sessions and {msg_c} messages successfully.")
