@@ -1,11 +1,12 @@
-# Create Desktop Shortcut for Yorky with Custom Mascot Icon
+# Create Dedicated Desktop Shortcuts for Yorky
 $WshShell = New-Object -ComObject WScript.Shell
 
 $ProjectDir = "C:\Desktop\Antigravity Projects\YouTube Manager"
-$YorkyBat = Join-Path $ProjectDir "yorky.bat"
-$YorkyIco = Join-Path $ProjectDir "yorky.ico"
+$ResumeBat = Join-Path $ProjectDir "yorky_resume.bat"
+$NewBat = Join-Path $ProjectDir "yorky_new.bat"
+$SyncIco = Join-Path $ProjectDir "assets\yorky_sync.ico"
+$NewIco = Join-Path $ProjectDir "assets\yorky_new.ico"
 
-# Clean up any old or duplicate shortcuts first
 $DesktopDirs = @(
     [Environment]::GetFolderPath("Desktop"),
     "C:\Users\DELL\Desktop",
@@ -13,21 +14,33 @@ $DesktopDirs = @(
 ) | Select-Object -Unique | Where-Object { Test-Path $_ }
 
 foreach ($dir in $DesktopDirs) {
-    # Remove old duplicate if exists
-    $oldDuplicate = Join-Path $dir "Yorky (Resume Latest).lnk"
-    if (Test-Path $oldDuplicate) {
-        Remove-Item $oldDuplicate -Force -ErrorAction SilentlyContinue
+    # 1. Clean up old single/unlabeled shortcuts
+    foreach ($old in @("Yorky.lnk", "Yorky App.lnk")) {
+        $p = Join-Path $dir $old
+        if (Test-Path $p) { Remove-Item $p -Force -ErrorAction SilentlyContinue }
     }
 
-    # Create the single official Yorky Desktop App Shortcut
-    $shortcutPath = Join-Path $dir "Yorky.lnk"
-    $shortcut = $WshShell.CreateShortcut($shortcutPath)
-    $shortcut.TargetPath = $YorkyBat
-    $shortcut.WorkingDirectory = $ProjectDir
-    if (Test-Path $YorkyIco) {
-        $shortcut.IconLocation = "$YorkyIco,0"
+    # 2. Button 1: Yorky - Resume Latest (with sync icon badge!)
+    $resumePath = Join-Path $dir "Yorky - Resume Latest.lnk"
+    $resumeSc = $WshShell.CreateShortcut($resumePath)
+    $resumeSc.TargetPath = $ResumeBat
+    $resumeSc.WorkingDirectory = $ProjectDir
+    if (Test-Path $SyncIco) {
+        $resumeSc.IconLocation = "$SyncIco,0"
     }
-    $shortcut.Description = "Yorky - AI YouTube Manager"
-    $shortcut.Save()
-    Write-Host "Created single Desktop shortcut: $shortcutPath" -ForegroundColor Green
+    $resumeSc.Description = "Yorky - Sync & Resume Latest Chat"
+    $resumeSc.Save()
+    Write-Host "Created: $resumePath" -ForegroundColor Green
+
+    # 3. Button 2: Yorky - New Chat (with new chat icon badge!)
+    $newPath = Join-Path $dir "Yorky - New Chat.lnk"
+    $newSc = $WshShell.CreateShortcut($newPath)
+    $newSc.TargetPath = $NewBat
+    $newSc.WorkingDirectory = $ProjectDir
+    if (Test-Path $NewIco) {
+        $newSc.IconLocation = "$NewIco,0"
+    }
+    $newSc.Description = "Yorky - Start Brand New Chat"
+    $newSc.Save()
+    Write-Host "Created: $newPath" -ForegroundColor Green
 }
