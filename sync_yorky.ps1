@@ -4,7 +4,32 @@ param (
     [string]$Action
 )
 
-$DrivePkg = "G:\My Drive\yorky_profile_package.tar.gz"
+function Resolve-DrivePackage {
+    $candidates = @(
+        "G:\My Drive\yorky_profile_package.tar.gz",
+        (Join-Path $env:USERPROFILE "Google Drive\My Drive\yorky_profile_package.tar.gz"),
+        (Join-Path $env:USERPROFILE "GoogleDrive\My Drive\yorky_profile_package.tar.gz")
+    )
+    try {
+        $roots = (Get-PSDrive -PSProvider FileSystem).Root
+        foreach ($r in $roots) {
+            $c = Join-Path $r "My Drive\yorky_profile_package.tar.gz"
+            if ($candidates -notcontains $c) { $candidates += $c }
+        }
+    } catch {}
+
+    foreach ($cand in $candidates) {
+        if (Test-Path $cand) { return $cand }
+    }
+    # Brief retry in case virtual drive is warming up
+    Start-Sleep -Milliseconds 800
+    foreach ($cand in $candidates) {
+        if (Test-Path $cand) { return $cand }
+    }
+    return $candidates[0]
+}
+
+$DrivePkg = Resolve-DrivePackage
 $LocalProfile = "C:\Users\DELL\AppData\Local\hermes\profiles\youtube"
 $StateDb = Join-Path $LocalProfile "state.db"
 $PythonExe = "C:\Users\DELL\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe"
@@ -15,15 +40,19 @@ $TempDir = Join-Path $env:TEMP "yorky_merge_temp"
 if ($Action -eq "pull") {
     if (Test-Path $DrivePkg) {
         Write-Host "============================================================" -ForegroundColor Cyan
-        Write-Host " [Yorky Sync] Checking Google Drive for new sessions..." -ForegroundColor Green
+        Write-Host " [Yorky Sync] Syncing latest sessions from Google Drive..." -ForegroundColor Green
         Write-Host "============================================================" -ForegroundColor Cyan
         
         if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
         New-Item -ItemType Directory -Path $TempDir -Force | Out-Null
 
         try {
-            # Extract incoming package to temp
-            tar.exe -xzf $DrivePkg -C $TempDir
+            # Extract incoming package to temp (only the profile files)
+            tar.exe -xzf $DrivePkg -C $TempDir state.db SOUL.md config.yaml .env memories skills 2>$null
+            if (-not (Test-Path (Join-Path $TempDir "state.db"))) {
+                # Fallback to full extract if specific args missed anything
+                tar.exe -xzf $DrivePkg -C $TempDir
+            }
             $IncomingDb = Join-Path $TempDir "state.db"
 
             if (Test-Path $IncomingDb) {
@@ -58,12 +87,12 @@ if ($Action -eq "pull") {
 
             Write-Host " [Yorky Sync] Brain & sessions synchronized with zero data loss!" -ForegroundColor Green
         } catch {
-            Write-Host " [Yorky Sync] Pull warning: $_" -ForegroundColor Yellow
+            Write-Host " [Yorky Sync] Pull note: $_" -ForegroundColor Yellow
         } finally {
             if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
         }
     } else {
-        Write-Host " [Yorky Sync] No Google Drive package found. Using local profile." -ForegroundColor Gray
+        Write-Host " [Yorky Sync] Google Drive package not reachable. Continuing with local chat history." -ForegroundColor Yellow
     }
 } elseif ($Action -eq "push") {
     if (Test-Path $LocalProfile) {

@@ -61,42 +61,71 @@ fi
 
 # 2. SESSION MODE PICKER
 EXTRA_ARGS=("$@")
-CHOICE=""
+MODE="resume"
 
-if [ "$1" = "-c" ] || [ "$1" = "--continue" ] || [ "$1" = "2" ]; then
-    CHOICE="2"
-elif [ $# -eq 0 ]; then
+if [ "$1" = "--new" ] || [ "$1" = "1" ]; then
+    MODE="new"
+elif [ "$1" = "--browse" ] || [ "$1" = "3" ]; then
+    MODE="browse"
+elif [ "$1" = "--menu" ] || [ "$1" = "-m" ]; then
+    MODE="menu"
+elif [ "$1" = "-c" ] || [ "$1" = "--continue" ] || [ "$1" = "2" ] || [ "$1" = "--resume" ] || [ $# -eq 0 ]; then
+    MODE="resume"
+else
+    # Passed custom hermes arguments
+    MODE="custom"
+fi
+
+if [ "$MODE" = "menu" ]; then
     echo ""
     echo "============================================================"
     echo "  How would you like to chat with Yorky today?"
     echo "============================================================"
-    echo "  [1] Start a brand new chat (Press Enter)"
-    echo "  [2] Continue latest chat"
+    echo "  [1] Start a brand new chat"
+    echo "  [2] Continue latest chat (Default)"
     echo "  [3] Browse and pick from previous chats"
     echo "============================================================"
-    read -r -p "Enter choice [1/2/3, default=1]: " CHOICE
+    read -r -p "Enter choice [1/2/3, default=2]: " CHOICE
+    if [ "$CHOICE" = "1" ]; then
+        MODE="new"
+    elif [ "$CHOICE" = "3" ]; then
+        MODE="browse"
+    else
+        MODE="resume"
+    fi
 fi
 
-if [ "$CHOICE" = "2" ]; then
+if [ "$MODE" = "resume" ]; then
     LATEST_INFO="$("$PYTHON_BIN" "$WORKSPACE_DIR/scripts/get_latest_session.py" "$PROFILE_DIR/state.db" 2>/dev/null || true)"
     if [ -n "$LATEST_INFO" ]; then
         LATEST_ID="$(echo "$LATEST_INFO" | cut -d'|' -f1)"
         LATEST_TITLE="$(echo "$LATEST_INFO" | cut -d'|' -f2-)"
         echo ""
-        echo " [Yorky] Resuming latest session: \"$LATEST_TITLE\" ($LATEST_ID)"
+        echo "============================================================"
+        echo "  🐕 Launching Yorky..."
+        echo "  Resuming: \"$LATEST_TITLE\""
+        echo "============================================================"
+        echo ""
         EXTRA_ARGS=("--resume" "$LATEST_ID" "--no-restore-cwd")
     else
         echo ""
-        echo " [Yorky] No previous session found. Starting a new chat."
+        echo "============================================================"
+        echo "  🐕 Launching Yorky (Starting fresh chat)..."
+        echo "============================================================"
+        echo ""
         EXTRA_ARGS=()
     fi
-elif [ "$CHOICE" = "3" ]; then
+elif [ "$MODE" = "new" ]; then
+    echo ""
+    echo "============================================================"
+    echo "  🐕 Launching Yorky (New chat session)..."
+    echo "============================================================"
+    echo ""
+    EXTRA_ARGS=()
+elif [ "$MODE" = "browse" ]; then
     hermes --profile youtube sessions browse
-    # Auto-sync on browse exit
     EXTRA_ARGS=()
     exit 0
-elif [ "$CHOICE" = "1" ]; then
-    EXTRA_ARGS=()
 fi
 
 # 3. RUN: Launch Yorky
