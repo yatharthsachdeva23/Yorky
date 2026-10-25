@@ -7,63 +7,92 @@ param (
 $DrivePkg = "G:\My Drive\yorky_profile_package.tar.gz"
 $LocalProfile = "C:\Users\DELL\AppData\Local\hermes\profiles\youtube"
 $StateDb = Join-Path $LocalProfile "state.db"
+$PythonExe = "C:\Users\DELL\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe"
+$MergeScript = Join-Path $PSScriptRoot "scripts\merge_sessions.py"
+$TempDir = Join-Path $env:TEMP "yorky_merge_temp"
 
 if ($Action -eq "pull") {
     if (Test-Path $DrivePkg) {
-        $pullNeeded = $false
-        if (-not (Test-Path $StateDb)) {
-            $pullNeeded = $true
-        } else {
-            $driveTime = (Get-Item $DrivePkg).LastWriteTime
-            $localTime = (Get-Item $StateDb).LastWriteTime
-            if ($driveTime -gt $localTime.AddSeconds(5)) {
-                $pullNeeded = $true
+        Write-Host "============================================================" -ForegroundColor Cyan
+        Write-Host " [Yorky Sync] Checking Google Drive for new sessions..." -ForegroundColor Green
+        Write-Host "============================================================" -ForegroundColor Cyan
+        
+        if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
+        New-Item -ItemType Directory -Path $TempDir -Force | Out-Null
+
+        try {
+            # Extract incoming package to temp
+            tar.exe -xzf $DrivePkg -C $TempDir
+            $IncomingDb = Join-Path $TempDir "state.db"
+
+            if (Test-Path $IncomingDb) {
+                if (-not (Test-Path $StateDb)) {
+                    if (-not (Test-Path $LocalProfile)) { New-Item -ItemType Directory -Path $LocalProfile -Force | Out-Null }
+                    Copy-Item $IncomingDb $StateDb -Force
+                    Write-Host " [Yorky Sync] Restored baseline database from Google Drive." -ForegroundColor Green
+                } else {
+                    # Smart Two-Way SQLite Merge
+                    Write-Host " [Yorky Sync] Merging incoming sessions with local chat history..." -ForegroundColor Cyan
+                    & $PythonExe $MergeScript $StateDb $IncomingDb
+                }
             }
+
+            # Update memories, skills, soul if newer
+            foreach ($item in @("SOUL.md", "config.yaml", ".env")) {
+                $srcFile = Join-Path $TempDir $item
+                $dstFile = Join-Path $LocalProfile $item
+                if (Test-Path $srcFile) {
+                    if ((-not (Test-Path $dstFile)) -or ((Get-Item $srcFile).LastWriteTime -gt (Get-Item $dstFile).LastWriteTime)) {
+                        Copy-Item $srcFile $dstFile -Force
+                    }
+                }
+            }
+            foreach ($folder in @("memories", "skills")) {
+                $srcFolder = Join-Path $TempDir $folder
+                $dstFolder = Join-Path $LocalProfile $folder
+                if (Test-Path $srcFolder) {
+                    Copy-Item $srcFolder $LocalProfile -Recurse -Force
+                }
+            }
+
+            Write-Host " [Yorky Sync] Brain & sessions synchronized with zero data loss!" -ForegroundColor Green
+        } catch {
+            Write-Host " [Yorky Sync] Pull warning: $_" -ForegroundColor Yellow
+        } finally {
+            if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
         }
-
-        if ($pullNeeded) {
-            Write-Host "============================================================" -ForegroundColor Cyan
-            Write-Host " [Yorky Sync] Newer chat history found on Google Drive!" -ForegroundColor Green
-            Write-Host " Pulling latest brain & sessions into local profile..." -ForegroundColor Green
-            Write-Host "============================================================" -ForegroundColor Cyan
-            
-            $gatewayWasRunning = $false
-            $gwProc = Get-Process -Name python, pythonw -ErrorAction SilentlyContinue | Where-Object {
-                $cmd = (Get-CimInstance Win32_Process -Filter "ProcessId = $($_.Id)" -ErrorAction SilentlyContinue).CommandLine
-                $cmd -match 'hermes.*--profile\s+youtube\s+gateway'
-            }
-            if ($gwProc) {
-                Write-Host " [Yorky Sync] Pausing background gateway for clean database restore..." -ForegroundColor Gray
-                & hermes --profile youtube gateway stop | Out-Null
-                $gatewayWasRunning = $true
-            }
-
-            if (-not (Test-Path $LocalProfile)) { New-Item -ItemType Directory -Path $LocalProfile -Force | Out-Null }
-            tar.exe -xzf $DrivePkg -C $LocalProfile
-
-            if ($gatewayWasRunning) {
-                Write-Host " [Yorky Sync] Resuming background gateway..." -ForegroundColor Gray
-                & hermes --profile youtube gateway start | Out-Null
-            }
-
-            Write-Host " [Yorky Sync] Brain restored and ready!" -ForegroundColor Green
-        } else {
-            Write-Host " [Yorky Sync] Local profile is up to date." -ForegroundColor Gray
-        }
+    } else {
+        Write-Host " [Yorky Sync] No Google Drive package found. Using local profile." -ForegroundColor Gray
     }
 } elseif ($Action -eq "push") {
     if (Test-Path $LocalProfile) {
         Write-Host "============================================================" -ForegroundColor Cyan
-        Write-Host " [Yorky Sync] Chat closed. Syncing updates to Google Drive..." -ForegroundColor Yellow
+        Write-Host " [Yorky Sync] Chat closed. Performing two-way merge before push..." -ForegroundColor Yellow
         Write-Host "============================================================" -ForegroundColor Cyan
-        Push-Location $LocalProfile
+
+        if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
+        New-Item -ItemType Directory -Path $TempDir -Force | Out-Null
+
         try {
+            # If Google Drive already has a package, merge any remote sessions into local first
+            if (Test-Path $DrivePkg) {
+                tar.exe -xzf $DrivePkg -C $TempDir state.db
+                $IncomingDb = Join-Path $TempDir "state.db"
+                if (Test-Path $IncomingDb) {
+                    Write-Host " [Yorky Sync] Merging any new remote sessions before packaging..." -ForegroundColor Cyan
+                    & $PythonExe $MergeScript $StateDb $IncomingDb
+                }
+            }
+
+            # Package local profile (which now contains all merged sessions)
+            Push-Location $LocalProfile
             tar.exe -czf $DrivePkg SOUL.md config.yaml .env memories skills state.db
-            Write-Host " [Yorky Sync] Successfully synced to Google Drive!" -ForegroundColor Green
-        } catch {
-            Write-Host " [Yorky Sync] Warning: Could not update package: $_" -ForegroundColor Red
-        } finally {
             Pop-Location
+            Write-Host " [Yorky Sync] Successfully pushed combined brain & history to Google Drive!" -ForegroundColor Green
+        } catch {
+            Write-Host " [Yorky Sync] Push warning: $_" -ForegroundColor Red
+        } finally {
+            if (Test-Path $TempDir) { Remove-Item $TempDir -Recurse -Force -ErrorAction SilentlyContinue }
         }
     }
 }

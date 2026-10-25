@@ -19,6 +19,7 @@ status: active
 | **Strategy & Persona** | [[🎭 Channel Persona & Bhaiya DNA]] • [[🧠 Yatharth Persona & Decision Scenarios]] • [[🎨 Brand Kit & Visuals]] | Voice, USP, Scenario Bank, Audience, Community Post Roadmap |
 | **Shorts Production** | [[📋 Shorts Production Pipeline]] • [[🎬 Short - 100% Syllabus Trap (30s)]] | Active scripts, Google Flow prompts, QA audits |
 | **AI Creative Studio** | [[⚡ Google Flow Master Guide]] • [[👤 Master Avatar & Studio Anchor]] • [[📥 Google Images Thumbnail Download Workflow]] | Multi-clip generation, 3s hook rule, J.E.E. phonetics, thumbnail sourcing |
+| **Competitor Intelligence** | [[00 - Master Competitor Radar]] • [[Direct Competitors]] • [[Indirect Competitors]] | 22 Active Competitors (16 Direct, 6 Indirect) • Dossiers & Radar Analysis |
 | **Forensic Analytics** | [[🗄️ 111 Shorts Forensic Index]] • [[💬 Audience Comment Intelligence]] • [[📊 Video Performance Normalization]] | 28 PostgreSQL tables, CDP extraction, audience queries, $V_{norm}$ velocity formula |
 | **Subagents & Ops** | [[🤖 Subagent Delegation Protocol]] • [[📜 Historical Session Learnings]] • [[⚙️ Active Skills Architecture]] | Multi-agent workflows, safety rules, active skills |
 

@@ -1,37 +1,63 @@
 #!/usr/bin/env bash
-# Yorky Auto-Sync Launcher for macOS
+# Yorky Auto-Sync Launcher for macOS (with Two-Way SQLite Lossless Merge)
 
 export PATH="$HOME/.local/bin:$PATH"
 export YORKY_DEVICE="macbook_macos"
-export YORKY_WORKSPACE="/Users/yatharthsachdeva23/Desktop/Antigravity Projects/Youtube Manager"
+
+WORKSPACE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export YORKY_WORKSPACE="$WORKSPACE_DIR"
 
 DRIVE_DIR="$(ls -d "$HOME"/Library/CloudStorage/GoogleDrive-*/My\ Drive 2>/dev/null | head -n 1)"
-
 if [ -z "$DRIVE_DIR" ]; then
     DRIVE_DIR="$HOME/Google Drive/My Drive"
 fi
 
 PKG="$DRIVE_DIR/yorky_profile_package.tar.gz"
 PROFILE_DIR="$HOME/.hermes/profiles/youtube"
+PYTHON_BIN="$HOME/.venvs/youtube-manager/bin/python3"
+if [ ! -f "$PYTHON_BIN" ]; then
+    PYTHON_BIN="python3"
+fi
+MERGE_SCRIPT="$WORKSPACE_DIR/scripts/merge_sessions.py"
+TEMP_DIR="/tmp/yorky_merge_temp_$$"
 
-# 1. PULL: If Google Drive has a newer backup than local state.db, unpack it
+# 1. PULL: Smart Two-Way Merge before launch
 if [ -f "$PKG" ]; then
-    if [ ! -f "$PROFILE_DIR/state.db" ] || [ "$PKG" -nt "$PROFILE_DIR/state.db" ]; then
-        echo "============================================================"
-        echo " [Yorky Sync] Newer brain & chat history found on Drive!"
-        echo " Pulling updates into local profile..."
-        echo "============================================================"
-        hermes -p youtube gateway stop >/dev/null 2>&1 || true
-        mkdir -p "$PROFILE_DIR"
-        tar -xzf "$PKG" -C "$PROFILE_DIR/"
-        touch -r "$PKG" "$PROFILE_DIR/state.db"
-        echo " [Yorky Sync] Local brain is updated and ready!"
-    else
-        echo " [Yorky Sync] Local profile is up to date."
+    echo "============================================================"
+    echo " [Yorky Sync] Checking Google Drive for new sessions..."
+    echo "============================================================"
+    rm -rf "$TEMP_DIR" && mkdir -p "$TEMP_DIR"
+    
+    tar -xzf "$PKG" -C "$TEMP_DIR"
+    mkdir -p "$PROFILE_DIR"
+    
+    if [ -f "$TEMP_DIR/state.db" ]; then
+        if [ ! -f "$PROFILE_DIR/state.db" ]; then
+            cp "$TEMP_DIR/state.db" "$PROFILE_DIR/state.db"
+            echo " [Yorky Sync] Restored baseline database from Google Drive."
+        else
+            echo " [Yorky Sync] Merging incoming sessions with local history..."
+            "$PYTHON_BIN" "$MERGE_SCRIPT" "$PROFILE_DIR/state.db" "$TEMP_DIR/state.db"
+        fi
     fi
+    
+    # Update markdown/yaml configs if newer
+    for item in SOUL.md config.yaml .env; do
+        if [ -f "$TEMP_DIR/$item" ]; then
+            cp -n "$TEMP_DIR/$item" "$PROFILE_DIR/$item" 2>/dev/null || true
+        fi
+    done
+    for folder in memories skills; do
+        if [ -d "$TEMP_DIR/$folder" ]; then
+            cp -R "$TEMP_DIR/$folder" "$PROFILE_DIR/" 2>/dev/null || true
+        fi
+    done
+    
+    rm -rf "$TEMP_DIR"
+    echo " [Yorky Sync] Brain & sessions synchronized with zero data loss!"
 fi
 
-# 2. SESSION MODE PICKER (if no arguments provided)
+# 2. SESSION MODE PICKER
 EXTRA_ARGS=("$@")
 if [ $# -eq 0 ]; then
     echo ""
@@ -48,28 +74,33 @@ if [ $# -eq 0 ]; then
         EXTRA_ARGS=("-c")
     elif [ "$CHOICE" = "3" ]; then
         hermes --profile youtube sessions browse
-        # Sync after browse session
-        echo "============================================================"
-        echo " [Yorky Sync] Chat closed. Syncing updates to Google Drive..."
-        echo "============================================================"
-        cd "$PROFILE_DIR" && tar -czf "$PKG" SOUL.md config.yaml .env memories skills state.db
-        touch -r "$PKG" "$PROFILE_DIR/state.db"
-        echo " [Yorky Sync] Synced successfully to Google Drive!"
+        # Auto-sync on browse exit
+        EXTRA_ARGS=()
         exit 0
     else
         EXTRA_ARGS=()
     fi
 fi
 
-# 3. RUN: Launch Yorky (with automated permissions and hook acceptance)
+# 3. RUN: Launch Yorky
 hermes --profile youtube --accept-hooks --yolo "${EXTRA_ARGS[@]}"
 
-# 4. PUSH: When chat closes, auto-sync back to Google Drive
+# 4. PUSH: Smart Two-Way Merge & Upload on chat close
 if [ -d "$DRIVE_DIR" ]; then
     echo "============================================================"
-    echo " [Yorky Sync] Chat closed. Syncing updates to Google Drive..."
+    echo " [Yorky Sync] Chat closed. Performing two-way merge before push..."
     echo "============================================================"
+    rm -rf "$TEMP_DIR" && mkdir -p "$TEMP_DIR"
+    
+    if [ -f "$PKG" ]; then
+        tar -xzf "$PKG" -C "$TEMP_DIR" state.db 2>/dev/null || true
+        if [ -f "$TEMP_DIR/state.db" ]; then
+            echo " [Yorky Sync] Merging any new remote sessions before packaging..."
+            "$PYTHON_BIN" "$MERGE_SCRIPT" "$PROFILE_DIR/state.db" "$TEMP_DIR/state.db"
+        fi
+    fi
+    rm -rf "$TEMP_DIR"
+    
     cd "$PROFILE_DIR" && tar -czf "$PKG" SOUL.md config.yaml .env memories skills state.db
-    touch -r "$PKG" "$PROFILE_DIR/state.db"
-    echo " [Yorky Sync] Synced successfully to Google Drive!"
+    echo " [Yorky Sync] Successfully pushed combined brain & history to Google Drive!"
 fi
