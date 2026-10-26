@@ -14,6 +14,7 @@ def get_latest_session(db_path):
             FROM sessions
             WHERE parent_session_id IS NULL
               AND (source IS NULL OR source NOT IN ('subagent', 'delegation'))
+              AND message_count > 0
             ORDER BY COALESCE(last_activity_at, ended_at, started_at) DESC
             LIMIT 1
         """)

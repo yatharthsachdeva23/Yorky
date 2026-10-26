@@ -4,7 +4,14 @@
 export PATH="$HOME/.local/bin:$PATH"
 export YORKY_DEVICE="macbook_macos"
 
-WORKSPACE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Resolve symlink to real workspace directory
+SOURCE="${BASH_SOURCE[0]}"
+while [ -h "$SOURCE" ]; do
+  DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
+  SOURCE="$(readlink "$SOURCE")"
+  [[ $SOURCE != /* ]] && SOURCE="$DIR/$SOURCE"
+done
+WORKSPACE_DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
 export YORKY_WORKSPACE="$WORKSPACE_DIR"
 
 DRIVE_DIR="$(ls -d "$HOME"/Library/CloudStorage/GoogleDrive-*/My\ Drive 2>/dev/null | head -n 1)"
