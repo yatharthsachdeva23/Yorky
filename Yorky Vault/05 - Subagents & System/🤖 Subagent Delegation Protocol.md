@@ -26,6 +26,8 @@ updated: 2026-10-22
 ---
 
 ### Task B: Competitor Channel Audits (Sequential Mode: Strictly 1 Subagent at a Time)
+* **🚨 MANDATORY PRE-DISPATCH PHASE 0 (Zero Guesswork / No Pipeline Shortcuts)**:
+  Before dispatching ANY subagent for a competitor channel, Yorky MUST ALWAYS navigate to https://www.youtube.com/results?search_query=<channel_name>+jee+channel in the browser, verify the true JEE creator channel from live search results, and extract the exact verified handle (e.g. @mohitgoenka99, @ArvindKaliaOfficial). NEVER dispatch a subagent with an unverified or guessed handle from a markdown table.
 * **Concurrency**: Strictly **ONE subagent at a time** (Sequential only). Never fan out parallel subagents.
 * **Why Sequential is Mandatory Here**: Interacts with the active browser UI (`browser_navigate`), prevents tab clashing, avoids YouTube public rate limiting (429 errors), and requires user inspection/approval after each channel.
 * **Turn-Budget Hard Limit (Finish by Turn 12)**: Subagents have a 50-turn cap. They MUST finish within 12 turns using the embedded one-shot JS extractors.

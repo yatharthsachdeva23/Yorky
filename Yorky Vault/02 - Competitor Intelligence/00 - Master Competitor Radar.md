@@ -5,7 +5,7 @@
 > **Preservation Architecture**: Two isolated intelligence zones tracking pure peer mentors, admission counselors, and exam mechanics authorities.
 > **Strict Rules**: **Zero Academic Teaching** (no classroom lectures). **Zero Pure Entertainment / Bike Vlogging**. Clean, immutable snapshots preserved by ISO date (`history/YYYY-MM-DD_audit.json`).
 > **Unrelated Channel Discard Rule**: If any candidate channel is evaluated and is neither a Direct Competitor (JEE strategy, marks roadmaps, drop-year turnarounds, peer mentors) nor an Indirect Competitor (official counseling, exam analytics, broad college roadmaps), IMMEDIATELY DISCARD IT into `.archive/wrong_audits/` (or reject and purge). Never pollute the active radar or dossiers with non-competitors.
-> **Total Active Competitors Tracked**: **25 Channels** (18 Direct, 7 Indirect). Target Universe: 30+ Channels.
+> **Total Active Competitors Tracked**: **27 Channels** (18 Direct, 9 Indirect). Target Universe: 30+ Channels.
 
 ---
 
@@ -48,6 +48,7 @@
 | **JEE Nerds** | `@JEENerds` | UNAVAILABLE | `66.4K` | 2026-10-22 | Student peer perspective; live interactive format; HC Verma exper... | [[JEE Nerds|Open Dossier]] |
 | **Sankalp Jauhari** | `@SankalpJauhari` | Not explicitly verified from about page | `436K` | 2026-10-22 | Strong personal brand (436K subs, verified); Bestselling author (... | [[Sankalp Jauhari|Open Dossier]] |
 | **MathonGo** | `@mathongo` | UNAVAILABLE | `546K` | 2026-10-26 | Massive content library (2.7K videos) with systematic chapter coverage; data-driven analysis (score vs percentile, shift-wise trends); Anup Gupta's authority as 'Anup Sir'; integrated product ecosystem (MARKS App, Quizrr Pass); high production consistency | [[MathonGo|Open Dossier]] |
+| **Arvind Kalia** | `@ArvindKaliaOfficial` | IIT Delhi (M.Sc. Mathematics) | `70.6K` | 2026-10-26 | Strong IIT Delhi Mathematics credibility; 'Mera Bhai' persona builds deep parasocial connection; high production quality; diverse content portfolio; some viral hits (1.4M, 1.9M views); authentic personality | [[Arvind Kalia|Open Dossier]] |
 
 ---
 
@@ -56,16 +57,15 @@
 
 | # | Channel Name | Handle | Approx. Subs | Classification | Creator Angle / Strategic Focus |
 |---|---|---|---|---|---|
-| **1** | **Arvind Kalia** | `@ArvindKalia` | `250K+` | Direct / Indirect | High-energy JEE mindset, motivation, and milestone preparation roadmaps. |
-| **2** | **Chaman Vashishtha** | `@ChamanVashishtha` | `120K` | Direct | Average-to-topper comeback roadmaps, backlog clearance, realistic timetables. |
-| **3** | **Pranay Chouhan** | `@pranaychouhan` | `600K` | Direct / Indirect | "Older brother" persona, deep work systems, habit building, consistency. |
-| **4** | **Om Pandey** | `@ompandey_` | `150K` | Indirect | College reality, branch selection (CSE vs Core), placement insights. |
-| **5** | **Deepak Sahu [IIT BHU]** (ToppersClubs) | `@DeepakSahuIITBHU` | `80K+` | Direct | Topper mentorship, ranker timetables, drop-year mindset & mistake audits. |
-| **6** | **Karan Kamboj [IIT Roorkee]** | `@KaranKambojIITR` | `45K+` | Direct | IIT Roorkee dropper turnaround story, study tracking, relatable peer advice. |
-| **7** | **Shresth Raj [IIT Guwahati]** | `@Shresthraj` | `50K` | Direct | IIT Guwahati student life, prep retrospectives, book priorities. |
-| **8** | **Ridhi Arora [IITian]** | `@RidhiArora` | `60K` | Direct | Female peer mentor, boards + JEE balance, daily study timetables. |
-| **9** | **JEE Guide for Average Students** | `@JeeGuideforAverageStudents` | `40K` | Direct | High-yield chapter cutoffs specifically for 80-95 percentile students. |
-| **10** | **Shiven Nicum** | `@ShivenNicum` | `TBD` | TBD | TBD |
+| **1** | **Chaman Vashishtha** | `@ChamanVashishtha` | `120K` | Direct | Average-to-topper comeback roadmaps, backlog clearance, realistic timetables. |
+| **2** | **Pranay Chouhan** | `@pranaychouhan` | `600K` | Direct / Indirect | "Older brother" persona, deep work systems, habit building, consistency. |
+| **3** | **Om Pandey** | `@ompandey_` | `150K` | Indirect | College reality, branch selection (CSE vs Core), placement insights. |
+| **4** | **Deepak Sahu [IIT BHU]** (ToppersClubs) | `@DeepakSahuIITBHU` | `80K+` | Direct | Topper mentorship, ranker timetables, drop-year mindset & mistake audits. |
+| **5** | **Karan Kamboj [IIT Roorkee]** | `@KaranKambojIITR` | `45K+` | Direct | IIT Roorkee dropper turnaround story, study tracking, relatable peer advice. |
+| **6** | **Shresth Raj [IIT Guwahati]** | `@Shresthraj` | `50K` | Direct | IIT Guwahati student life, prep retrospectives, book priorities. |
+| **7** | **Ridhi Arora [IITian]** | `@RidhiArora` | `60K` | Direct | Female peer mentor, boards + JEE balance, daily study timetables. |
+| **7** | **JEE Guide for Average Students** | `@JeeGuideforAverageStudents` | `40K` | Direct | High-yield chapter cutoffs specifically for 80-95 percentile students. |
+| **8** | **Shiven Nicum** | `@ShivenNicum` | `TBD` | TBD | TBD |
 
 ---
 
