@@ -68,16 +68,16 @@ fi
 
 # 2. SESSION MODE PICKER
 EXTRA_ARGS=("$@")
-MODE="resume"
+MODE="menu"
 
 if [ "$1" = "--new" ] || [ "$1" = "1" ]; then
     MODE="new"
 elif [ "$1" = "--browse" ] || [ "$1" = "3" ]; then
     MODE="browse"
-elif [ "$1" = "--menu" ] || [ "$1" = "-m" ]; then
-    MODE="menu"
-elif [ "$1" = "-c" ] || [ "$1" = "--continue" ] || [ "$1" = "2" ] || [ "$1" = "--resume" ] || [ $# -eq 0 ]; then
+elif [ "$1" = "-c" ] || [ "$1" = "--continue" ] || [ "$1" = "2" ] || [ "$1" = "--resume" ]; then
     MODE="resume"
+elif [ "$1" = "--menu" ] || [ "$1" = "-m" ] || [ $# -eq 0 ]; then
+    MODE="menu"
 else
     # Passed custom hermes arguments
     MODE="custom"
