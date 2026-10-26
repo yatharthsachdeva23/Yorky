@@ -7,7 +7,7 @@ def get_latest_session(db_path):
     if not p.exists():
         return None, None
     try:
-        conn = sqlite3.connect(p, timeout=5)
+        conn = sqlite3.connect(f"file:{p.resolve()}?immutable=1", uri=True)
         cur = conn.cursor()
         cur.execute("""
             SELECT id, coalesce(title, id)
