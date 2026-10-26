@@ -9,7 +9,14 @@ def get_latest_session(db_path):
     try:
         conn = sqlite3.connect(p, timeout=5)
         cur = conn.cursor()
-        cur.execute("SELECT id, coalesce(title, id) FROM sessions ORDER BY last_activity_at DESC LIMIT 1")
+        cur.execute("""
+            SELECT id, coalesce(title, id)
+            FROM sessions
+            WHERE parent_session_id IS NULL
+              AND (source IS NULL OR source NOT IN ('subagent', 'delegation'))
+            ORDER BY COALESCE(last_activity_at, ended_at, started_at) DESC
+            LIMIT 1
+        """)
         row = cur.fetchone()
         conn.close()
         if row:

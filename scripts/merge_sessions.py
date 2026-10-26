@@ -43,9 +43,18 @@ def merge_databases(local_db_path, incoming_db_path):
             msg_count += cur.rowcount
 
     # 1b. Intra-session merge for existing sessions continued on another device
-    cur.execute("SELECT id FROM incoming.sessions WHERE id IN (SELECT id FROM sessions)")
-    common_sessions = [r[0] for r in cur.fetchall()]
-    for sid in common_sessions:
+    # Fast filter: only examine sessions whose message counts or activity timestamps indicate potential updates
+    cur.execute("""
+        SELECT inc.id 
+        FROM incoming.sessions inc
+        JOIN sessions loc ON inc.id = loc.id
+        WHERE inc.message_count != loc.message_count 
+           OR coalesce(inc.last_activity_at, inc.ended_at, 0) > coalesce(loc.last_activity_at, loc.ended_at, 0)
+           OR loc.last_activity_at IS NULL
+           OR loc.message_count IS NULL
+    """)
+    candidate_sessions = [r[0] for r in cur.fetchall()]
+    for sid in candidate_sessions:
         cur.execute(f"""
             INSERT INTO messages ({msg_cols_str})
             SELECT {msg_cols_str} FROM incoming.messages im
@@ -60,12 +69,31 @@ def merge_databases(local_db_path, incoming_db_path):
         """, (sid,))
         if cur.rowcount > 0:
             msg_count += cur.rowcount
-            cur.execute("""
-                UPDATE sessions
-                SET last_activity_at = MAX(sessions.last_activity_at, (SELECT last_activity_at FROM incoming.sessions WHERE id = sessions.id)),
-                    message_count = (SELECT count(*) FROM messages WHERE session_id = sessions.id)
-                WHERE id = ?
-            """, (sid,))
+            
+        cur.execute("""
+            UPDATE sessions
+            SET last_activity_at = COALESCE(
+                    (SELECT max(timestamp) FROM messages WHERE session_id = sessions.id),
+                    (SELECT last_activity_at FROM incoming.sessions WHERE id = sessions.id),
+                    sessions.last_activity_at,
+                    sessions.ended_at,
+                    sessions.started_at
+                ),
+                message_count = (SELECT count(*) FROM messages WHERE session_id = sessions.id)
+            WHERE id = ?
+        """, (sid,))
+
+    # Backfill any remaining sessions with NULL last_activity_at
+    cur.execute("""
+        UPDATE sessions
+        SET last_activity_at = COALESCE(
+            last_activity_at,
+            (SELECT max(timestamp) FROM messages WHERE session_id = sessions.id),
+            ended_at,
+            started_at
+        )
+        WHERE last_activity_at IS NULL
+    """)
 
     # 2. Also merge system_prompts if present
     try:

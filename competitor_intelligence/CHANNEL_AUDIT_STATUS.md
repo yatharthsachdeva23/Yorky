@@ -1,8 +1,6 @@
-# Channel Audit Status Report (25 Target Channels)
+# Channel Audit Status Report (26 Target Channels)
 
-# Channel Audit Status Report (25 Target Channels)
-
-Total: 25 | Correct: 22 | Missing: 3 | Incorrect: 0
+Total: 26 | Correct: 24 | Missing: 1 | Discarded: 1 | Incorrect: 0
 
 | # | Channel | File | Expected Handle | Actual Handle | Status | Notes |
 |---|---|---|---|---|---|---|
@@ -29,5 +27,6 @@ Total: 25 | Correct: 22 | Missing: 3 | Incorrect: 0
 | 21 | 22. Sonali IITian | sonali_iitian.json | @Sonaliikri | @Sonaliikri | CORRECT | Handle matches |
 | 22 | 22. SubhamJM | subhamjm.json | @SubhamJM | @SubhamJM | CORRECT | Handle matches |
 | 23 | 23. We Won Academy | we_won_academy.json | @WeWonAcademy | @WeWonAcademy | CORRECT | Handle matches |
-| 24 | 24. Aman Dhattarwal | aman_dhattarwal.json | @AmanDhattarwal | FILE MISSING | TO BE DONE | JSON file does not exist |
-| 25 | 25. Ayush Kumar | ayush_kumar.json | @iitbayushkumar | FILE MISSING | TO BE DONE | JSON file does not exist |
+| 24 | 24. Aman Dhattarwal | aman_dhattarwal.json | @AmanDhattarwal | @AmanDhattarwal | CORRECT | Handle matches |
+| 25 | 25. Ayush Kumar | ayush_kumar.json | @iitbayushkumar | @iitbayushkumar | DISCARDED | Discarded to .archive/wrong_audits (campus dance vlogger) |
+| 26 | 26. MathonGo | mathongo.json | @mathongo | @mathongo | CORRECT | Handle matches |

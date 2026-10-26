@@ -44,9 +44,16 @@ if "%CHOICE%"=="1" (
 ) else (
     set "LATEST_ID="
     set "LATEST_TITLE="
-    for /f "tokens=1* delims=|" %%a in ('powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action get-latest-id') do (
-        set "LATEST_ID=%%a"
-        set "LATEST_TITLE=%%b"
+    set "PYTHON_EXE=C:\Users\DELL\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe"
+    if not exist "%PYTHON_EXE%" set "PYTHON_EXE=python"
+
+    "%PYTHON_EXE%" "%~dp0scripts\get_latest_session.py" "%LOCALAPPDATA%\hermes\profiles\youtube\state.db" > "%TEMP%\yorky_latest.txt" 2>nul
+    if exist "%TEMP%\yorky_latest.txt" (
+        for /f "usebackq tokens=1* delims=|" %%a in ("%TEMP%\yorky_latest.txt") do (
+            set "LATEST_ID=%%a"
+            set "LATEST_TITLE=%%b"
+        )
+        del "%TEMP%\yorky_latest.txt" >nul 2>&1
     )
     if not "%LATEST_ID%"=="" (
         echo.
@@ -70,5 +77,15 @@ if "%CHOICE%"=="1" (
 hermes --profile youtube --accept-hooks %EXTRA_ARGS%
 
 :POST_CHAT
+set "HERMES_EXIT=%ERRORLEVEL%"
+if %HERMES_EXIT% NEQ 0 (
+    echo.
+    echo ============================================================
+    echo   [Note] Yorky exited with code: %HERMES_EXIT%
+    echo ============================================================
+    echo   Press any key to close this window...
+    pause >nul
+)
+
 :: Step 4: Auto-sync updated database and memory back to Google Drive
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push

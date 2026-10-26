@@ -37,10 +37,42 @@ updated: 2026-10-22
 ### Embedded 12-Turn Delegation Template
 Yorky must ALWAYS embed the step-by-step turn sequence and the exact JS snippets directly into the `context` parameter of `delegate_task`:
 1. **Turn 1-2**: About Page (`browser_navigate` + `browser_console` -> accept "Joined Month Year" immediately).
-2. **Turn 3-5**: Videos Tab (`browser_navigate` -> `browser_scroll` 3 times -> One-Shot JS extraction).
-3. **Turn 6-8**: Shorts Tab (`browser_navigate` -> `browser_scroll` 3 times -> One-Shot JS extraction).
+2. **Turn 3-5**: Videos Tab (`browser_navigate` -> `window.scrollTo(0, 3000)` -> One-Shot JS extraction).
+3. **Turn 6-8**: Shorts Tab (`browser_navigate` -> `window.scrollTo(0, 3000)` -> One-Shot JS extraction using `ytd-reel-item-renderer, ytd-rich-item-renderer:has(a[href*="/shorts/"])`).
 4. **Turn 9**: External Verification (`search_web` for LinkedIn/college/JEE score).
 5. **Turn 10-11**: File Save & Exit (`write_file` directly to `competitor_intelligence/audited/{channel_handle}.json` with zero "TBD"s, then report).
+
+#### Mandatory One-Shot JS Snippets to Embed in Delegation Context:
+* **Videos**:
+  ```javascript
+  (() => {
+    const items = Array.from(document.querySelectorAll('ytd-rich-grid-media, ytd-rich-item-renderer:has(a[href*="/watch"])')).slice(0, 30);
+    if (items.length > 0) {
+      return items.map((el, i) => {
+        const titleEl = el.querySelector('#video-title') || el.querySelector('a#video-title-link');
+        const spans = el.querySelectorAll('#metadata-line span, span.inline-metadata-item');
+        const linkEl = el.querySelector('a#video-title-link') || el.querySelector('a#thumbnail');
+        return { position: i + 1, title: titleEl ? (titleEl.getAttribute('title') || titleEl.textContent.trim()) : 'UNAVAILABLE', views_exact: spans.length > 0 ? spans[0].textContent.trim() : 'UNAVAILABLE', date: spans.length > 1 ? spans[1].textContent.trim() : 'UNAVAILABLE', url: linkEl ? linkEl.href : 'UNAVAILABLE' };
+      }).filter(v => v.title && v.title !== 'UNAVAILABLE');
+    }
+    return Array.from(document.querySelectorAll('a#video-title-link, a#video-title')).filter(a => a.href && a.href.includes('/watch')).slice(0, 30).map((a, i) => ({ position: i + 1, title: a.getAttribute('title') || a.textContent.trim(), views_exact: 'UNAVAILABLE', date: 'UNAVAILABLE', url: a.href }));
+  })()
+  ```
+* **Shorts** (CRITICAL: Never query `ytd-rich-grid-media` or `ytd-reel-video-renderer` on `/shorts`):
+  ```javascript
+  (() => {
+    const items = Array.from(document.querySelectorAll('ytd-reel-item-renderer, ytd-rich-item-renderer:has(a[href*="/shorts/"])')).slice(0, 30);
+    if (items.length > 0) {
+      return items.map((el, i) => {
+        const titleEl = el.querySelector('span#video-title') || el.querySelector('#video-title') || el.querySelector('a#thumbnail');
+        const linkEl = el.querySelector('a[href*="/shorts/"]') || el.querySelector('a#thumbnail');
+        const viewsEl = el.querySelector('#metadata-line span, span.ytd-reel-item-renderer, .view-count');
+        return { position: i + 1, title: titleEl ? (titleEl.getAttribute('title') || titleEl.textContent.trim()) : 'UNAVAILABLE', views_exact: viewsEl ? viewsEl.textContent.trim() : 'UNAVAILABLE', date: 'UNAVAILABLE', url: linkEl ? linkEl.href : 'UNAVAILABLE' };
+      }).filter(s => s.title && s.title !== 'UNAVAILABLE');
+    }
+    return Array.from(document.querySelectorAll('a[href*="/shorts/"]')).filter(a => (a.getAttribute('title') || a.textContent.trim()).length > 3).slice(0, 30).map((a, i) => ({ position: i + 1, title: a.getAttribute('title') || a.textContent.trim(), views_exact: 'UNAVAILABLE', date: 'UNAVAILABLE', url: a.href }));
+  })()
+  ```
 
 ---
 

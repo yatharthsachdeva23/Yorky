@@ -11,9 +11,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Actio
 :: 2. Resolve latest session ID
 set "LATEST_ID="
 set "LATEST_TITLE="
-for /f "tokens=1* delims=|" %%a in ('powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action get-latest-id') do (
-    set "LATEST_ID=%%a"
-    set "LATEST_TITLE=%%b"
+set "PYTHON_EXE=C:\Users\DELL\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe"
+if not exist "%PYTHON_EXE%" set "PYTHON_EXE=python"
+
+"%PYTHON_EXE%" "%~dp0scripts\get_latest_session.py" "%LOCALAPPDATA%\hermes\profiles\youtube\state.db" > "%TEMP%\yorky_latest.txt" 2>nul
+if exist "%TEMP%\yorky_latest.txt" (
+    for /f "usebackq tokens=1* delims=|" %%a in ("%TEMP%\yorky_latest.txt") do (
+        set "LATEST_ID=%%a"
+        set "LATEST_TITLE=%%b"
+    )
+    del "%TEMP%\yorky_latest.txt" >nul 2>&1
 )
 
 if not "%LATEST_ID%"=="" goto :DO_RESUME
@@ -37,5 +44,15 @@ echo.
 hermes --profile youtube --accept-hooks --resume %LATEST_ID% --no-restore-cwd
 
 :POST_CHAT
+set "HERMES_EXIT=%ERRORLEVEL%"
+if %HERMES_EXIT% NEQ 0 (
+    echo.
+    echo ============================================================
+    echo   [Note] Yorky exited with code: %HERMES_EXIT%
+    echo ============================================================
+    echo   Press any key to close this window...
+    pause >nul
+)
+
 :: 3. Auto-sync back to Google Drive upon chat close
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push
