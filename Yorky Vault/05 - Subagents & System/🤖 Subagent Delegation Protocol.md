@@ -43,10 +43,18 @@ updated: 2026-10-22
   - **Direct Competitor**: >50% pure JEE strategy, blueprints, roadmaps, peer interviews.
   - **Indirect Competitor**: 20% to 40% JEE strategy mixed with subject teaching/counseling/lifestyle.
   - **Not a Competitor**: 0% strategy, coaching conglomerate (PW, Allen, Motion, eSaral), or wrong exam. Discard immediately.
-* **Strict Tool Prohibitions**:
-  - ❌ **NO `terminal` commands** (`curl`, `python3`, `bash`).
+* **Subagent Model Tier**:
+  - **Model**: `nvidia/nemotron-3.5-super-vl-120b-a12b` (SUPER tier). Eliminates 30B lightning hallucinations and schema drift.
+* **Tool Whitelist**: `browser_exec`, `web_search`, `write_file`, `read_file`.
+  - Browser Automation: `browser_exec(code="...")` with Python harness helpers: `goto_url(url)`, `wait(seconds)`, and `js(expression)`. (Note: `browser_console` and `browser_navigate` do not exist in Hermes; use `browser_exec`).
+* **Strict Tool Prohibitions (Instant Discard/Termination)**:
+  - ❌ **NO `web_extract`** (blocked by YouTube with 401 Auth Required).
+  - ❌ **NO `terminal` commands** (`curl`, `python3`, `bash`, `ls -la`).
   - ❌ **NO `execute_code`** (no custom Python AST parsing of raw HTML).
-  - ❌ **NO `search_files`** (web research only via `search_web`).
+  - ❌ **NO `search_files`** (web research only via `web_search`).
+* **Mandatory 17-Field Schema Contract**:
+  - `channel_basics`, `owner_research`, `activity_status`, `content_classification`, `last_30_videos`, `last_30_shorts`, `top_5_videos`, `top_5_shorts`, `content_patterns`, `owner_background`, `classification`, `biggest_advantage`, `biggest_disadvantage`, `hidden_insights`, `activity_status_detailed`, `content_quality_assessment`, `channel_creation_date`.
+  - No invented keys (e.g., `country`, `profile_picture_url` are FORBIDDEN).
 * **Validation Step**: Subagent must perform `read_file` on its generated output JSON to verify all 17 keys exist before reporting completion.
 
 ---
