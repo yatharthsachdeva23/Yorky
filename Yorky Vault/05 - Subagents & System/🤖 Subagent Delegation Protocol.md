@@ -25,78 +25,29 @@ updated: 2026-10-22
 
 ---
 
-### Task B: Competitor Channel Audits (Sequential Mode: Strictly 1 Subagent at a Time)
-* **🚨 TWO-MODE DELEGATION & HANDLE PASSING MANDATE (Zero Guesswork / No Made-Up Handles)**:
-  - **Yorky's Handle Rule**: Yorky must pass a direct handle to a subagent ONLY if Yorky is 100% sure and has personally confirmed it via YouTube search (`https://www.youtube.com/results?search_query=<channel_name>+jee+channel`). If not 100% confirmed, Yorky **MUST pass ONLY the creator name**, NEVER a guessed or made-up handle.
-  - **Subagent Modes**:
-    * **Direct Handle Mode**: If an explicit verified handle is passed, subagent navigates directly to `https://www.youtube.com/@<handle>` and audits.
-    * **Discovery Mode**: If only a creator name is passed, subagent MUST FIRST navigate to `https://www.youtube.com/results?search_query=<creator_name>+jee+channel`, inspect top results to verify the authentic creator and subscriber count, extract the real handle, and audit that verified channel.
-  - **Strict Tool Bans for Subagents**:
-    * ❌ NO `search_files` on local repo code.
-    * ❌ NO dumping raw HTML and writing Python scripts to parse YouTube's obfuscated internal JSON (`twoColumnBrowseResultsRenderer`).
-    * ❌ NO repeating failing `browser_console` queries in a loop.
-* **Concurrency**: Strictly **ONE subagent at a time** (Sequential only). Never fan out parallel subagents.
-* **Why Sequential is Mandatory Here**: Interacts with the active browser UI (`browser_navigate`), prevents tab clashing, avoids YouTube public rate limiting (429 errors), and requires user inspection/approval after each channel.
-* **Turn-Budget Hard Limit (Finish by Turn 12)**: Subagents have a 50-turn cap. They MUST finish within 12 turns using the embedded one-shot JS extractors.
+### Task B: Competitor Channel Audits (Unified Consensus Protocol)
+* **Execution Model**: **Autonomous Subagent** (One subagent per channel, strictly sequential).
+* **Why Autonomous Subagent is Mandatory**:
+  - Protects Yorky's main orchestrator session from **200k+ token context explosion** and **NVIDIA NIM HTTP 429 rate limits**.
+  - Subagent operates in an isolated sandbox, executing Discovery Search -> Scraping -> Title Math -> 17-Point JSON Write in **8–12 turns**.
+* **Zero Made-Up Handles (Phase 0 Search)**:
+  - Subagent navigates directly to `https://www.youtube.com/results?search_query=<creator_name>+jee+channel`.
+  - Runs tested card extractor: `document.querySelectorAll('ytd-channel-renderer, ytd-search-channel-renderer')`.
+  - Confirms creator identity, matches subscriber tier, and locks in the canonical `@handle`.
+* **Standardized One-Shot CDP Extraction**:
+  - `ytd-rich-item-renderer` + `innerText.split('\n')` with 3-second hydration sleep.
+  - Videos: detects timestamp line, parses title, exact views, upload date, URL.
+  - Shorts: line 0 = title, line 1 = views, URL.
+  - About: regex on `document.body.innerText` for exact join date and lifetime views.
+* **Title-Based Classification (3-Tier Rule)**:
+  - **Direct Competitor**: >50% pure JEE strategy, blueprints, roadmaps, peer interviews.
+  - **Indirect Competitor**: 20% to 40% JEE strategy mixed with subject teaching/counseling/lifestyle.
+  - **Not a Competitor**: 0% strategy, coaching conglomerate (PW, Allen, Motion, eSaral), or wrong exam. Discard immediately.
 * **Strict Tool Prohibitions**:
-  1. ❌ **NO `terminal` commands** (`find`, `grep`, `curl`, `python3`).
-  2. ❌ **NO `search_files` for web information** (`search_files` is local hard drive only; use `search_web` for LinkedIn/college).
-  3. ❌ **NO per-row DOM loops** (`.[0]`, `.[1]`, etc.). Subagents must execute the one-shot extraction script in a single console call.
-
-### 🔬 Subagent Delegation Context Specification (Mac & Windows Unified Protocol)
-> [!IMPORTANT] Root Cause Defense (Direct vs Subagent Execution)
-> YouTube is an SPA (Single Page App). Static tools (`web_extract`) receive unhydrated, empty HTML shells. Subagents fail when they lack dynamic hydration logic or use fragile CSS selectors.
-> Every competitor audit subagent MUST be given this explicit 5-point execution contract in its context:
-
-```json
-{
-  "tool_protocol": "Live Chrome CDP (browser_navigate + browser_console) ONLY. Absolutely NO web_extract or static HTML scrapers on YouTube. write_file is explicitly authorized for competitor_intelligence/audited/{channel_slug}.json.",
-  "hydration_protocol": "1) Navigate -> 2) window.scrollTo(0, 3000) -> 3) Wait 3-5s for network idle and Polymer grid hydration -> 4) Extract.",
-  "extraction_method": "innerText line parsing from rendered items (more stable than fragile Polymer class selectors) with regex text fallback.",
-  "failure_recovery": "If extracted items count == 0: 1) Scroll to 5000px and wait 3s, 2) Try regex on document.body.innerText, 3) If still empty, use browser_snapshot. NEVER loop or call local search_files.",
-  "verification_step": "After write_file, execute read_file on competitor_intelligence/audited/{channel_slug}.json to verify all 17 keys exist and no TBD/NA values exist before reporting completion."
-}
-```
-
-### Embedded 12-Turn Delegation Workflow
-Yorky must ALWAYS embed the step-by-step turn sequence and the exact JS snippets directly into the `context` parameter of `delegate_task`:
-1. **Turn 1-2**: About Page (`browser_navigate` + `browser_console` -> accept "Joined Month Year" immediately).
-2. **Turn 3-5**: Videos Tab (`browser_navigate` -> `window.scrollTo(0, 3000)` -> One-Shot JS extraction).
-3. **Turn 6-8**: Shorts Tab (`browser_navigate` -> `window.scrollTo(0, 3000)` -> One-Shot JS extraction using `ytd-reel-item-renderer, ytd-rich-item-renderer:has(a[href*="/shorts/"])`).
-4. **Turn 9**: External Verification (`search_web` for LinkedIn/college/JEE score).
-5. **Turn 10-11**: File Save & Exit (`write_file` directly to `competitor_intelligence/audited/{channel_handle}.json` with zero "TBD"s, then report).
-
-#### Mandatory One-Shot JS Snippets to Embed in Delegation Context:
-* **Videos**:
-  ```javascript
-  (() => {
-    const items = Array.from(document.querySelectorAll('ytd-rich-grid-media, ytd-rich-item-renderer:has(a[href*="/watch"])')).slice(0, 30);
-    if (items.length > 0) {
-      return items.map((el, i) => {
-        const titleEl = el.querySelector('#video-title') || el.querySelector('a#video-title-link');
-        const spans = el.querySelectorAll('#metadata-line span, span.inline-metadata-item');
-        const linkEl = el.querySelector('a#video-title-link') || el.querySelector('a#thumbnail');
-        return { position: i + 1, title: titleEl ? (titleEl.getAttribute('title') || titleEl.textContent.trim()) : 'UNAVAILABLE', views_exact: spans.length > 0 ? spans[0].textContent.trim() : 'UNAVAILABLE', date: spans.length > 1 ? spans[1].textContent.trim() : 'UNAVAILABLE', url: linkEl ? linkEl.href : 'UNAVAILABLE' };
-      }).filter(v => v.title && v.title !== 'UNAVAILABLE');
-    }
-    return Array.from(document.querySelectorAll('a#video-title-link, a#video-title')).filter(a => a.href && a.href.includes('/watch')).slice(0, 30).map((a, i) => ({ position: i + 1, title: a.getAttribute('title') || a.textContent.trim(), views_exact: 'UNAVAILABLE', date: 'UNAVAILABLE', url: a.href }));
-  })()
-  ```
-* **Shorts** (CRITICAL: Never query `ytd-rich-grid-media` or `ytd-reel-video-renderer` on `/shorts`):
-  ```javascript
-  (() => {
-    const items = Array.from(document.querySelectorAll('ytd-reel-item-renderer, ytd-rich-item-renderer:has(a[href*="/shorts/"])')).slice(0, 30);
-    if (items.length > 0) {
-      return items.map((el, i) => {
-        const titleEl = el.querySelector('span#video-title') || el.querySelector('#video-title') || el.querySelector('a#thumbnail');
-        const linkEl = el.querySelector('a[href*="/shorts/"]') || el.querySelector('a#thumbnail');
-        const viewsEl = el.querySelector('#metadata-line span, span.ytd-reel-item-renderer, .view-count');
-        return { position: i + 1, title: titleEl ? (titleEl.getAttribute('title') || titleEl.textContent.trim()) : 'UNAVAILABLE', views_exact: viewsEl ? viewsEl.textContent.trim() : 'UNAVAILABLE', date: 'UNAVAILABLE', url: linkEl ? linkEl.href : 'UNAVAILABLE' };
-      }).filter(s => s.title && s.title !== 'UNAVAILABLE');
-    }
-    return Array.from(document.querySelectorAll('a[href*="/shorts/"]')).filter(a => (a.getAttribute('title') || a.textContent.trim()).length > 3).slice(0, 30).map((a, i) => ({ position: i + 1, title: a.getAttribute('title') || a.textContent.trim(), views_exact: 'UNAVAILABLE', date: 'UNAVAILABLE', url: a.href }));
-  })()
-  ```
+  - ❌ **NO `terminal` commands** (`curl`, `python3`, `bash`).
+  - ❌ **NO `execute_code`** (no custom Python AST parsing of raw HTML).
+  - ❌ **NO `search_files`** (web research only via `search_web`).
+* **Validation Step**: Subagent must perform `read_file` on its generated output JSON to verify all 17 keys exist before reporting completion.
 
 ---
 
