@@ -46,7 +46,8 @@ updated: 2026-10-22
 * **Subagent Model Tier**:
   - **Model**: `nvidia/nemotron-3.5-super-vl-120b-a12b` (SUPER tier). Eliminates 30B lightning hallucinations and schema drift.
 * **Tool Whitelist**: `browser_exec`, `web_search`, `write_file`, `read_file`.
-  - Browser Automation: `browser_exec(code="...")` with Python harness helpers: `goto_url(url)`, `wait(seconds)`, and `js(expression)`. (Note: `browser_console` and `browser_navigate` do not exist in Hermes; use `browser_exec`).
+  - Browser Automation: `browser_exec(code="...")` with Python harness helpers: `goto_url(url)`, `wait(seconds)`, and `js(expression)`.
+  - **Single Tab Rule**: Always use `goto_url(url)` to navigate within the CURRENT tab. NEVER call `new_tab()`, as background tabs pause YouTube Polymer grid hydration and truncate extracted counts. (Note: `browser_console` and `browser_navigate` do not exist in Hermes; use `browser_exec`).
 * **Strict Tool Prohibitions (Instant Discard/Termination)**:
   - ❌ **NO `web_extract`** (blocked by YouTube with 401 Auth Required).
   - ❌ **NO `terminal` commands** (`curl`, `python3`, `bash`, `ls -la`).
