@@ -49,13 +49,20 @@ if [ -f "$PKG" ]; then
     fi
     
     # Update markdown/yaml configs if newer from incoming
-    for item in SOUL.md config.yaml .env; do
+    for item in SOUL.md config.yaml; do
         if [ -f "$TEMP_DIR/$item" ]; then
             if [ ! -f "$PROFILE_DIR/$item" ] || [ "$TEMP_DIR/$item" -nt "$PROFILE_DIR/$item" ]; then
                 cp "$TEMP_DIR/$item" "$PROFILE_DIR/$item" 2>/dev/null || true
             fi
         fi
     done
+    if [ -f "$TEMP_DIR/.env" ]; then
+        if [ -f "$PROFILE_DIR/.env" ]; then
+            "$PYTHON_BIN" "$WORKSPACE_DIR/scripts/merge_env.py" "$TEMP_DIR/.env" "$PROFILE_DIR/.env" 2>/dev/null || echo " [Yorky Sync] Preserved local environment keys."
+        else
+            cp "$TEMP_DIR/.env" "$PROFILE_DIR/.env" 2>/dev/null || true
+        fi
+    fi
     for folder in memories skills; do
         if [ -d "$TEMP_DIR/$folder" ]; then
             cp -R "$TEMP_DIR/$folder" "$PROFILE_DIR/" 2>/dev/null || true

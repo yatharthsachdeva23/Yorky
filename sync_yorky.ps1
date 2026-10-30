@@ -41,6 +41,7 @@ function Resolve-DrivePackage {
 
 $DrivePkg = Resolve-DrivePackage
 $MergeScript = Join-Path $PSScriptRoot "scripts\merge_sessions.py"
+$MergeEnvScript = Join-Path $PSScriptRoot "scripts\merge_env.py"
 $TempDir = Join-Path $env:TEMP "yorky_merge_temp"
 $SyncStampFile = Join-Path $LocalProfile ".last_sync"
 
@@ -80,14 +81,23 @@ if ($Action -eq "pull") {
                 }
             }
 
-            # Update core config files if newer
-            foreach ($item in @("SOUL.md", "config.yaml", ".env")) {
+            # Update core config files if newer (safe .env merge preserving machine-local bot token)
+            foreach ($item in @("SOUL.md", "config.yaml")) {
                 $srcFile = Join-Path $TempDir $item
                 $dstFile = Join-Path $LocalProfile $item
                 if (Test-Path $srcFile) {
                     if ((-not (Test-Path $dstFile)) -or ((Get-Item $srcFile).LastWriteTime -gt (Get-Item $dstFile).LastWriteTime)) {
                         Copy-Item $srcFile $dstFile -Force
                     }
+                }
+            }
+            $srcEnv = Join-Path $TempDir ".env"
+            $dstEnv = Join-Path $LocalProfile ".env"
+            if (Test-Path $srcEnv) {
+                if (Test-Path $dstEnv) {
+                    & $PythonExe $MergeEnvScript $srcEnv $dstEnv
+                } else {
+                    Copy-Item $srcEnv $dstEnv -Force
                 }
             }
 
@@ -131,6 +141,13 @@ if ($Action -eq "pull") {
                         & $PythonExe $MergeScript $StateDb $IncomingDb
                     }
                 }
+            }
+
+            # Flush SQLite WAL journal into state.db before packaging
+            if (Test-Path $StateDb) {
+                try {
+                    & $PythonExe -c "import sqlite3; c=sqlite3.connect(r'$StateDb', timeout=30); c.execute('PRAGMA wal_checkpoint(TRUNCATE)'); c.close()" 2>$null
+                } catch {}
             }
 
             Push-Location $LocalProfile

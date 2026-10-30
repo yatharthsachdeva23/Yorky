@@ -45,6 +45,14 @@ hermes --profile youtube --accept-hooks --resume %LATEST_ID% --no-restore-cwd
 
 :POST_CHAT
 set "HERMES_EXIT=%ERRORLEVEL%"
+
+:: 3. Auto-sync back to Google Drive IMMEDIATELY upon chat close
+echo.
+echo ============================================================
+echo   🐕 Session ended. Syncing latest brain & history to Drive...
+echo ============================================================
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push
+
 if %HERMES_EXIT% NEQ 0 (
     echo.
     echo ============================================================
@@ -53,6 +61,3 @@ if %HERMES_EXIT% NEQ 0 (
     echo   Press any key to close this window...
     pause >nul
 )
-
-:: 3. Auto-sync back to Google Drive upon chat close
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push

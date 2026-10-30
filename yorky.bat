@@ -60,6 +60,7 @@ if "%CHOICE%"=="1" (
         echo ============================================================
         echo   🐕 Launching Yorky...
         echo   Resuming: "%LATEST_TITLE%"
+        echo   💡 TIP: Type "exit" to save & auto-sync when finished!
         echo ============================================================
         echo.
         set "EXTRA_ARGS=--resume %LATEST_ID% --no-restore-cwd"
@@ -67,6 +68,7 @@ if "%CHOICE%"=="1" (
         echo.
         echo ============================================================
         echo   🐕 Launching Yorky [Starting fresh session]...
+        echo   💡 TIP: Type "exit" to save & auto-sync when finished!
         echo ============================================================
         echo.
         set "EXTRA_ARGS="
@@ -78,6 +80,14 @@ hermes --profile youtube --accept-hooks %EXTRA_ARGS%
 
 :POST_CHAT
 set "HERMES_EXIT=%ERRORLEVEL%"
+
+:: Step 4: Auto-sync updated database and memory back to Google Drive IMMEDIATELY
+echo.
+echo ============================================================
+echo   🐕 Session ended. Syncing latest brain & history to Drive...
+echo ============================================================
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push
+
 if %HERMES_EXIT% NEQ 0 (
     echo.
     echo ============================================================
@@ -86,6 +96,3 @@ if %HERMES_EXIT% NEQ 0 (
     echo   Press any key to close this window...
     pause >nul
 )
-
-:: Step 4: Auto-sync updated database and memory back to Google Drive
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push

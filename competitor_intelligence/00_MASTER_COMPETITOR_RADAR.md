@@ -57,14 +57,15 @@
 
 | # | Channel Name | Handle | Approx. Subs | Classification | Creator Angle / Strategic Focus |
 |---|---|---|---|---|---|
-| **1** | **Pranay Chouhan** | `@pranaychouhan` | `600K` | Direct / Indirect | "Older brother" persona, deep work systems, habit building, consistency. |
-| **2** | **Om Pandey** | `@ompandey_` | `150K` | Indirect | College reality, branch selection (CSE vs Core), placement insights. |
-| **3** | **Deepak Sahu [IIT BHU]** (ToppersClubs) | `@DeepakSahuIITBHU` | `80K+` | Direct | Topper mentorship, ranker timetables, drop-year mindset & mistake audits. |
-| **4** | **Karan Kamboj [IIT Roorkee]** | `@KaranKambojIITR` | `45K+` | Direct | IIT Roorkee dropper turnaround story, study tracking, relatable peer advice. |
-| **5** | **Shresth Raj [IIT Guwahati]** | `@Shresthraj` | `50K` | Direct | IIT Guwahati student life, prep retrospectives, book priorities. |
-| **6** | **Ridhi Arora [IITian]** | `@RidhiArora` | `60K` | Direct | Female peer mentor, boards + JEE balance, daily study timetables. |
-| **7** | **JEE Guide for Average Students** | `@JeeGuideforAverageStudents` | `40K` | Direct | High-yield chapter cutoffs specifically for 80-95 percentile students. |
-| **8** | **Shiven Nicum** | `@ShivenNicum` | `TBD` | TBD | TBD |
+| **1** | **Pranay Chouhan** | `@PRanay.Chouhan` | `150K` | Direct / Broad | "Older brother" persona, deep work systems, habit building, consistency. |
+| **2** | **Om Pandey** | `@OmPandey-Sir` | `119K` | Indirect | College reality, branch selection (CSE vs Core), placement insights. |
+| **3** | **Chaman Vashishtha** | `TBD (Verify Handle)` | `120K` | Direct | Average-to-topper comeback roadmaps, backlog clearance, realistic timetables. |
+| **4** | **Deepak Sahu [IIT BHU]** (ToppersClubs) | `@DeepakSahuIITBHU` | `80K+` | Direct | Topper mentorship, ranker timetables, drop-year mindset & mistake audits. |
+| **5** | **Karan Kamboj [IIT Roorkee]** | `@KaranKambojIITR` | `45K+` | Direct | IIT Roorkee dropper turnaround story, study tracking, relatable peer advice. |
+| **6** | **Shresth Raj [IIT Guwahati]** | `@Shresthraj` | `50K` | Direct | IIT Guwahati student life, prep retrospectives, book priorities. |
+| **7** | **Ridhi Arora [IITian]** | `@RidhiArora` | `60K` | Direct | Female peer mentor, boards + JEE balance, daily study timetables. |
+| **8** | **JEE Guide for Average Students** | `@JeeGuideforAverageStudents` | `40K` | Direct | High-yield chapter cutoffs specifically for 80-95 percentile students. |
+| **9** | **Shiven Nicum** | `@ShivenNicum` | `TBD` | TBD | TBD |
 
 ---
 
@@ -77,6 +78,5 @@
 * `@raghavendrajanna` — Accidental 9-subscriber personal account.
 * `@RdsVlogs` — Accidental 13.8K Delhi motovlogger (replaced by real creator `@in_rdssingh`).
 * `ayush_kumar` — Campus dance/fest vlogger, not JEE strategy mentor (discarded 2026-10-26).
-* `eduniti` — UPSC/State PCS teaching platform (Indian Polity, Current Affairs), inactive since 2019, zero JEE content (discarded 2026-10-26).
-* `chaman_vashishtha` — Empty placeholder channel (created Feb 7, 2026, 0 videos, 0 subscribers, zero JEE content) (discarded 2026-10-26).
-* `chaman_vashishtha_pipeline` — Pipeline entry invalid; no such JEE channel with 120K subs found; handle `@ChamanVashishtha` is empty placeholder (discarded 2026-10-26).
+* `eduniti_upsc_polity` — UPSC/State PCS teaching platform (@EduNiti 716 subs, discarded; real creator is @mohitgoenka99).
+* `wrong_handles_discarded` — Accidental dummy handles (@ompandey_ Haryana GK 6.4K; @PRanayChouhan12202 2.8K; @ChamanVashishtha 0 subs placeholder).
