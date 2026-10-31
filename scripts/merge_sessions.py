@@ -5,7 +5,7 @@ def merge_databases(local_db_path, incoming_db_path):
     local_p = Path(local_db_path)
     incoming_p = Path(incoming_db_path)
     
-    if not incoming_p.exists():
+    if not incoming_p.exists() or incoming_p.stat().st_size < 1024:
         return 0, 0
     if not local_p.exists():
         import shutil
@@ -14,7 +14,8 @@ def merge_databases(local_db_path, incoming_db_path):
 
     conn = sqlite3.connect(local_p, timeout=30)
     cur = conn.cursor()
-    cur.execute(f"ATTACH DATABASE '{incoming_p}' AS incoming")
+    incoming_posix = incoming_p.resolve().as_posix()
+    cur.execute(f"ATTACH DATABASE '{incoming_posix}' AS incoming")
     
     # Get column names for messages (excluding auto-increment primary key 'id')
     cur.execute("PRAGMA incoming.table_info(messages)")
@@ -112,6 +113,99 @@ def merge_databases(local_db_path, incoming_db_path):
                 SELECT {u_cols_str} FROM incoming.session_model_usage
                 WHERE session_id NOT IN (SELECT session_id FROM session_model_usage)
             """)
+    except Exception:
+        pass
+
+    # 4. Merge state_meta to preserve session policy receipts (prevents storage_unavailable on resume)
+    try:
+        cur.execute("INSERT OR REPLACE INTO state_meta SELECT * FROM incoming.state_meta")
+
+        # Cross-platform normalization for local policies in state_meta:
+        # Ensures profile_id, cwd, and valid policy keys conform to current host authority
+        import json
+        valid_policy_fields = {
+            'source', 'platform', 'cwd', 'model', 'toolsets',
+            'config_json', 'request_json', 'terminal_json',
+            'credential_ref', 'config_secret_ref', 'editor_mcp_json', 'kanban_json',
+            'safe_mode', 'ignore_user_config', 'skills_prompt', 'coding_posture',
+            'client_env_json', 'client_env_remote', 'client_env_rules_json',
+            'edit_approval_policy'
+        }
+        local_profile_id = str(local_p.parent)
+        workspace_cwd = str(Path.cwd().resolve())
+
+        cur.execute("SELECT key, value FROM state_meta WHERE key LIKE 'gateway.local_policy.v1:%'")
+        for key, val_str in cur.fetchall():
+            sid = key.split(':', 1)[1]
+            try:
+                receipt = json.loads(val_str)
+            except Exception:
+                continue
+            changed = False
+            if receipt.get('profile_id') != local_profile_id:
+                receipt['profile_id'] = local_profile_id
+                changed = True
+            if 'legacy_session_id' not in receipt:
+                receipt['legacy_session_id'] = sid
+                changed = True
+
+            # Normalize route and session_key to match current profile namespace (e.g. agent:youtube:local:dm:...)
+            expected_route = f"agent:{local_p.parent.name}:local:dm:{sid}"
+            if receipt.get('route') != expected_route:
+                receipt['route'] = expected_route
+                changed = True
+
+            entry = receipt.get('entry')
+            if isinstance(entry, dict):
+                if entry.get('session_key') != expected_route:
+                    entry['session_key'] = expected_route
+                    changed = True
+                if 'origin' in entry and isinstance(entry['origin'], dict):
+                    if entry['origin'].get('profile') != local_p.parent.name:
+                        entry['origin']['profile'] = local_p.parent.name
+                        changed = True
+
+            cur.execute("UPDATE sessions SET session_key = ? WHERE id = ? AND (session_key != ? OR session_key IS NULL)", (expected_route, sid, expected_route))
+            pol = receipt.get('policy')
+            if isinstance(pol, dict):
+                for k in list(pol.keys()):
+                    if k not in valid_policy_fields:
+                        del pol[k]
+                        changed = True
+                cwd = pol.get('cwd', '')
+                if not Path(cwd).is_absolute():
+                    pol['cwd'] = workspace_cwd
+                    changed = True
+                # Normalize config_secret_ref home/profile paths
+                sec_ref = pol.get('config_secret_ref')
+                prefix = 'profile-config-v1:'
+                if isinstance(sec_ref, str) and sec_ref.startswith(prefix):
+                    try:
+                        sec_source = json.loads(sec_ref[len(prefix):])
+                        if sec_source.get('home') != local_profile_id or sec_source.get('profile') != local_profile_id:
+                            sec_source['home'] = local_profile_id
+                            sec_source['profile'] = local_profile_id
+                            pol['config_secret_ref'] = prefix + json.dumps(sec_source, sort_keys=True)
+                            changed = True
+                    except Exception:
+                        pass
+                term_str = pol.get('terminal_json')
+                if term_str:
+                    try:
+                        term = json.loads(term_str)
+                        if term.get('TERMINAL_CWD') != pol['cwd']:
+                            term['TERMINAL_CWD'] = pol['cwd']
+                            pol['terminal_json'] = json.dumps(term)
+                            changed = True
+                    except Exception:
+                        pass
+            if changed:
+                cur.execute("UPDATE state_meta SET value = ? WHERE key = ?", (json.dumps(receipt), key))
+
+            # Ensure matching legacy lineage record exists to satisfy legacy_lineage_root
+            legacy_expected = {k: receipt[k] for k in ('session_id', 'profile_id', 'principal_id', 'legacy_session_id') if k in receipt}
+            if len(legacy_expected) == 4:
+                cur.execute("INSERT OR REPLACE INTO state_meta (key, value) VALUES (?, ?)", ('gateway.local_legacy.v1:' + sid, json.dumps(legacy_expected)))
     except Exception:
         pass
 

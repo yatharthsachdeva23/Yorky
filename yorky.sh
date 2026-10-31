@@ -116,7 +116,7 @@ if [ "$MODE" = "resume" ]; then
         LATEST_TITLE="$(echo "$LATEST_INFO" | cut -d'|' -f2-)"
         echo ""
         echo "============================================================"
-        echo "  🐕 Launching Yorky..."
+        echo "  Launching Yorky..."
         echo "  Resuming: \"$LATEST_TITLE\""
         echo "============================================================"
         echo ""
@@ -124,7 +124,7 @@ if [ "$MODE" = "resume" ]; then
     else
         echo ""
         echo "============================================================"
-        echo "  🐕 Launching Yorky (Starting fresh chat)..."
+        echo "  Launching Yorky (Starting fresh chat)..."
         echo "============================================================"
         echo ""
         EXTRA_ARGS=()
@@ -132,7 +132,7 @@ if [ "$MODE" = "resume" ]; then
 elif [ "$MODE" = "new" ]; then
     echo ""
     echo "============================================================"
-    echo "  🐕 Launching Yorky (New chat session)..."
+    echo "  Launching Yorky (New chat session)..."
     echo "============================================================"
     echo ""
     EXTRA_ARGS=()

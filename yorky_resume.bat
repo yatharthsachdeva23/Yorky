@@ -28,7 +28,8 @@ if not "%LATEST_ID%"=="" goto :DO_RESUME
 :: If no previous session exists, start fresh once
 echo.
 echo ============================================================
-echo   🐕 Yorky [Starting fresh session]...
+echo   Yorky [Starting fresh session]...
+echo   💡 TIP: Type "exit" to save and auto-sync when finished!
 echo ============================================================
 echo.
 hermes --profile youtube --accept-hooks
@@ -37,8 +38,9 @@ goto :POST_CHAT
 :DO_RESUME
 echo.
 echo ============================================================
-echo   🐕 Yorky [Sync ^& Resume]
+echo   Yorky [Sync ^& Resume]
 echo   Resuming: "%LATEST_TITLE%"
+echo   💡 TIP: Type "exit" to save and auto-sync when finished!
 echo ============================================================
 echo.
 hermes --profile youtube --accept-hooks --resume %LATEST_ID% --no-restore-cwd
@@ -49,7 +51,7 @@ set "HERMES_EXIT=%ERRORLEVEL%"
 :: 3. Auto-sync back to Google Drive IMMEDIATELY upon chat close
 echo.
 echo ============================================================
-echo   🐕 Session ended. Syncing latest brain & history to Drive...
+echo   Session ended. Syncing latest brain ^& history to Drive...
 echo ============================================================
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push
 

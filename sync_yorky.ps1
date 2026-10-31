@@ -63,23 +63,27 @@ if ($Action -eq "pull") {
         New-Item -ItemType Directory -Path $TempDir -Force | Out-Null
 
         try {
-            # Extract incoming package to temp
-            tar.exe -xzf $DrivePkg -C $TempDir state.db SOUL.md config.yaml .env memories skills 2>$null
-            if (-not (Test-Path (Join-Path $TempDir "state.db"))) {
-                tar.exe -xzf $DrivePkg -C $TempDir
-            }
+            # Extract incoming state.db first, excluding AppleDouble metadata files
+            tar.exe -xzf $DrivePkg -C $TempDir --exclude="._*" state.db
             $IncomingDb = Join-Path $TempDir "state.db"
+            if ((-not (Test-Path $IncomingDb)) -or ((Get-Item $IncomingDb).Length -lt 1024)) {
+                tar.exe -xzf $DrivePkg -C $TempDir --exclude="._*"
+            }
 
-            if (Test-Path $IncomingDb) {
+            if ((Test-Path $IncomingDb) -and ((Get-Item $IncomingDb).Length -ge 1024)) {
                 if (-not (Test-Path $StateDb)) {
                     if (-not (Test-Path $LocalProfile)) { New-Item -ItemType Directory -Path $LocalProfile -Force | Out-Null }
                     Copy-Item $IncomingDb $StateDb -Force
+                    & $PythonExe $MergeScript $StateDb $IncomingDb
                     Write-Host " [Yorky Sync] Restored baseline database from Google Drive." -ForegroundColor Green
                 } else {
                     Write-Host " [Yorky Sync] Merging incoming sessions with local chat history..." -ForegroundColor Cyan
                     & $PythonExe $MergeScript $StateDb $IncomingDb
                 }
             }
+
+            # Extract configs, memories, and skills safely
+            tar.exe -xzf $DrivePkg -C $TempDir --exclude="._*" SOUL.md config.yaml .env memories skills 2>$null
 
             # Update core config files if newer (safe .env merge preserving machine-local bot token)
             foreach ($item in @("SOUL.md", "config.yaml")) {
@@ -134,9 +138,9 @@ if ($Action -eq "pull") {
                 $driveModTime = (Get-Item $DrivePkg).LastWriteTimeUtc.Ticks.ToString()
                 $lastSyncTime = if (Test-Path $SyncStampFile) { (Get-Content $SyncStampFile -Raw).Trim() } else { "" }
                 if ($driveModTime -ne $lastSyncTime) {
-                    tar.exe -xzf $DrivePkg -C $TempDir state.db
+                    tar.exe -xzf $DrivePkg -C $TempDir --exclude="._*" state.db
                     $IncomingDb = Join-Path $TempDir "state.db"
-                    if (Test-Path $IncomingDb) {
+                    if ((Test-Path $IncomingDb) -and ((Get-Item $IncomingDb).Length -ge 1024)) {
                         Write-Host " [Yorky Sync] Merging any new remote sessions before packaging..." -ForegroundColor Cyan
                         & $PythonExe $MergeScript $StateDb $IncomingDb
                     }
@@ -151,7 +155,7 @@ if ($Action -eq "pull") {
             }
 
             Push-Location $LocalProfile
-            tar.exe -czf $DrivePkg SOUL.md config.yaml .env memories skills state.db
+            tar.exe -czf $DrivePkg --exclude="._*" SOUL.md config.yaml .env memories skills state.db
             Pop-Location
             Set-Content -Path $SyncStampFile -Value (Get-Item $DrivePkg).LastWriteTimeUtc.Ticks.ToString() -Force
             Write-Host " [Yorky Sync] Successfully pushed combined brain & history to Google Drive!" -ForegroundColor Green

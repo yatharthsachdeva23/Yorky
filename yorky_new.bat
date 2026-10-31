@@ -10,13 +10,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Actio
 
 echo.
 echo ============================================================
-echo   🐕 Yorky [Brand New Chat]
+echo   Yorky [Brand New Chat]
 echo   Starting a clean conversation...
 echo ============================================================
 echo.
 
 :: 2. Launch new Hermes session
-echo   💡 TIP: Type "exit" to save & auto-sync when finished!
+echo   💡 TIP: Type "exit" to save and auto-sync when finished!
 echo ============================================================
 echo.
 hermes --profile youtube --accept-hooks
@@ -25,7 +25,7 @@ set "HERMES_EXIT=%ERRORLEVEL%"
 :: 3. Auto-sync back to Google Drive IMMEDIATELY upon chat close
 echo.
 echo ============================================================
-echo   🐕 Session ended. Syncing latest brain & history to Drive...
+echo   Session ended. Syncing latest brain ^& history to Drive...
 echo ============================================================
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_yorky.ps1" -Action push
 
