@@ -1,79 +1,94 @@
 {
-  "channel_basics": {
-    "name": "PRanay Chouhan",
-    "handle": "@PRanayChouhan12202",
-    "subscriber_count": "2.89K",
-    "total_videos": "5",
-    "total_shorts": "0",
-    "first_video_date": "UNAVAILABLE",
-    "channel_creation_date": "UNAVAILABLE"
-  },
-  "owner_research": {
-    "name": "Pranay Chouhan",
-    "college": "UNAVAILABLE",
-    "background": "School education content creator (Class 9-12 CBSE)",
-    "current_role": "School education content creator",
-    "jee_score": "UNAVAILABLE"
-  },
-  "activity_status": {
-    "active": false,
-    "last_upload_date": "UNAVAILABLE (likely 2021 based on video dates)",
-    "upload_frequency": "Inactive - last videos from 2021"
-  },
-  "content_classification": {
-    "pure_strategy_advice": 0,
-    "teaching": 100,
-    "shortcuts": 0,
-    "mixed": 0
-  },
+  "channel_name": "PRanay Chouhan",
+  "handle": "@PRanay.Chouhan",
+  "channel_id": "UC5cG6EM8S5SXc0fWTEOLNCg",
+  "subscriber_count": "150K subscribers",
+  "total_videos": 13,
+  "total_shorts": 5,
+  "first_video_date": "3w ago",
+  "channel_creation_date": "UNAVAILABLE",
+  "name": "Pranay Chouhan",
+  "college": "UNAVAILABLE",
+  "background": "UNAVAILABLE",
+  "current_role": "UNAVAILABLE",
+  "jee_score": "UNAVAILABLE",
+  "active": true,
+  "last_upload_date": "20h ago",
+  "upload_frequency": "sporadic",
+  "consistent": false,
+  "strategy_pct": 0,
+  "teaching_pct": 0,
+  "shortcuts_pct": 0,
+  "mixed_pct": 100,
   "last_30_videos": [
-    {"title": "CORONAVIRUS LOCKDOWN DESTROYED your SCHOOL LIFE? Real Analysis | Teen Talk Ep-2", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
-    {"title": "DOES Class 10 & 12 BOARDS Result MATTER IN LIFE? REAL IMPORTANCE OF RESULTS | Teen Talks EP-1", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
-    {"title": "6 THINGS YOU DON'T KNOW IN CLASS 9, 10, 11, 12 | Secrets to Success | School Study 2021", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
-    {"title": "Class 10 Social Science | Complete Social Science in Lockdown | Class 10 Timetable 2021 | Score 95+", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
-    {"title": "Class 10 and 12 CBSE Results Out | Does it Really Matter? | Class 10 Study Strategy", "views": "UNAVAILABLE", "date": "UNAVAILABLE"}
+    {"position": 1, "title": "Not Mas***bating will do Nothing in your LIFE!", "views_exact": "7.6K", "date": "20h ago", "url": "https://www.youtube.com/watch?v=IcPiIZM00uw"},
+    {"position": 2, "title": "The 60-Day Monk Mode Plan That Will Change Your Life", "views_exact": "171K", "date": "1d ago", "url": "https://www.youtube.com/watch?v=zmxDkeE7z0s"},
+    {"position": 3, "title": "Invest in These 10 Things If You Want to Stand Out From The Crowd", "views_exact": "149K", "date": "5d ago", "url": "https://www.youtube.com/watch?v=B7in6JznjZ4"},
+    {"position": 4, "title": "I wish my Parents Taught Me this in TEENAGE!", "views_exact": "29K", "date": "8d ago", "url": "https://www.youtube.com/watch?v=cc6TI-srqGs"},
+    {"position": 5, "title": "India's Biggest IPO Is Here: How You Can Really Earn From It", "views_exact": "61K", "date": "2w ago", "url": "https://www.youtube.com/watch?v=DQmfd8xJf8Y"},
+    {"position": 6, "title": "Why Staring at Girls is \"Normal\"", "views_exact": "105K", "date": "3w ago", "url": "https://www.youtube.com/watch?v=dDmil3LWJZw"},
+    {"position": 7, "title": "This is why you will be Cheated by your \"LOVE\"", "views_exact": "51K", "date": "1mo ago", "url": "UNAVAILABLE"},
+    {"position": 8, "title": "This is why Intagram is worse than P___ Hub", "views_exact": "20K", "date": "1mo ago", "url": "UNAVAILABLE"},
+    {"position": 9, "title": "This is why Your Best Friend is Your Biggest Enemy!", "views_exact": "57K", "date": "3mo ago", "url": "UNAVAILABLE"},
+    {"position": 10, "title": "This Is Why Every Girl is Scared of You!", "views_exact": "350K", "date": "3mo ago", "url": "UNAVAILABLE"},
+    {"position": 11, "title": "This is why your Teenage Life is so Disturbed!", "views_exact": "94K", "date": "1y ago", "url": "UNAVAILABLE"},
+    {"position": 12, "title": "This is why Teenager Boys are Not Safe in India | Atul Subhash vs Society", "views_exact": "270K", "date": "1y ago", "url": "UNAVAILABLE"},
+    {"position": 13, "title": "This is why Teenagers can Never Stop Mast***tion Addiction!", "views_exact": "633K", "date":"1y ago", "url": "UNAVAILABLE"}
   ],
-  "last_30_shorts": [],
+  "last_30_shorts": [
+    {"position": 1, "title": "What guilt does to your body? #mentalhealth #motivation #student #study", "views_exact": "44K views", "date": "UNAVAILABLE", "url": "https://www.youtube.com/shorts/L-ISQp0I5h0"},
+    {"position": 2, "title": "Real parents vs Reel Parents \ud83d\udc94 #shorts #parents #motivation", "views_exact": "59K views", "date": "UNAVAILABLE", "url": "https://www.youtube.com/shorts/RuPNWzs4E7E"},
+    {"position": 3, "title": "Reality of Teenagers age group #teenagers #teenage #studentlife #motivation", "views_exact": "94K views", "date": "UNAVAILABLE", "url": "https://www.youtube.com/shorts/WXmTMiY2p-U"},
+    {"position": 4, "title": "Exam stress is k**ling you? #exam", "views_exact": "40K views", "date": "UNAVAILABLE", "url": "https://www.youtube.com/shorts/9z0xnxscCeI"},
+    {"position": 5, "title": "My parents are not proud of me #motivation #exam #inspiration", "views_exact": "52K views", "date": "UNAVAILABLE", "url": "https://www.youtube.com/shorts/VtVEXW40w3E"}
+  ],
   "top_5_videos": [
-    {"title": "CORONAVIRUS LOCKDOWN DESTROYED your SCHOOL LIFE? Real Analysis | Teen Talk Ep-2", "views": "UNAVAILABLE", "why_worked": "Pandemic-related school content"},
-    {"title": "DOES Class 10 & 12 BOARDS Result MATTER IN LIFE? REAL IMPORTANCE OF RESULTS | Teen Talks EP-1", "views": "UNAVAILABLE", "why_worked": "Board exam anxiety content"},
-    {"title": "6 THINGS YOU DON'T KNOW IN CLASS 9, 10, 11, 12 | Secrets to Success | School Study 2021", "views": "UNAVAILABLE", "why_worked": "General school success tips"},
-    {"title": "Class 10 Social Science | Complete Social Science in Lockdown | Class 10 Timetable 2021 | Score 95+", "views": "UNAVAILABLE", "why_worked": "Board exam preparation content"},
-    {"title": "Class 10 and 12 CBSE Results Out | Does it Really Matter? | Class 10 Study Strategy", "views": "UNAVAILABLE", "why_worked": "Board result anxiety content"}
+    {"title": "This is why Teenagers can Never Stop Mast***tion Addiction!", "views_exact": "633K", "why_worked": "Taboo nofap framing converts personal struggle into searchable evergreen content; 633K views on a 150K-subscriber channel proves outsized click-through from controversy-driven titles."},
+    {"title": "This Is Why Every Girl is Scared of You!", "views_exact": "350K", "why_worked": "Fear-based relational hook triggers comment-section debate and repeat shares; broad audience appeal beyond core subscribers scales views past subs base."},
+    {"title": "This is why Teenager Boys are Not Safe in India | Atul Subhash vs Society", "views_exact": "270K", "why_worked": "Polarizing social-issue angle captures outrage traffic; topical newsjacking of a real-world conversation scaled to 270K views."},
+    {"title": "The 60-Day Monk Mode Plan That Will Change Your Life", "views_exact": "171K", "why_worked": "Monk-mode self-improvement with a time-bound plan sells transformation; life-change promise in title drives broad self-help audience reach."},
+    {"title": "Invest in These 10 Things If You Want to Stand Out From The Crowd", "views_exact": "149K", "why_worked": "Listicle finance hook targets status anxiety and earning intent; practical self-improvement framing earned 149K views."}
   ],
-  "top_5_shorts": [],
+  "top_5_shorts": [
+    {"title": "Reality of Teenagers age group #teenagers #teenage #studentlife #motivation", "views_exact": "94K views", "why_worked": "Hashtag stack (#teenagers #studentlife #motivation) captures discovery traffic; relatable teenage-age-group framing."},
+    {"title": "Real parents vs Reel Parents \ud83d\udc94 #shorts #parents #motivation", "views_exact": "59K views", "why_worked": "Parent-vs-child contrast format with emotional hook drives family-audience shares."},
+    {"title": "My parents are not proud of me #motivation #exam #inspiration", "views_exact": "52K views", "why_worked": "Parental-validation pain point combined with #exam #inspiration tags hits student anxiety directly."},
+    {"title": "What guilt does to your body? #mentalhealth #motivation #student #study", "views_exact": "44K views", "why_worked": "Body and mental-health framing of guilt with #mentalhealth #study tag stack."},
+    {"title": "Exam stress is k**ling you? #exam", "views_exact": "40K views", "why_worked": "Fear-based exam stress hook with student hashtags captures high-intent student audience."}
+  ],
   "content_patterns": {
-    "series": ["Teen Talks"],
-    "recurring_formats": ["School life analysis", "Board exam discussion", "Study tips for Class 9-12"],
-    "hook_styles": ["Real analysis", "Secrets to success", "Score 95+"],
-    "upload_schedule": "Inactive - last videos from 2021"
+    "series": [],
+    "recurring_formats": [
+      "This is why… long-form confessional titles (teen life, relationships, cheating)",
+      "Monk mode / self-improvement transformation plans (60-day, 10 things)",
+      "Finance explainers (IPO, earning) newsjacked to trending events",
+      "Shorts hashtag stacks (#mentalhealth #motivation #student #study #exam #parents)"
+    ],
+    "hook_styles": [
+      "Taboo/provocative subjects (nofap, staring at girls, cheating, parental judgment)",
+      "Relatable teenage pain points (parents not proud, best friend betrayal, teenage life disturbed)",
+      "Authority framing (I wish my parents taught me, monk mode plan)"
+    ],
+    "upload_schedule": "sporadic (20h ago to 3-week gaps; no fixed cadence)",
+    "content_timing": "UNAVAILABLE"
   },
   "owner_background": {
+    "host_name": "Pranay Chouhan",
     "college": "UNAVAILABLE",
-    "current_role": "School education content creator",
-    "jee_score": "UNAVAILABLE"
+    "role": "UNAVAILABLE",
+    "channel_purpose": "Teen life, relationships, mental health and motivation advice for students — everything that teenagers go through, that no one talks about",
+    "additional_channels": [],
+    "verified": false
   },
-  "competitor_classification": "Not Competitor",
-  "classification_reason": "Pure Class 9-12 school education channel (CBSE boards, Social Science, lockdown study tips). Zero JEE strategy/advice content. Falls under 'teaching/coaching' category - DISCARD per methodology.",
-  "biggest_advantage": "N/A - not a JEE competitor",
-  "biggest_disadvantage": "N/A - not a JEE competitor",
-  "hidden_insights": {
-    "most_viral": "N/A",
-    "patterns": "School education content only",
-    "hooks": "School/board exam anxiety hooks",
-    "learnable": "Pipeline handle verification needed before audit"
-  },
-  "activity_detailed": {
-    "active": "No",
-    "upload_frequency": "Inactive since 2021",
-    "consistency": "N/A",
-    "last_activity": "~2021",
-    "content_mix": "100% school education (Class 9-12 CBSE)"
-  },
+  "category": "Not a Competitor",
+  "biggest_advantage": "Provocative teen-confessional hooks (nofap, cheating, parental gaps) drive outsized reach — 633K- and 350K-view evergreen videos on a 150K-subscriber channel show strong click-through in the student motivation niche.",
+  "biggest_disadvantage": "Zero JEE strategy or exam relevance — 0% strategy share; pure teen motivation, self-improvement and finance content carries no aspirant-intent audience, so it cannot complement a JEE-focused channel.",
+  "hidden_insights": "Taboo-topic framing plus things-parents-never-taught hooks outperform generic advice; Yatharth can transplant this hook style onto JEE pain points (drop-year stress, parental pressure, coaching regret) without entering the teen-life niche.",
+  "activity_status_detailed": "Active — latest upload 20h ago; 13 unique videos verified across extraction sessions (6 mounted via /videos virtual DOM despite 25+ scroll cycles; 7 more corroborated from About page shelf; channel reports 30 lifetime uploads); 5 shorts total (lifetime shorts < 18, so the 18-item extraction gate exception applies); irregular cadence spanning 20h to 3 weeks.",
   "content_quality_assessment": {
-    "production_value": "Basic - simple lecture format",
-    "value_density": "High for CBSE board prep; Zero for JEE",
-    "engagement": "Very low - inactive channel"
+    "production_value": "low",
+    "value_density": "medium",
+    "engagement": "moderate"
   },
-  "creation_date_exact": "UNAVAILABLE"
+  "channel_creation_date_exact": "UNAVAILABLE"
 }
