@@ -1,0 +1,79 @@
+{
+  "channel_basics": {
+    "name": "PRanay Chouhan",
+    "handle": "@PRanayChouhan12202",
+    "subscriber_count": "2.89K",
+    "total_videos": "5",
+    "total_shorts": "0",
+    "first_video_date": "UNAVAILABLE",
+    "channel_creation_date": "UNAVAILABLE"
+  },
+  "owner_research": {
+    "name": "Pranay Chouhan",
+    "college": "UNAVAILABLE",
+    "background": "School education content creator (Class 9-12 CBSE)",
+    "current_role": "School education content creator",
+    "jee_score": "UNAVAILABLE"
+  },
+  "activity_status": {
+    "active": false,
+    "last_upload_date": "UNAVAILABLE (likely 2021 based on video dates)",
+    "upload_frequency": "Inactive - last videos from 2021"
+  },
+  "content_classification": {
+    "pure_strategy_advice": 0,
+    "teaching": 100,
+    "shortcuts": 0,
+    "mixed": 0
+  },
+  "last_30_videos": [
+    {"title": "CORONAVIRUS LOCKDOWN DESTROYED your SCHOOL LIFE? Real Analysis | Teen Talk Ep-2", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
+    {"title": "DOES Class 10 & 12 BOARDS Result MATTER IN LIFE? REAL IMPORTANCE OF RESULTS | Teen Talks EP-1", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
+    {"title": "6 THINGS YOU DON'T KNOW IN CLASS 9, 10, 11, 12 | Secrets to Success | School Study 2021", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
+    {"title": "Class 10 Social Science | Complete Social Science in Lockdown | Class 10 Timetable 2021 | Score 95+", "views": "UNAVAILABLE", "date": "UNAVAILABLE"},
+    {"title": "Class 10 and 12 CBSE Results Out | Does it Really Matter? | Class 10 Study Strategy", "views": "UNAVAILABLE", "date": "UNAVAILABLE"}
+  ],
+  "last_30_shorts": [],
+  "top_5_videos": [
+    {"title": "CORONAVIRUS LOCKDOWN DESTROYED your SCHOOL LIFE? Real Analysis | Teen Talk Ep-2", "views": "UNAVAILABLE", "why_worked": "Pandemic-related school content"},
+    {"title": "DOES Class 10 & 12 BOARDS Result MATTER IN LIFE? REAL IMPORTANCE OF RESULTS | Teen Talks EP-1", "views": "UNAVAILABLE", "why_worked": "Board exam anxiety content"},
+    {"title": "6 THINGS YOU DON'T KNOW IN CLASS 9, 10, 11, 12 | Secrets to Success | School Study 2021", "views": "UNAVAILABLE", "why_worked": "General school success tips"},
+    {"title": "Class 10 Social Science | Complete Social Science in Lockdown | Class 10 Timetable 2021 | Score 95+", "views": "UNAVAILABLE", "why_worked": "Board exam preparation content"},
+    {"title": "Class 10 and 12 CBSE Results Out | Does it Really Matter? | Class 10 Study Strategy", "views": "UNAVAILABLE", "why_worked": "Board result anxiety content"}
+  ],
+  "top_5_shorts": [],
+  "content_patterns": {
+    "series": ["Teen Talks"],
+    "recurring_formats": ["School life analysis", "Board exam discussion", "Study tips for Class 9-12"],
+    "hook_styles": ["Real analysis", "Secrets to success", "Score 95+"],
+    "upload_schedule": "Inactive - last videos from 2021"
+  },
+  "owner_background": {
+    "college": "UNAVAILABLE",
+    "current_role": "School education content creator",
+    "jee_score": "UNAVAILABLE"
+  },
+  "competitor_classification": "Not Competitor",
+  "classification_reason": "Pure Class 9-12 school education channel (CBSE boards, Social Science, lockdown study tips). Zero JEE strategy/advice content. Falls under 'teaching/coaching' category - DISCARD per methodology.",
+  "biggest_advantage": "N/A - not a JEE competitor",
+  "biggest_disadvantage": "N/A - not a JEE competitor",
+  "hidden_insights": {
+    "most_viral": "N/A",
+    "patterns": "School education content only",
+    "hooks": "School/board exam anxiety hooks",
+    "learnable": "Pipeline handle verification needed before audit"
+  },
+  "activity_detailed": {
+    "active": "No",
+    "upload_frequency": "Inactive since 2021",
+    "consistency": "N/A",
+    "last_activity": "~2021",
+    "content_mix": "100% school education (Class 9-12 CBSE)"
+  },
+  "content_quality_assessment": {
+    "production_value": "Basic - simple lecture format",
+    "value_density": "High for CBSE board prep; Zero for JEE",
+    "engagement": "Very low - inactive channel"
+  },
+  "creation_date_exact": "UNAVAILABLE"
+}

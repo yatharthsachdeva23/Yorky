@@ -1,0 +1,67 @@
+{
+  "channel_basics": {
+    "name": "Chaman Vashishtha",
+    "handle": "@ChamanVashishtha",
+    "subscriber_count": "0",
+    "total_videos": "0",
+    "total_shorts": "0",
+    "first_video_date": "N/A",
+    "channel_creation_date": "Feb 7, 2026"
+  },
+  "owner_research": {
+    "name": "Chaman Vashishtha",
+    "college": "UNAVAILABLE",
+    "background": "Empty placeholder channel - no content",
+    "current_role": "N/A",
+    "jee_score": "UNAVAILABLE"
+  },
+  "activity_status": {
+    "active": false,
+    "last_upload_date": "N/A",
+    "upload_frequency": "N/A - no content"
+  },
+  "content_classification": {
+    "pure_strategy_advice": 0,
+    "teaching": 0,
+    "shortcuts": 0,
+    "mixed": 0
+  },
+  "last_30_videos": [],
+  "last_30_shorts": [],
+  "top_5_videos": [],
+  "top_5_shorts": [],
+  "content_patterns": {
+    "series": [],
+    "recurring_formats": [],
+    "hook_styles": [],
+    "upload_schedule": "N/A - no content"
+  },
+  "owner_background": {
+    "college": "UNAVAILABLE",
+    "current_role": "N/A",
+    "jee_score": "UNAVAILABLE"
+  },
+  "competitor_classification": "Not Competitor",
+  "classification_reason": "Empty placeholder channel created Feb 7, 2026 with 0 videos, 0 shorts, 0 subscribers. No JEE content. Not the 120K-subscriber JEE educator from pipeline list. DISCARD per methodology.",
+  "biggest_advantage": "N/A",
+  "biggest_disadvantage": "N/A - empty channel",
+  "hidden_insights": {
+    "most_viral": "N/A",
+    "patterns": "N/A",
+    "hooks": "N/A",
+    "learnable": "Pipeline channel handle verification needed before audit"
+  },
+  "activity_detailed": {
+    "active": "No",
+    "upload_frequency": "N/A",
+    "consistency": "N/A",
+    "last_activity": "Never",
+    "content_mix": "None"
+  },
+  "content_quality_assessment": {
+    "production_value": "N/A",
+    "value_density": "N/A",
+    "engagement": "N/A"
+  },
+  "creation_date_exact": "Feb 7, 2026"
+}

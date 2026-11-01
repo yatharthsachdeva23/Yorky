@@ -1,0 +1,123 @@
+{
+  "channel_basics": {
+    "name": "EduNiti",
+    "handle": "@EduNiti",
+    "subscriber_count": "716",
+    "total_videos": "64",
+    "total_shorts": "0",
+    "first_video_date": "UNAVAILABLE",
+    "channel_creation_date": "Nov 15, 2018"
+  },
+  "owner_research": {
+    "name": "Mohit Goenka (assumed from pipeline)",
+    "college": "UNAVAILABLE",
+    "background": "UPSC/State PCS educator, Indian Polity and Current Affairs lecturer",
+    "current_role": "EduNiti founder, UPSC educator",
+    "jee_score": "UNAVAILABLE"
+  },
+  "activity_status": {
+    "active": false,
+    "last_upload_date": "7 years ago",
+    "upload_frequency": "Inactive - last upload ~7 years ago (2019)"
+  },
+  "content_classification": {
+    "pure_strategy_advice": 0,
+    "teaching": 95,
+    "shortcuts": 0,
+    "mixed": 5
+  },
+  "last_30_videos": [
+    {"title": "Introduction to EduNiti YouTube channel", "views": "721", "date": "7y ago"},
+    {"title": "17 January 2019 || current affairs today || Q&A || सामयिकी", "views": "69", "date": "7y ago"},
+    {"title": "Answer key UPSC Civil Services Pre Exam 2019 GS 1", "views": "299", "date": "7y ago"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 3", "views": "51", "date": "7y ago"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 2", "views": "89", "date": "7y ago"},
+    {"title": "RIGHT TO FREEDOM | ARTICLE 19 - 22 OF FUNDAMENTAL RIGHTS | INDIAN POLITY | PART-3 OF CHAPTER-7", "views": "87", "date": "7y ago"},
+    {"title": "CITIZENSHIP | LECTURE-6 | INDIAN POLITY | नागरिकता |", "views": "92", "date": "7y ago"},
+    {"title": "MAKING OF THE INDIAN CONSTITUTION || INDIAN POLITY || Lecture-2 || भारतीय संविधान का निर्माण ||", "views": "299", "date": "7y ago"},
+    {"title": "SALIENT FEATURES OF THE CONSTITUTION || LECTURE-3 || INDIAN POLITY || संविधान की मुख्य विशेषताएं ||", "views": "125", "date": "7y ago"},
+    {"title": "18 January 2019 || current affairs today || Q&A || सामयिकी", "views": "41", "date": "7y ago"},
+    {"title": "07 January 2019 || Current Affairs || Q&A || सामयिकी", "views": "115", "date": "7y ago"},
+    {"title": "Answer key UPSC Civil Services Pre Exam 2019 GS 1", "views": "299", "date": "7y ago"},
+    {"title": "WRITS - HABEAS CORPUS, MANDAMUS, PROHIBITION, CERTIORARI AND QUO-WARRANTO", "views": "60", "date": "7y ago"},
+    {"title": "RIGHT TO CONSTITUTIONAL REMEDIES | ARTICLE 32 OF FUNDAMENTAL RIGHTS", "views": "83", "date": "7y ago"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 4", "views": "65", "date": "7y ago"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 3", "views": "51", "date": "7y ago"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 2", "views": "89", "date": "7y ago"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 1", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "World Happiness Index 2019", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "CULTURAL AND EDUCATIONAL RIGHTS | ARTICLE 29 - 30 OF FUNDAMENTAL RIGHTS | INDIAN POLITY", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "RIGHT TO FREEDOM OF RELIGION | ARTICLE 25 - 28 OF FUNDAMENTAL RIGHTS | INDIAN POLITY", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "BPSC CIVIL SERVICES FULL SYLLABUS IN DETAIL", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "RIGHT AGAINST EXPLOITATION | ARTICLE 23 - 24 FUNDAMENTAL RIGHTS | INDIAN POLITY", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "RIGHT TO FREEDOM | ARTICLE 19 - 22 OF FUNDAMENTAL RIGHTS | INDIAN POLITY | PART-3 OF CHAPTER-7", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "RIGHT TO EQUALITY ARTICLE 14-18 FUNDAMENTAL RIGHTS | INDIAN POLITY | PART-2 OF CHAPTER-7", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "Economically Weaker Section | EWS criteria | Reservation for General category", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "UPSC CSE 2019 Notification out | 896 Vacancies | EWS INCLUDED | UPSC/CSE/IAS/IPS/IFS All Updates", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "FUNDAMENTAL RIGHTS | INDIAN POLITY | मौलिक अधिकार | PART-1 OF CHAPTER-7", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "CITIZENSHIP | LECTURE-6 | INDIAN POLITY | नागरिकता |", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "UNION AND ITS TERRITORY | LECTURE-5 | INDIAN POLITY | संघ और इसका क्षेत्र |", "views": "UNAVAILABLE", "date": "7y ago"},
+    {"title": "PREAMBLE OF THE CONSTITUTION || LECTURE-4 || INDIAN POLITY || संविधान की प्रस्तावना ||", "views": "UNAVAILABLE", "date": "7y ago"}
+  ],
+  "last_30_shorts": [],
+  "top_5_videos": [
+    {"title": "Answer key UPSC Civil Services Pre Exam 2019 GS 1", "views": "299", "why_worked": "High-demand answer key for recent UPSC prelims"},
+    {"title": "MAKING OF THE INDIAN CONSTITUTION || INDIAN POLITY || Lecture-2", "views": "299", "why_worked": "Core Indian Polity lecture, evergreen UPSC topic"},
+    {"title": "SALIENT FEATURES OF THE CONSTITUTION || LECTURE-3", "views": "125", "why_worked": "Fundamental polity concept, high search volume"},
+    {"title": "CITIZENSHIP | LECTURE-6 | INDIAN POLITY", "views": "92", "date": "7y ago", "why_worked": "Specific article coverage, targeted UPSC preparation"},
+    {"title": "UPSC Civil services Exam Mains syllabus GS paper 3", "views": "51", "why_worked": "Syllabus breakdown, direct exam utility"}
+  ],
+  "top_5_shorts": [],
+  "content_patterns": {
+    "series": [
+      "Indian Polity lectures (chapter-wise)",
+      "UPSC Mains syllabus breakdown (GS papers 1-4)",
+      "Fundamental Rights chapter series (Articles 12-32)",
+      "Current Affairs daily Q&A (Jan 2019)",
+      "Answer key analysis series"
+    ],
+    "recurring_formats": [
+      "Lecture-style Indian Polity videos (30-50 min)",
+      "UPSC syllabus breakdown by GS paper",
+      "Daily current affairs Q&A (Hindi)",
+      "Answer key analysis for UPSC prelims",
+      "Constitutional articles deep-dives"
+    ],
+    "hook_styles": [
+      "Article/Chapter specific titles (Article 19-22, Article 32)",
+      "Lecture numbering (Lecture-1, Lecture-2, etc.)",
+      "Exam-specific targeting (UPSC CSE, BPSC, Mains)",
+      "Date-stamped current affairs",
+      "Bilingual Hindi/English titles"
+    ],
+    "upload_schedule": "Inactive - last uploads ~7 years ago (Jan 2019); was daily current affairs + weekly polity lectures"
+  },
+  "owner_background": {
+    "college": "UNAVAILABLE",
+    "current_role": "EduNiti founder, UPSC/State PCS educator",
+    "jee_score": "UNAVAILABLE"
+  },
+  "competitor_classification": "Not Competitor",
+  "classification_reason": "Channel is pure UPSC/State PCS teaching platform (Indian Polity lectures, Current Affairs, Answer Keys). Zero JEE strategy content. Falls under 'teaching/coaching' category - DISCARD per methodology. Not a JEE strategy mentor.",
+  "biggest_advantage": "Systematic Indian Polity coverage (Articles 12-35 chapter-wise); bilingual Hindi/English; syllabus-aligned for UPSC/State PCS",
+  "biggest_disadvantage": "Completely inactive since 2019 (7+ years); Zero JEE relevance; UPSC niche only; very low viewership (716 subs, 8.7K total views); not a JEE strategy channel",
+  "hidden_insights": {
+    "most_viral": "Answer key UPSC 2019 GS1 (299 views) and Making of Constitution Lecture-2 (299 views) - tied",
+    "patterns": "Indian Polity lectures = core content; Current affairs daily = volume driver (but low views); Answer keys = seasonal spikes",
+    "hooks": "Article-specific titles drive search traffic; Lecture numbering creates series loyalty; Exam-specific (UPSC/BPSC) in titles",
+    "learnable": "Systematic chapter coverage creates topical authority; Date-stamped daily content builds habit; Answer keys = high-intent search traffic"
+  },
+  "activity_detailed": {
+    "active": "No - inactive since ~Jan 2019 (7+ years)",
+    "upload_frequency": "Was daily current affairs + weekly polity lectures; now completely inactive",
+    "consistency": "Was consistent in early 2019 (daily uploads), then stopped entirely",
+    "last_activity": "~Jan 2019 (7+ years ago)",
+    "content_mix": "95% teaching (Indian Polity, Current Affairs), 5% mixed (motivational intro)"
+  },
+  "content_quality_assessment": {
+    "production_value": "Low-Moderate - basic lecture format, static slides/whiteboard, audio quality varies",
+    "value_density": "High for UPSC Polity preparation (systematic article coverage); Zero for JEE",
+    "engagement": "Very low - inactive channel, minimal views, no community interaction"
+  },
+  "creation_date_exact": "Nov 15, 2018"
+}
