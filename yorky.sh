@@ -154,15 +154,15 @@ if [ -d "$DRIVE_DIR" ]; then
     
     if [ -f "$PKG" ]; then
         tar -xzf "$PKG" -C "$TEMP_DIR" state.db 2>/dev/null || true
-        if [ -f "$TEMP_DIR/state.db" ]; then
+        if [ -f "$TEMP_DIR/state.db" ] && [ "$(stat -f%z "$TEMP_DIR/state.db" 2>/dev/null || echo 0)" -gt 1024 ]; then
             echo " [Yorky Sync] Merging any new remote sessions before packaging..."
-            "$PYTHON_BIN" "$MERGE_SCRIPT" "$PROFILE_DIR/state.db" "$TEMP_DIR/state.db"
+            "$PYTHON_BIN" "$MERGE_SCRIPT" "$PROFILE_DIR/state.db" "$TEMP_DIR/state.db" 2>/dev/null || true
         fi
     fi
     rm -rf "$TEMP_DIR"
     
-    # Flush SQLite WAL to state.db before archiving
-    "$PYTHON_BIN" -c "import sqlite3; c=sqlite3.connect('$PROFILE_DIR/state.db', timeout=30); c.execute('PRAGMA wal_checkpoint(PASSIVE)'); c.close()" 2>/dev/null || true
+    # Flush SQLite WAL to state.db before archiving (TRUNCATE flushes and shrinks WAL completely)
+    "$PYTHON_BIN" -c "import sqlite3; c=sqlite3.connect('$PROFILE_DIR/state.db', timeout=30); c.execute('PRAGMA wal_checkpoint(TRUNCATE)'); c.close()" 2>/dev/null || true
     
     cd "$PROFILE_DIR" && tar -czf "$PKG" SOUL.md config.yaml .env memories skills state.db
     echo " [Yorky Sync] Successfully pushed combined brain & history to Google Drive!"

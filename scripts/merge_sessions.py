@@ -15,7 +15,12 @@ def merge_databases(local_db_path, incoming_db_path):
     conn = sqlite3.connect(local_p, timeout=30)
     cur = conn.cursor()
     incoming_posix = incoming_p.resolve().as_posix()
-    cur.execute(f"ATTACH DATABASE '{incoming_posix}' AS incoming")
+    try:
+        cur.execute(f"ATTACH DATABASE '{incoming_posix}' AS incoming")
+    except sqlite3.DatabaseError as e:
+        print(f" [Yorky Sync] Warning: incoming database cannot be opened ({e}), skipping merge.")
+        conn.close()
+        return 0, 0
     
     # Get column names for messages (excluding auto-increment primary key 'id')
     cur.execute("PRAGMA incoming.table_info(messages)")
