@@ -149,8 +149,8 @@ def merge_databases(local_db_path, incoming_db_path):
                 receipt['legacy_session_id'] = sid
                 changed = True
 
-            # Normalize route and session_key to match current profile namespace (e.g. agent:youtube:local:dm:...)
-            expected_route = f"agent:{local_p.parent.name}:local:dm:{sid}"
+            # Normalize route and session_key to match current profile namespace (always agent:main:local:dm:...)
+            expected_route = f"agent:main:local:dm:{sid}"
             if receipt.get('route') != expected_route:
                 receipt['route'] = expected_route
                 changed = True
@@ -161,8 +161,8 @@ def merge_databases(local_db_path, incoming_db_path):
                     entry['session_key'] = expected_route
                     changed = True
                 if 'origin' in entry and isinstance(entry['origin'], dict):
-                    if entry['origin'].get('profile') != local_p.parent.name:
-                        entry['origin']['profile'] = local_p.parent.name
+                    if entry['origin'].get('profile') is not None:
+                        entry['origin']['profile'] = None
                         changed = True
 
             cur.execute("UPDATE sessions SET session_key = ? WHERE id = ? AND (session_key != ? OR session_key IS NULL)", (expected_route, sid, expected_route))
