@@ -26,10 +26,14 @@ updated: 2026-10-22
 ---
 
 ### Task B: Competitor Channel Audits (Unified Consensus Protocol)
-* **Execution Model**: **Autonomous Subagent** (One subagent per channel, strictly sequential).
+* **Execution Model**: **Concurrent Autonomous Multi-Subagent Architecture** (Parallel batch execution: 2 to 3 subagents simultaneously).
 * **Why Autonomous Subagent is Mandatory**:
   - Protects Yorky's main orchestrator session from **200k+ token context explosion** and **NVIDIA NIM HTTP 429 rate limits**.
-  - Subagent operates in an isolated sandbox, executing Discovery Search -> Scraping -> Title Math -> 17-Point JSON Write in **8–12 turns**.
+  - Subagents operate in isolated sandboxes, executing Discovery Search -> Scraping -> Title Math -> 34-Key Provisioning & Radar Update in **8–12 turns**.
+* **Safe Concurrency Guards**:
+  - **Batch Sizing**: Dispatch in batches of 2 to 3 parallel subagents using `delegate_task(tasks=[...])`.
+  - **Isolated Directory Output**: Subagents write Files 1–5 to their unique `{slug}/` and `{channel_name}.md` paths with zero file contention.
+  - **Atomic Radar Re-Read**: Before updating `00 - Master Competitor Radar.md`, subagents call `read_file` to get the latest state and check for deduplication before appending.
 * **Zero Made-Up Handles (Phase 0 Search)**:
   - Subagent navigates directly to `https://www.youtube.com/results?search_query=<creator_name>+jee+channel`.
   - Runs tested card extractor: `document.querySelectorAll('ytd-channel-renderer, ytd-search-channel-renderer')`.
