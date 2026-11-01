@@ -1,6 +1,6 @@
 # Channel Audit Status Report (26 Target Channels)
 
-Total: 26 | Correct: 25 | Missing: 0 | Discarded: 1 | Incorrect: 0
+Total: 27 | Correct: 24 | Missing: 0 | Discarded: 3 | Incorrect: 0
 
 | # | Channel | File | Expected Handle | Actual Handle | Status | Notes |
 |---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Total: 26 | Correct: 25 | Missing: 0 | Discarded: 1 | Incorrect: 0
 | 12 | 13. JEEsociety | jeesociety.json | @SreyashBhaiyaIITB | @SreyashBhaiyaIITB | CORRECT | Handle matches |
 | 13 | 14. Kalpit Veerwal | kalpit_veerwal.json | @kalpitveerwalyt | @kalpitveerwalyt | CORRECT | Handle matches |
 | 14 | 15. Nishant Jindal | nishant_jindal.json | @realnishantjindal | @realnishantjindal | CORRECT | Handle matches |
-| 15 | 16. Pravish Pandey | pravish_pandey.json | @PravishPandeyPP | @PravishPandeyPP | CORRECT | Handle matches |
+| 15 | 16. Pravish Pandey | pravish_pandey.json | @PravishPandeyPP | @PravishPandeyPP | DISCARDED | Discarded per user direction (not related to JEE competitor ecosystem) |
 | 16 | 17. RDS Vlogs | rds_vlogs.json | @in_rdssingh | @in_rdssingh | CORRECT | Handle matches |
 | 17 | 18. Rittik Baheti | rittik_baheti.json | @RittikBaheti | @RittikBaheti | CORRECT | Handle matches |
 | 18 | 19. Rohit Shaw | rohit_shaw.json | @RohitShawIITD | @RohitShawIITD | CORRECT | Handle matches |
@@ -30,3 +30,4 @@ Total: 26 | Correct: 25 | Missing: 0 | Discarded: 1 | Incorrect: 0
 | 24 | 24. Aman Dhattarwal | aman_dhattarwal.json | @AmanDhattarwal | @AmanDhattarwal | CORRECT | Handle matches |
 | 25 | 25. Ayush Kumar | ayush_kumar.json | @iitbayushkumar | @iitbayushkumar | DISCARDED | Discarded to .archive/wrong_audits (campus dance vlogger) |
 | 26 | 26. MathonGo | mathongo.json | @mathongo | @mathongo | CORRECT | Handle matches |
+| 27 | 27. Neha Agrawal | neha_agrawal.json | @nehamamsarmy | @nehamamsarmy | DISCARDED | Discarded to .archive/wrong_audits (Not a Competitor - pure JEE math teaching) |
