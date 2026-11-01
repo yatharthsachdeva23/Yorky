@@ -3,7 +3,7 @@
 > **Preservation Architecture**: Two isolated intelligence zones tracking pure peer mentors, admission counselors, and exam mechanics authorities.
 > **Strict Rules**: **Zero Academic Teaching** (no classroom lectures). **Zero Pure Entertainment / Bike Vlogging**. Clean, immutable snapshots preserved by ISO date (`history/YYYY-MM-DD_audit.json`).
 > **Unrelated Channel Discard Rule**: If any candidate channel is evaluated and is neither a Direct Competitor (JEE strategy, marks roadmaps, drop-year turnarounds, peer mentors) nor an Indirect Competitor (official counseling, exam analytics, broad college roadmaps), IMMEDIATELY DISCARD IT into `.archive/wrong_audits/` (or reject and purge). Never pollute the active radar or dossiers with non-competitors.
-> **Total Active Competitors Tracked**: **8 Channels Audited** (**5 Direct**, **3 Indirect**), **2 Not a Competitor (archived)**. **26 Channels in Queue**.
+> **Total Active Competitors Tracked**: **8 Channels Audited** (**5 Direct**, **3 Indirect**), **3 Not a Competitor (archived)**. **25 Channels in Queue**.
 
 ---
 
@@ -50,18 +50,17 @@
 | **12** | MathonGo | `@mathongo` | `mathongo` | Queued |
 | **13** | Nishant Jindal | `@realnishantjindal` | `nishant_jindal` | Queued |
 | **14** | Om Pandey | `@OmPandey-Sir` | `om_pandey` | Queued |
-| **15** | Pravish Pandey | `@PravishPandeyPP` | `pravish_pandey` | Queued |
-| **16** | Ridhi Arora [IITian] | `@RidhiArora` | `ridhi_arora` | Queued |
-| **17** | Rittik Baheti | `@RittikBaheti` | `rittik_baheti` | Queued |
-| **18** | Rohit Shaw | `@RohitShawIITD` | `rohit_shaw` | Queued |
-| **19** | Sankalp Jauhari | `@SankalpJauhari` | `sankalp_jauhari` | Queued |
-| **20** | selfPadhai (Rohit Nagar) | `@selfpadhai` | `selfpadhai` | Queued |
-| **21** | Shiven Nicum | `@ShivenNicum` | `shiven_nicum` | Queued |
-| **22** | Shresth Raj [IIT Guwahati] | `@Shresthraj` | `shresth_raj` | Queued |
-| **23** | Siddharth Singh | `@itssiddharthsingh` | `siddharth_singh` | Queued (Incomplete: only 6 shorts) |
-| **24** | Sonali IITian | `@Sonaliikri` | `sonali_iitian` | Queued |
-| **25** | SubhamJM | `@SubhamJM` | `subham_jm` | Queued |
-| **26** | We Won Academy | `@WeWonAcademy` | `we_won_academy` | Queued |
+| **15** | Ridhi Arora [IITian] | `@RidhiArora` | `ridhi_arora` | Queued |
+| **16** | Rittik Baheti | `@RittikBaheti` | `rittik_baheti` | Queued |
+| **17** | Rohit Shaw | `@RohitShawIITD` | `rohit_shaw` | Queued |
+| **18** | Sankalp Jauhari | `@SankalpJauhari` | `sankalp_jauhari` | Queued |
+| **19** | selfPadhai (Rohit Nagar) | `@selfpadhai` | `selfpadhai` | Queued |
+| **20** | Shiven Nicum | `@ShivenNicum` | `shiven_nicum` | Queued |
+| **21** | Shresth Raj [IIT Guwahati] | `@Shresthraj` | `shresth_raj` | Queued |
+| **22** | Siddharth Singh | `@itssiddharthsingh` | `siddharth_singh` | Queued (Incomplete: only 6 shorts) |
+| **23** | Sonali IITian | `@Sonaliikri` | `sonali_iitian` | Queued |
+| **24** | SubhamJM | `@SubhamJM` | `subham_jm` | Queued |
+| **25** | We Won Academy | `@WeWonAcademy` | `we_won_academy` | Queued |
 
 ---
 
@@ -72,3 +71,4 @@
 * `wrong_handles_discarded` — Accidental dummy handles (@ompandey_ Haryana GK 6.4K; @PRanayChouhan12202 2.8K; @ChamanVashishtha 0 subs placeholder).
 * `pranay_chouhan` — Teen life, relationship, and motivation advice; 0% strategy; zero JEE preparation or exam relevance (audited & discarded 2026-11-01).
 * `avinash_kumar` — General self-improvement/psychology channel (@astheticavi, 4.75M subs); 0% JEE strategy across last 30 videos + all 5 shorts (audited & discarded 2026-11-01).
+* `pravish_pandey` — Not related to JEE competitor ecosystem / 0 Shorts (discarded 2026-11-01).

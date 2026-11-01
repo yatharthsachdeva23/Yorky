@@ -34,7 +34,8 @@ class NVIDIAClient(LLMClient):
 
     def __init__(self, api_key: Optional[str] = None, model: str = "nvidia/nemotron-3-ultra-550b-a55b", agent_name: str = "unknown"):
         super().__init__(agent_name)
-        self.api_key = api_key or os.getenv("NVIDIA_API_KEY")
+        # Use dedicated subagents key if available, else main key
+        self.api_key = api_key or os.getenv("NVIDIA_API_KEY_SUBAGENTS") or os.getenv("NVIDIA_API_KEY")
         self.model = model
         self.base_url = "https://integrate.api.nvidia.com/v1"
         self.use_fallback = not self.api_key

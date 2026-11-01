@@ -1,6 +1,6 @@
 # Channel Audit Status Report (26 Target Channels)
 
-Total: 26 | Correct: 24 | Missing: 1 | Discarded: 1 | Incorrect: 0
+Total: 26 | Correct: 25 | Missing: 0 | Discarded: 1 | Incorrect: 0
 
 | # | Channel | File | Expected Handle | Actual Handle | Status | Notes |
 |---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Total: 26 | Correct: 24 | Missing: 1 | Discarded: 1 | Incorrect: 0
 | 2 | 2. Amit Ahuja | amit_ahuja.json | @AmitAhujaOfficial | @AmitAhujaOfficial | CORRECT | Handle matches |
 | 3 | 3. Anvesha Pal | anvesha_pal.json | @anvesha_pal | @anvesha_pal | CORRECT | Handle matches |
 | 4 | 4. Avinash Kumar | avinash_kumar.json | @astheticavi | @astheticavi | CORRECT | Handle matches |
-| 5 | 5. Dastaan-e-JEE | dastaan_e_jee.json | @Dastaan-e-JEE | FILE MISSING | TO BE DONE | JSON file does not exist |
+| 5 | 5. Dastaan-e-JEE | dastaan_e_jee.json | @Dastaan-e-JEE | @Dastaan-e-JEE | CORRECT | Handle matches |
 | 6 | 7. Eknoor Singh | eknoor_singh.json | @EknoorSingh | @EknoorSingh | CORRECT | Handle matches |
 | 7 | 8. Exphub JEE | exphub_jee.json | @ExphubJEE | @ExphubJEE | CORRECT | Handle matches |
 | 8 | 9. Harsha Verse | harsha_verse.json | @harshaversetelugu | @harshaversetelugu | CORRECT | Handle matches |
