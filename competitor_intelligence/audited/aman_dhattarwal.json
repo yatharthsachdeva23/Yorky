@@ -16,10 +16,10 @@
   "last_upload_date": "3mo ago",
   "upload_frequency": "sporadic",
   "consistent": false,
-  "strategy_pct": 77,
+  "strategy_pct": 25,
   "teaching_pct": 15,
   "shortcuts_pct": 0,
-  "mixed_pct": 8,
+  "mixed_pct": 60,
   "last_30_videos": [
     {"position": 1, "title": "Stock Market vs Real Estate | Which one makes more money ?", "views_exact": "33K", "date": "3mo ago", "url": "https://www.youtube.com/watch?v=KG3kOC8qfBc"},
     {"position": 2, "title": "How to become Financially Wealthy in your 20's & 30's ? | 7 Steps to Clarity", "views_exact": "113K", "date": "3mo ago", "url": "https://www.youtube.com/watch?v=3hsIgjZhBeI"},
@@ -113,7 +113,7 @@
     "additional_channels": [],
     "verified": false
   },
-  "category": "Direct Competitor",
+  "category": "Indirect Competitor",
   "biggest_advantage": "4.39M subscribers built on years of JEE/board-exam trust; finance and career roadmap videos are evergreen search assets that keep converting long after upload.",
   "biggest_disadvantage": "Content has shifted away from JEE academics to broad career/finance/life advice, diluting peer-mentor authority in the JEE niche; long-form uploads are sporadic with the last upload about 3 months ago.",
   "hidden_insights": "Career-doubt shorts in listicle/Q&A format (e.g., '5 Most High Paying Jobs' 2.8M, 'What after BTech' 2.6M) outperform long-form — snippet-style guidance is the highest-leverage format to replicate.",

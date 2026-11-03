@@ -2,7 +2,7 @@
 *Living battle card — updated 2026-11-01*
 
 ## Classification
-**Direct Competitor** — ~95% JEE strategy/guidance across the last 30 videos + 30 shorts. Peer-mentor channel (IIT Bombay founders), not a teaching platform.
+**Direct Competitor** — ~95% JEE strategy/guidance across the last 30 videos + 30 shorts. Peer-mentor channel (DTU founders — Tijil Minocha verified as DTU EE; colleges of Ganant Awasthi and Vansh Ralli unverified), not a teaching platform.
 
 ## Hooks that work
 - **Authority-guest long-form**: HC Verma podcast long-form at 386K views; top short "59 Seconds with HC Verma sir" at 269K views — far above the 67.4K sub base.

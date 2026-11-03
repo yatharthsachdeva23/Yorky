@@ -3,7 +3,7 @@
 > **Preservation Architecture**: Two isolated intelligence zones tracking pure peer mentors, admission counselors, and exam mechanics authorities.
 > **Strict Rules**: **Zero Academic Teaching** (no classroom lectures). **Zero Pure Entertainment / Bike Vlogging**. Clean, immutable snapshots preserved by ISO date (`history/YYYY-MM-DD_audit.json`).
 > **Unrelated Channel Discard Rule**: If any candidate channel is evaluated and is neither a Direct Competitor (JEE strategy, marks roadmaps, drop-year turnarounds, peer mentors) nor an Indirect Competitor (official counseling, exam analytics, broad college roadmaps), IMMEDIATELY DISCARD IT into `.archive/wrong_audits/` (or reject and purge). Never pollute the active radar or dossiers with non-competitors.
-> **Total Active Competitors Tracked**: **27 Channels Audited** (**14 Direct**, **13 Indirect**), **13 Not a Competitor / Discarded (archived)**, **1 Channel in Queue**.
+> **Total Active Competitors Tracked**: **28 Channels Audited** (**14 Direct**, **14 Indirect**), **13 Not a Competitor / Discarded (archived)**, **0 Channels in Queue**.
 
 ---
 
@@ -14,19 +14,19 @@
 | Channel Name | Handle | College / Profile | Subscribers | Last Audit | Strategic Advantage | Dossier Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Aayush Bhoj** | `@AayushBhojIITR` | IIT Roorkee | `5.72K subscribers` | 2026-11-01 | Authentic student perspective from IIT Roorkee builds credibility and trust with JEE aspirants | [[Aayush Bhoj\|Open Dossier]] |
-| **Aman Dhattarwal** | `@AmanDhattarwal` | Career & Finance Guidance Creator | `4.39M subscribers` | 2026-11-01 | 4.39M subscribers + JEE-exam trust; evergreen finance/career roadmaps | [[Aman Dhattarwal\|Open Dossier]] |
 | **Dastaan-e-JEE by Eknoor** | `@Dastaan-e-JEE` | IIT Bombay | `3.42K subscribers` | 2026-11-01 | Verified topper credibility: every long-form video features a named JEE AIR holder, converting strategy into social proof aspirants trust. Rank-based titles capture high-intent search traffic. | [[Dastaan-e-JEE by Eknoor\|Open Dossier]] |
 | **Eknoor Singh** | `@EknoorSingh` | IIT Bombay | `168K subscribers` | 2026-11-01 | IIT Bombay peer with topper-network strategy content (AIR 1-400 interviews); viral shorts up to 6.2M views; PW affiliate batch funnel | [[Eknoor Singh\|Open Dossier]] |
 | **Exphub JEE** | `@ExphubJEE` | Prashant Kirad (IIT-JEE cracker) | `152K subscribers` | 2026-11-01 | 152K reach on pure JEE strategy/mentorship model, zero classroom teaching; evergreen subject roadmaps at 219K–610K views | [[Exphub JEE\|Open Dossier]] |
 | **Harshita Singh(IITian)** | `@HarshitaSingh.iitian` | IIT(ISM) Dhanbad | `136K subscribers` | 2026-11-01 | Recent IIT(ISM) Dhanbad admit with peer-to-peer JEE strategy and board-exam notification content; multiple shorts at 316K-1.5M views | [[Harshita Singh(IITian)\|Open Dossier]] |
 | **IITian Bros** | `@IITianBros` | IIT Patna | `25.6K subscribers` | 2026-11-01 | Verified IIT Patna peer; 100% JEE strategy titles; Black Book shorts hit 436K views | [[IITian Bros\|Open Dossier]] |
-| **JEE Nerds** | `@JEENerds` | IIT Bombay (Ganant/Tijil/Vansh) | `67.4K subscribers` | 2026-11-01 | Three IIT Bombay students; peer-to-peer strategy + HC Verma podcast authority; 95% strategy titles | [[JEE Nerds\|Open Dossier]] |
+| **JEE Nerds** | `@JEENerds` | DTU (Delhi Technological University) — Tijil Minocha verified as DTU EE; other two owners unverified | `67.4K subscribers` | 2026-11-01 | Three B.Tech students (Tijil Minocha verified as DTU EE); peer-to-peer strategy + HC Verma podcast authority; 95% strategy titles | [[JEE Nerds\|Open Dossier]] |
 | **JEE Guide for Average Students** | `@JeeGuideforAverageStudents` | Self-prepared peer mentor (AIR 12,337 / 98.653 percentile) | `2.49K subscribers` | 2026-11-01 | Average-student JEE cracker sharing smart-study roadmaps, attempt strategies and subject plans; 10 videos + 1 short audited (channel states 15 videos) | [[JEE Guide for Average Students\|Open Dossier]] |
 | **RDS Vlogs [IIT Guwahati]** | `@in_rdssingh` | IIT Guwahati | `465K subscribers` | 2026-11-01 | Verified JEE pedigree (AIR 10328) + 465K reach; full prep-to-placement student funnel with marks-vs-rank data | [[RDS Vlogs [IIT Guwahati]\|Open Dossier]] |
 | **Rittik Baheti** | `@RittikBaheti` | IIT(ISM) Dhanbad (IITIAN) | `277K subscribers` | 2026-11-01 | Pure JEE strategy pipeline timed to exam cycles; IIT Dhanbad peer credibility; viral shorts up to 1.47M views | [[Rittik Baheti\|Open Dossier]] |
 | **Rohit Shaw [IITD]** | `@Rohitshawiitd` | IIT Delhi | `253K subscribers` | 2026-11-01 | IIT Delhi peer with JEE Mains AIR 1074 authority; last-100-days planners and roadmaps at high frequency; shorts funnel (top short 234K views) | [[Rohit Shaw [IITD]\|Open Dossier]] |
 | **Sankalp Jauhari** | `@sankalpjauhari` | NIT Kurukshetra (Founder, JEESankalp) | `436K subscribers` | 2026-11-02 | Young NIT Kurukshetra peer-founder with owned course funnel (AKIVA/Covalent) turning JEE strategy content into product sales | [[Sankalp Jauhari\|Open Dossier]] |
 | **selfPadhai - Rohit Nagar** | `@selfpadhai` | NSUT Delhi | `487K subscribers` | 2026-11-02 | Peer mentor who cleared JEE Main + Advanced; owned test-series funnel (selfpadhai.in) monetizing JEE strategy content | [[selfPadhai - Rohit Nagar\|Open Dossier]] |
+| **Sonali [IITian]** | `@Sonaliikri` | DTU (Delhi Technological University) — IITian peer mentor | `905 subscribers` | 2026-11-03 | Drop-year JEE strategy: "63 %ile to IIT", timetable guides; 60% strategy content | [[Sonali IITian\|Open Dossier]] |
 
 ---
 
@@ -36,6 +36,7 @@
 
 | Channel Name | Handle | College / Authority | Subscribers | Last Audit | Strategic Advantage | Dossier Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Aman Dhattarwal** | `@AmanDhattarwal` | Career & Finance Guidance Creator | `4.39M subscribers` | 2026-11-03 | 4.39M subscribers + JEE-exam trust; evergreen finance/career roadmaps; shifted from JEE to broad career/finance/life guidance — low JEE strategy content | [[Aman Dhattarwal\|Open Dossier]] |
 | **Anvesha Pal** | `@anvesha_pal` | IIIT Lucknow | `5.73K subscribers` | 2026-11-01 | Relatable IIIT Lucknow student brand with verified JEE 98+%ile results; content diluted across vlogs/lifestyle | [[Anvesha Pal\|Open Dossier]] |
 | **Arvind Kalia** | `@ArvindKaliaOfficial` | Mathematics Educator & Mentor | `72K subscribers` | 2026-11-01 | High-affinity authority in mathematics guidance and storytelling with high evergreen watch time | [[Arvind Kalia\|Open Dossier]] |
 | **Eduniti** | `@mohitgoenka99` | IIT Kharagpur | `761K subscribers` | 2026-11-03 | 761K subs, 1543 videos; chapter-wise playlists, PYQs, revision series, roadmaps, HCV selected questions | [[Eduniti\|Open Dossier]] |
@@ -54,11 +55,7 @@
 
 ## ⏳ Pipeline / Candidate Channels to Audit (Target Universe Expansion)
 
-*Channels queued for autonomous browser audit (minimum 18 to 30 videos, 18 to 30 shorts, 0-5s visual hooks, audience retention metrics, dynamic live extraction — zero hardcoded numbers):*
-
-| # | Channel Name / Creator | Handle | Slug | Status |
-|---|---|---|---|---|
-| **1** | Sonali [IITian] | `@Sonaliikri` | `sonali_iitian` | Queued |
+*No channels currently in pipeline. All queued channels are tracked in Direct/Indirect Competitors sections.*
 
 ---
 

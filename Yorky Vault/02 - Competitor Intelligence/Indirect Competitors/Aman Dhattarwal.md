@@ -1,23 +1,23 @@
 ---
-tags: [competitor, direct_competitor, jee_ecosystem]
+tags: [competitor, indirect_competitor, jee_ecosystem]
 channel_name: "Aman Dhattarwal"
 handle: "@AmanDhattarwal"
 subscribers: "4.39M subscribers"
 college: "UNAVAILABLE"
 status: active
-updated: 2026-11-01
+updated: 2026-11-03
 ---
 
 # 🎯 Competitor Dossier: Aman Dhattarwal
 
 > **Parent Hub**: [[00 - Master Competitor Radar]]
-> **Classification**: **Direct Competitor** | **Handle**: `@AmanDhattarwal` | **Audience**: `4.39M subscribers` | **Pedigree**: `UNAVAILABLE`
+> **Classification**: **Indirect Competitor** | **Handle**: `@AmanDhattarwal` | **Audience**: `4.39M subscribers` | **Pedigree**: `UNAVAILABLE`
 
 ---
 
-# Aman Dhattarwal — Active Insights (Direct Competitor)
+# Aman Dhattarwal — Active Insights (Indirect Competitor)
 
-**Channel:** @AmanDhattarwal | **Subs:** 4.39M subscribers | **College:** UNAVAILABLE | **Classification:** Direct Competitor
+**Channel:** @AmanDhattarwal | **Subs:** 4.39M subscribers | **College:** UNAVAILABLE | **Classification:** Indirect Competitor
 
 ---
 
