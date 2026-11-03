@@ -3,7 +3,7 @@
 > **Preservation Architecture**: Two isolated intelligence zones tracking pure peer mentors, admission counselors, and exam mechanics authorities.
 > **Strict Rules**: **Zero Academic Teaching** (no classroom lectures). **Zero Pure Entertainment / Bike Vlogging**. Clean, immutable snapshots preserved by ISO date (`history/YYYY-MM-DD_audit.json`).
 > **Unrelated Channel Discard Rule**: If any candidate channel is evaluated and is neither a Direct Competitor (JEE strategy, marks roadmaps, drop-year turnarounds, peer mentors) nor an Indirect Competitor (official counseling, exam analytics, broad college roadmaps), IMMEDIATELY DISCARD IT into `.archive/wrong_audits/` (or reject and purge). Never pollute the active radar or dossiers with non-competitors.
-> **Total Active Competitors Tracked**: **28 Channels Audited** (**14 Direct**, **14 Indirect**), **13 Not a Competitor / Discarded (archived)**, **0 Channels in Queue**.
+> **Total Active Competitors Tracked**: **27 Channels Audited** (**14 Direct**, **13 Indirect**), **14 Not a Competitor / Discarded (archived)**, **0 Channels in Queue**.
 
 ---
 
@@ -42,7 +42,6 @@
 | **Eduniti** | `@mohitgoenka99` | IIT Kharagpur | `761K subscribers` | 2026-11-03 | 761K subs, 1543 videos; chapter-wise playlists, PYQs, revision series, roadmaps, HCV selected questions | [[Eduniti\|Open Dossier]] |
 | **Harsha Verse** | `@harshaversetelugu` | Telugu-language career & guidance | `267K subscribers` | 2026-11-01 | Telugu delivery for Tier-2/Tier-3 students; roadmap + salary hooks drive high CTR; occasional JEE crossover | [[Harsha Verse\|Open Dossier]] |
 | **JEEsociety (Sreyash)** | `@SreyashBhaiyaIITB` | IIT Bombay | `104K subscribers` | 2026-11-01 | Authentic IIT Bombay student guidance focusing on simple prep frameworks and routine discipline | [[JEEsociety\|Open Dossier]] |
-| **Kalpit Veerwal** | `@kalpitveerwalyt` | IIT Bombay (CSE) / JEE AIR 1 | `440K subscribers` | 2026-11-01 | JEE Main 2017 AIR 1 (360/360) authority; broad student lifestyle, music, animated stories + study advice | [[Kalpit Veerwal\|Open Dossier]] |
 | **MathonGo** | `@mathongo` | JEE Prep / Test Series Platform | `547K subscribers` | 2026-11-01 | 547K subs with Quizrr test series and MARKS app funnels; high-intent one-shot formula revision livestreams | [[MathonGo\|Open Dossier]] |
 | **Nishant Jindal** | `@realnishantjindal` | IIT Delhi | `881K subscribers` | 2026-11-01 | IIT Delhi & AIR 247 founder brand with access to OG Kota teachers; high-engagement relatable aspirant meme shorts | [[Nishant Jindal\|Open Dossier]] |
 | **Physics Galaxy** | `@physicsgalaxyworld` | Physics Educator (Ashish Arora) | `1.38M subscribers` | 2026-11-01 | 1.38M subs with 30+ yrs teaching authority & 130+ Top-100 rankers; tactical scoring block roadmaps & success stories | [[Physics Galaxy\|Open Dossier]] |
@@ -74,5 +73,6 @@
 * `shresth_raj` — Channel @Shresthraj not found (404/empty page, no extractable data); discarded 2026-11-03.
 * `deepak_sahu` — Channel @DeepakSahuIITBHU not found (404, channel does not exist); discarded 2026-11-03.
 * `karan_kamboj` — Channel @KaranKambojIITR not found (404, channel does not exist); discarded 2026-11-03.
+* `kalpit_veerwal` — Channel @kalpitveerwalyt has 440K subscribers but content is 80% music/lifestyle/rap and teaching, only ~15% JEE strategy; not a JEE strategy competitor; audited & archived to .archive/wrong_audits as Not a Competitor (2026-11-03).
 * `ridhi_arora` — Art, craft, DIY, NATA (architecture entrance) content; 0% JEE strategy; audited & archived to .archive/wrong_audits as Not a Competitor (2026-11-03).
 * `shiven_nicum` — Channel @Shiven_nikam has 331K subscribers but ZERO public content (all privated after 2024 expose); no extractable JEE strategy content; archived to .archive/wrong_audits as Not a Competitor (2026-11-03).

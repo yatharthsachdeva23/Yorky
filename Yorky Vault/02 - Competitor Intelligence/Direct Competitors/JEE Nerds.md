@@ -2,39 +2,69 @@
 tags: [competitor, direct_competitor, jee_ecosystem]
 channel_name: "JEE Nerds"
 handle: "@JEENerds"
-subscribers: "67.4K"
-college: "DTU (Delhi Technological University) — Tijil Minocha verified as DTU EE; colleges of Ganant Awasthi and Vansh Ralli unverified"
+subscribers: "67.4K subscribers"
+college: "DTU (Delhi Technological University) — Tijil Minocha verified as DTU EE; other co-founders unverified"
 status: active
-updated: 2026-11-01
+updated: 2026-11-03
 ---
 
 # 🎯 Competitor Dossier: JEE Nerds
 
 > **Parent Hub**: [[00 - Master Competitor Radar]]
-> **Classification**: **Direct Competitor** | **Handle**: `@JEENerds` | **Audience**: `67.4K` | **Pedigree**: `DTU (Delhi Technological University)` — Tijil Minocha verified as DTU EE; colleges of Ganant Awasthi and Vansh Ralli unverified
+> **Classification**: **Direct Competitor** | **Handle**: `@JEENerds` | **Audience**: `67.4K subscribers` | **Pedigree**: `DTU (Delhi Technological University)` — Tijil Minocha verified as DTU EE; co-founders Ganant Awasthi & Vansh Ralli unverified
 
-## Snapshot (2026-11-01)
-- **Total videos**: 2.4K | **Total shorts**: not displayed on channel
-- **Channel created**: Jun 30, 2023 | **Last upload**: 4d ago ("3 Months to JEE 2027 | Time to Lock In", 9.3K views)
-- **Cadence**: ~weekly (2–4 uploads/week), active and consistent
-- **Classification**: Direct Competitor (~95% JEE strategy/guidance; 0% teaching; 0% shortcuts; ~5% mixed college-life)
+---
 
-## Owners
-Ganant Awasthi, Tijil Minocha, Vansh Ralli — three B.Tech students (Tijil Minocha verified as DTU EE; colleges of Ganant Awasthi and Vansh Ralli unverified) building the channel around resources, strategies, tips and techniques from their own JEE preparation.
+## Audit Summary (2026-11-03)
 
-## Top performing content
-**Videos**: HC Verma Sir podcast (386K), "The ONLY Strategy for 99%ile in JEE Mains 2028" (59K), Best One Shots for 99 Percentile (37K), 4-Month Strategy JEE Main 2027 (16K).
-**Shorts**: "59 Seconds with HC Verma sir" (269K), "Ranking JEE Physics Chapters" (123K), "M*nzil Series Exposed" (74K), "Air 10 vs 10 Lakh" (69K), "Free One Shot Series exposed" (60K).
+- **Channel Basics**: `@JEENerds` | `UCvD8eaxEc6cuWMCZxz5y4Gg` | `67.4K subscribers` | `2.4K videos`
+- **Owners**: Ganant Awasthi, Tijil Minocha (verified DTU EE), and Vansh Ralli — three B.Tech student peers sharing resources, tips, attempt strategies, and podcast conversations from their own JEE preparation.
+- **Classification**: Direct Competitor (~95% JEE strategy & guidance, 0% classroom teaching, ~5% student lifestyle).
+- **Activity Status**: Active — consistent cadence (~2–4 uploads/week); latest upload 4d ago ("3 Months to JEE 2027 | Time to Lock In").
 
-## Patterns
-- Authority-guest podcasts outperform solo strategy talks
-- Exam-year branding (JEE 2027/2028) = evergreen search traffic
-- "Exposed" framing on rival resources drives curiosity clicks
-- Chapter rankings = high-intent, high-share Shorts format
+---
 
-## Advantage / Disadvantage
-- **Advantage**: authentic DTU peer voice (Tijil Minocha verified as DTU EE) + educator-access podcasts build outsized trust with aspirants.
-- **Disadvantage**: metadata sparsity (views/dates missing on most videos, all shorts); college-life vlogs dilute pure strategy positioning.
+## Top 5 Long-form Videos (by views)
 
-## Canonical
-`competitor_intelligence/audited/jee_nerds.json` | `direct_competitors/jee_nerds/profile.json` | `direct_competitors/jee_nerds/history/2026-11-01_audit.json`
+| Title | Views | Why it worked |
+| :--- | :---: | :--- |
+| **HC Verma Sir on Physics, Failure & Never Giving Up \| JEE Nerds Podcast** | 386K | Authority-guest long-form; HC Verma celebrity credibility pulled 5.7x the channel's sub count. |
+| **The ONLY Strategy for 99%ile in JEE Mains 2028** | 59K | Absolute superlative ("The ONLY Strategy") + forward exam-year search intent targeting early aspirants. |
+| **Best One Shots to get 99 Percentile in JEE…\| JEE 2027 \| JEE 2028** | 37K | Curated high-intent resource roadmap saving aspirants search friction. |
+| **4-Month Strategy to Score 99%ile in JEE Main 2027** | 16K | Strict timeline-bound plan tailored for droppers and serious class 12 revision cycles. |
+| **Breaking Down IOC with VK Jaiswal Sir \| Complete Roadmap** | 9.8K | Guest-educator co-branding combining author authority with tactical study advice. |
+
+---
+
+## Top 5 Shorts (by views)
+
+| Title | Views | Why it worked |
+| :--- | :---: | :--- |
+| **59 Seconds with HC Verma sir…** | 269K | Micro-soundbite from HC Verma interview; high authority in short-form discovery. |
+| **Ranking JEE Physics Chapters…** | 123K | Chapter prioritization / tier-list format with high shareability among aspirants. |
+| **M*nzil Series Exposed…** | 74K | "Exposed" controversy framing on popular free lecture batches triggers strong curiosity clicks. |
+| **Air 10 vs 10 Lakh…** | 69K | Contrast / aspirational comparison between top rankers and average aspirants. |
+| **Free One Shot Series exposed……** | 60K | Direct review of rival coaching resources driving high engagement in Shorts feed. |
+
+---
+
+## Winning Hooks to Borrow
+- **Authority Guest Access**: Collabs with iconic educators (HC Verma, VK Jaiswal) generate massive out-of-network discovery.
+- **Resource "Exposed" Reviews**: Calling out popular free one-shots and test series ("M*nzil Series Exposed") taps into aspirant skepticism.
+- **Chapter Tier Rankings**: Quick 60-second ranking of physics/chemistry chapters drives bookmarking and repeat loops.
+- **Exam-Year Keyword Anchoring**: Tagging titles with upcoming exam cycles (JEE 2027, JEE 2028) builds long-tail search traffic.
+
+---
+
+## Flaws to Avoid
+- **Dilution with Kota/Hostel Vlogs**: Non-strategy vlogs ("Raiding a PG in Kota") dilute core exam utility and lower retention among serious droppers.
+- **Single-Authority Dependency**: Peak views are disproportionately tied to HC Verma; solo creator videos drop down to 5K-15K views.
+- **Metadata Gaps**: Many back-catalog videos lack detailed descriptions and chapter timestamps.
+
+---
+
+## Canonical Files
+- `competitor_intelligence/audited/jee_nerds.json` — verified 30-video + 30-short audit JSON
+- `competitor_intelligence/direct_competitors/jee_nerds/profile.json` — verified identity profile
+- `competitor_intelligence/direct_competitors/jee_nerds/active_insights.md` — living strategy battle card
+- `competitor_intelligence/direct_competitors/jee_nerds/history/2026-11-01_audit.json` — dated immutable snapshot
