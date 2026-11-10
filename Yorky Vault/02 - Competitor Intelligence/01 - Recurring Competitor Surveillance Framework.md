@@ -84,20 +84,26 @@ Viewers decide whether to stay or swipe within the first 3 to 5 seconds. Analyze
 ---
 
 ### Pillar 4: Comment Section & Aspirant Demand Mining
-The comment section is the most undervalued intelligence asset in the ecosystem. Extract comments into three distinct buckets:
+The comment section is the most undervalued intelligence asset in the ecosystem. Extract comments across four distinct buckets, divided by analytical priority:
 
+#### 🌟 Primary Focus (High Strategic Value)
 | Bucket | What to Look For | Value to Yatharth |
 | :--- | :--- | :--- |
-| **A. The Pain Bucket** | *"Bhaiya, Organic Chemistry reaction mechanisms are bouncing over my head"*, *"Marks stuck at 110 in mocks"*. | Identifies real student anxiety peaks to target in upcoming Shorts. |
-| **B. The Request Bucket** | *"Please make a video on how to balance Allen coaching with dummy school"*, *"Bhaiya, make a checklist for 60 marks in Physics"*. | Direct, verified video topics demanded by the algorithm's active viewers. |
-| **C. The Roast/Flaw Bucket**| *"Bhaiya this timetable is impossible, no human can study 17 hours"*, *"Cengage is too bulky for 2 months, bad advice"*. | Exposes competitor blind spots so Yatharth can publish the realistic, counter-narrative solution. |
+| **A. The Pain Bucket** | *"Bhaiya, Organic Chemistry reaction mechanisms are bouncing over my head"*, *"Marks stuck at 110 in mocks"*. | Identifies real student anxiety peaks to target in upcoming empathetic Shorts hooks. |
+| **B. The Request Bucket** | *"Please make a video on how to balance Allen coaching with dummy school"*, *"Bhaiya, make a checklist for 60 marks in Physics"*. | Direct, verified video topics demanded by active viewers, feeding Subagent 1 immediately. |
+
+#### 🔍 Supporting Signals (Creative & Contextual Insights)
+| Bucket | What to Look For | Value to Yatharth |
+| :--- | :--- | :--- |
+| **C. Creator Appreciation** | *"Thank you for giving realistic advice instead of 16-hour fake study"*, *"Loved the breakdown table at 3:15"*. | Reveals the exact presentation styles, honesty, and tools that build genuine student affinity. |
+| **D. Creator Criticism / Disagreement** | *"Bhaiya this timetable is impossible, no human can study 17 hours"*, *"Cengage is too bulky for 2 months, bad advice"*. | Exposes competitor blind spots so Yatharth can publish the realistic, counter-narrative solution. |
 
 ---
 
 ### Pillar 5: Actionable Intelligence Translation
 Every periodic audit must conclude with two explicit directives for Yatharth's production pipeline:
-1. **The Steal (What to Borrow)**: An adaptable hook formula, high-demand topic, or structural technique.
-2. **The Shield (What to Avoid)**: A creator mistake, audience turn-off, or diluting format.
+1. **The Steal (What to Borrow)**: An adaptable hook formula, high-demand topic, or structural technique that drove proven engagement.
+2. **The Shield (What to Avoid, If Any)**: A creator mistake, friction point, or audience turn-off deduced strictly from data analysis (if execution was clean and successful, do not force or invent a mistake).
 
 ---
 
@@ -114,6 +120,14 @@ The analysis protocol differs sharply based on competitor classification:
 | **What to Mine in Comments** | Self-doubt, discipline struggles, school-coaching friction | Confusion over NTA rules, score targets, book dilemmas |
 | **Common Failure Mode** | Diluting into campus fest vlogs, selling scam courses | Information overload, boring dry delivery, sterile corporate tone |
 | **Yatharth's Strategic Counter** | **Authentic Senior Perspective**: Realistic DTU IT peer frameworks, honest hours, zero corporate fluff. | **Bite-Sized Actionability**: Turning their dense 40-minute spreadsheets into 45-second punchy Shorts. |
+
+### 🔄 The 6-Month Rolling Drift Rule (Classification Transition Protocol)
+Classification in the Master Radar is sticky and cannot be altered on single-audit fluctuations (e.g., temporary holiday vlogs or exam-result reactions). 
+
+A channel's classification is **ONLY** re-evaluated if a sustained category drift is documented over a **continuous 6-month observation window**:
+* **Direct ➔ Indirect**: A Direct peer mentor consistently uploads `<50%` pure strategy roadmaps over a 6-month period, drifting into college reviews, lifestyle vlogs, or counseling.
+* **Indirect ➔ Direct**: An Indirect authority shifts to `>50%` pure JEE score strategy/roadmaps with zero classroom teaching sustained over 6 months.
+* **Active ➔ Discarded**: An active channel publishes zero JEE-relevant guidance (`<20%` strategy floor) for 6 continuous months, pivots out of exams entirely, or remains completely dormant with zero uploads for >6 months.
 
 ---
 
