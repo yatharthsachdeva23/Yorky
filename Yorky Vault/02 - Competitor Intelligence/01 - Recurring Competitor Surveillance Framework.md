@@ -1,0 +1,190 @@
+---
+tags: [competitor, surveillance_framework, recurring_audit, strategy, jee_ecosystem]
+created: 2026-11-10
+updated: 2026-11-10
+---
+
+# 🛰️ Recurring Competitor Surveillance & Intelligence Framework
+
+> **Connected System Hubs**: [[00 - Master Competitor Radar]] • [[📐 Obsidian Vault Architecture & Formatting Standard]] • [[🤖 Subagent Delegation Protocol]] • [[🧠 Yorky Auto-Learning Protocol]]
+
+> [!IMPORTANT] Core Philosophy: Delta & Demand Intelligence
+> A recurring audit is **NOT** re-scraping 30 videos from scratch. 
+> A recurring audit is **Delta Tracking & Aspirant Demand Mining**: isolating what has changed since the last snapshot, reverse-engineering what went viral, extracting the exact unmet anxieties in the comment section, and converting those insights into high-CTR video concepts for Yatharth's channel (`@yatharthsachdeva23`).
+
+---
+
+## 📅 1. Surveillance Cadence & Trigger Hierarchy
+
+Competitor monitoring must not be random. It is executed across three distinct cadences:
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                   SURVEILLANCE CADENCE HIERARCHY                       │
+├───────────────────┬────────────────────────────────────────────────────┤
+│ 1. Bi-Weekly Pulse│ Fast-moving Shorts feed, viral soundbites, sudden  │
+│    (Every 14 Days)│ micro-trends (e.g., "Winter Arc", "100 Days Left") │
+├───────────────────┼────────────────────────────────────────────────────┤
+│ 2. Monthly Deep   │ Long-form format shifts, creator positioning, new  │
+│    (Every 30 Days)│ funnels (mentorship apps, courses, test series)    │
+├───────────────────┼────────────────────────────────────────────────────┤
+│ 3. Event-Driven   │ NTA registration opening, syllabus updates, exam   │
+│    (Flash Spikes) │ shifts (Jan/Apr attempts), answer keys, results    │
+└───────────────────┴────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🔬 2. The 5-Pillar Surveillance Engine
+
+Every recurring audit must run through these five standardized inspection pillars:
+
+```
+  [1. Upload Delta]       → New uploads since last snapshot (titles, views, velocity)
+          ↓
+  [2. Hook Teardown]      → First 0–5s: text on screen, vocal energy, visual framing
+          ↓
+  [3. Packaging Dissect]  → Thumbnail contrast, proof elements, curiosity gaps
+          ↓
+  [4. Comment Mining]     → Aspirant pain points, begged topics, creator roasts
+          ↓
+  [5. Action Translation] → 1 "Steal / Adopt" takeaway + 1 "Pitfall to Avoid"
+```
+
+---
+
+### Pillar 1: Upload Delta & Velocity Analysis
+* **Delta Extraction**: Inspect only uploads published *after* the previous `history/YYYY-MM-DD_audit.json` snapshot date.
+* **Views-to-Subscribers Ratio ($VSR$)**:
+  $$VSR = \frac{\text{Video Views}}{\text{Total Subscribers}}$$
+  * **$VSR > 2.0\times$ (Breakout Outlier)**: Algorithm picked it up outside the core subscriber base. Must be prioritized for teardown.
+  * **$VSR < 0.2\times$ (Flop / Fatigue)**: The topic or packaging failed to connect. Must be flagged as a topic to avoid.
+* **Cadence Drift**: Has the creator accelerated uploads (desperation/seasonal push) or stalled (burnout/dilution)?
+
+---
+
+### Pillar 2: 0–5 Second Hook Reverse-Engineering
+Viewers decide whether to stay or swipe within the first 3 to 5 seconds. Analyze:
+1. **On-Screen Text Hook**: What is the literal text overlay in the first frame? (e.g., *"If you have backlogs in Nov, read this"*).
+2. **First Spoken Sentence**: Is it a direct promise, a shocking contrast, or a controversial myth-bust?
+3. **Visual Framing & Energy**: Is the creator static behind a desk, pacing, holding physical notes, or pointing to a whiteboard?
+4. **Pacing / Cut Speed**: Number of visual cuts in the first 5 seconds (fast 1-cut/second vs. slow cinematic).
+
+---
+
+### Pillar 3: Packaging & Thumbnail Dissection
+1. **Title Formula**:
+   * *Extreme Contrast*: *"From 12/300 to 186/300 in 3 Months"* (Dhruv Chauhan)
+   * *Curiosity / Blacklist*: *"3 Very Famous Books That Are USELESS for JEE"* (Edustation)
+   * *Superlative Urgency*: *"The ONLY Strategy for 99%ile in Jan Attempt"* (JEE Nerds)
+2. **Thumbnail Psychology**:
+   * *Proof Element*: Scorecard snippet, marks vs percentile table, red cross mark over popular coaching books.
+   * *Facial Expression*: High urgency, disappointment, or dead-serious eye contact (never fake YouTube mouth-open faces for serious droppers).
+
+---
+
+### Pillar 4: Comment Section & Aspirant Demand Mining
+The comment section is the most undervalued intelligence asset in the ecosystem. Extract comments into three distinct buckets:
+
+| Bucket | What to Look For | Value to Yatharth |
+| :--- | :--- | :--- |
+| **A. The Pain Bucket** | *"Bhaiya, Organic Chemistry reaction mechanisms are bouncing over my head"*, *"Marks stuck at 110 in mocks"*. | Identifies real student anxiety peaks to target in upcoming Shorts. |
+| **B. The Request Bucket** | *"Please make a video on how to balance Allen coaching with dummy school"*, *"Bhaiya, make a checklist for 60 marks in Physics"*. | Direct, verified video topics demanded by the algorithm's active viewers. |
+| **C. The Roast/Flaw Bucket**| *"Bhaiya this timetable is impossible, no human can study 17 hours"*, *"Cengage is too bulky for 2 months, bad advice"*. | Exposes competitor blind spots so Yatharth can publish the realistic, counter-narrative solution. |
+
+---
+
+### Pillar 5: Actionable Intelligence Translation
+Every periodic audit must conclude with two explicit directives for Yatharth's production pipeline:
+1. **The Steal (What to Borrow)**: An adaptable hook formula, high-demand topic, or structural technique.
+2. **The Shield (What to Avoid)**: A creator mistake, audience turn-off, or diluting format.
+
+---
+
+## ⚖️ 3. Direct vs. Indirect Surveillance Matrix
+
+The analysis protocol differs sharply based on competitor classification:
+
+| Dimension | Space 1: Direct Competitors (Peer Mentors) | Space 2: Indirect Competitors (Counseling & Data) |
+| :--- | :--- | :--- |
+| **Archetypes** | *JEEcompassPKB, JEE Nerds, IITian Bros, Rittik Baheti* | *MathonGo, Eduniti, Edustation, Amit Ahuja* |
+| **Primary Metric** | Emotional relatability, hook retention, student empathy | Data accuracy, cutoff predictions, tool utility |
+| **Content Focus** | Daily timetables, dropper comebacks, burnout, discipline | Chapter weightage, marks-vs-percentile, JoSAA cutoffs, book reviews |
+| **What to Inspect in Videos** | Pacing, tone, vulnerability, study desk aesthetics, proof | Tables, graphs, PDF resources, formula sheet packaging |
+| **What to Mine in Comments** | Self-doubt, discipline struggles, school-coaching friction | Confusion over NTA rules, score targets, book dilemmas |
+| **Common Failure Mode** | Diluting into campus fest vlogs, selling scam courses | Information overload, boring dry delivery, sterile corporate tone |
+| **Yatharth's Strategic Counter** | **Authentic Senior Perspective**: Realistic DTU IT peer frameworks, honest hours, zero corporate fluff. | **Bite-Sized Actionability**: Turning their dense 40-minute spreadsheets into 45-second punchy Shorts. |
+
+---
+
+## 🛠️ 4. Standard Operating Procedure (SOP) for Yorky & Subagents
+
+When conducting a recurring audit on a channel, follow this sequence:
+
+```
+[Step 1: Check History]
+  └─ Load `history/` and read the last audit date.
+
+[Step 2: Delta Ingestion via Browser]
+  └─ Open YouTube `/videos` and `/shorts` sorted by Latest.
+  └─ Collect all uploads published since the last audit date.
+  └─ If no new uploads: log "Dormant / No Delta" and conclude.
+
+[Step 3: Identify Top & Flop Outliers]
+  └─ Rank delta videos by views.
+  └─ Isolate 1 Breakout Video ($VSR > 1.5\times$) and 1 Low-Performing Video.
+
+[Step 4: Comment Teardown (2-Minute Audit)]
+  └─ Navigate to the Breakout Video.
+  └─ Scroll to load 20–30 top comments.
+  └─ Extract top 3 Aspirant Pain Points, top 2 Topic Demands, and any Creator Criticisms.
+
+[Step 5: Write Date-Stamped Delta Snapshot]
+  └─ Save to `competitor_intelligence/{space}/{slug}/history/{YYYY-MM-DD}_delta.json`.
+
+[Step 6: Update Vault Battle Card]
+  └─ Prepend findings into `active_insights.md` and update `Yorky Vault/.../{Channel Name}.md`.
+```
+
+---
+
+## 🔍 5. Concrete Field Examples (From Active Universe)
+
+### Example 1: Direct Competitor — `JEE Nerds` (`@JEENerds`)
+* **Recent Breakthrough**: *"HC Verma Sir on Physics, Failure & Never Giving Up"* (386K views on 67K sub base — **$VSR = 5.7\times$**).
+* **Why it Worked**: Authority-jacking. Bringing iconic textbook author Prof. HC Verma on a peer student podcast created massive cross-network discovery.
+* **Comment Mining**: Comments flooded with gratitude from droppers who felt seen regarding exam failure and mental depression.
+* **Yatharth's Takeaway**: Collab with iconic educators or review legendary author quotes in Shorts to pull out-of-network authority. Avoid their PG hostel vlogs which drop to 5K views.
+
+### Example 2: Direct Competitor — `Dhruv Chauhan [NSUT]` (`@DhruvChauhan3k`)
+* **Breakthrough Long-form**: *"From 12/300 to 186/300 in 3 Months"* (**708K views**).
+* **Why it Worked**: Extreme quantifiable contrast. Aspirants scoring single-digits in November cling to proof that a 98+ percentile comeback is mathematically possible.
+* **Comment Mining**: Aspirants begged for his exact daily question-solving sequence: *"Bhaiya, did you do PYQs or coaching modules first?"*
+* **Yatharth's Takeaway**: Create a 45-second Short on *"The 12 to 180 Math: How Many Questions You Actually Need to Clear Daily"*.
+
+### Example 3: Indirect Competitor — `Edustation - Arnav Makani` (`@EdustationOfficial`)
+* **Breakthrough Video**: *"3 Very Famous Books That Are USELESS for JEE 😱 Even Cengage?!"* (**29K views**).
+* **Why it Worked**: Counter-intuitive controversy + pocket-saving value. Calling out a sacred coaching book (Cengage) drives massive curiosity clicks.
+* **Comment Mining**: Students praised the honesty, commenting that bulky 5-volume books create crippling backlog paralysis.
+* **Yatharth's Takeaway**: Produce a Short: *"The ₹5,000 Book Trap: 3 Materials You Must STOP Solving Today"*.
+
+---
+
+## 🚀 6. Integration with Yatharth's 11-Subagent Production Pipeline
+
+This framework feeds directly into the content creation engine:
+
+```
+[Recurring Competitor Surveillance]
+                ↓
+    (Extracts Pain Points + Viral Hooks)
+                ↓
+[Subagent 1: Content Planner]
+  └─ Converts comment requests into 3 weekly Shorts topics.
+                ↓
+[Subagent 2: Script Writer]
+  └─ Employs tested 0-5s visual hook formulas (contrast, myth-bust, timeline).
+  └─ Solves the exact frustration identified in competitor comments.
+```
+
+See also: [[00 - Master Competitor Radar]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]

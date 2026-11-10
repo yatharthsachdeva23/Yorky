@@ -44,3 +44,33 @@ Production: medium | Density: high | Engagement: high
 
 ## Last Updated
 2026-11-01
+
+## Additional Findings — 2026-11-10 Re-Audit (Browser Navigation)
+
+### Channel Health (Current)
+| Metric | Value |
+|--------|-------|
+| Subscribers | 882K (up from 881K) |
+| Total Videos | 3.3K |
+| Shorts | Active, weekly publish |
+| Last Upload | 2 days ago (Happy Diwali community post) |
+| About Tab | No public About tab |
+
+### New Hooks Observed (JEE Strategy Portion)
+| Hook Type | Example | Views | Repeatable? |
+|-----------|---------|-------|-------------|
+| "AIR 100" outcome framing | "JEE 2026 Roadmap: AIR 100 Confirmed" | 135K | Yes |
+| "Only for SERIOUS aspirants" filter | "AIR 100: Only for SERIOUS JEE 2026 Aspirants!" | 121K | Yes |
+| "GOD Hacks" | "7 GOD Hacks for JEE 2026 Aspirants" | 96K | Yes |
+
+### New Flaws Observed
+- **Non-JEE content dilution**: "Science VS Religion" (101K views), "EXPOSING India's Most Popular Influencers" (158K views), "MATH Will Make You A Superhuman" (735K views) — off-strategy content dilutes JEE positioning
+- **Massive 3.3K catalog**: Hard for new viewers to navigate; 5-year-old content may confuse audience about current positioning
+
+### Updated Lessons for Our Scripts
+| What They Do | Our Action | Why |
+|-------------|-----------|-----|
+| "AIR 100 Confirmed" outcome framing | ADAPT — rank-targeted roadmap titles | High-intent search traffic |
+| "Only for SERIOUS aspirants" filter | ADOPT — audience qualification builds trust | Creates in-group feeling |
+| Non-JEE content (Science vs Religion, exposing influencers) | AVOID — dilutes JEE positioning | We stay JEE-focused |
+| Teaching platform dependency (Vibrant Academy) | AVOID — zero-teaching rule, not our model | We're strategy, not coaching |

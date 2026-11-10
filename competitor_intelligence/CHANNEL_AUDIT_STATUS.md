@@ -1,5 +1,5 @@
-# Channel Audit Status Report (63 Evaluated Channels)
-**Total Tracked Competitors**: 37 (22 Direct, 15 Indirect) | **Discarded/Archived**: 26 | **Pending Queue**: 0
+# Channel Audit Status Report (69 Evaluated Channels)
+**Total Tracked Competitors**: 39 (24 Direct, 15 Indirect) | **Discarded/Archived**: 30 | **Pending Queue**: 0
 
 ## 🎯 Space 1: Direct Competitors (Audited & Verified)
 | # | Channel Name | Handle | College / Profile | Subscribers | Audit Date | Status |
@@ -26,25 +26,27 @@
 | 20 | **IITverse** | `@iitverserk` | IIT Bombay Class of 2024, Parbhani, Maharashtra | `4.6K subscribers` | 2026-11-04 | **CORRECT** |
 | 21 | **Unplugging IIT** | `@UnpluggingIIT` | IIT Bombay student/alumni operators (anonymous) | `4.58K subscribers` | 2026-11-04 | **CORRECT** |
 | 22 | **Dhruv Chauhan [NSUT]** | `@DhruvChauhan3k` | NSUT Delhi B.Tech CSE Class of '24, SDE @Amazon | `21.1K subscribers` | 2026-11-05 | **CORRECT** |
+| 23 | **Being IITian** | `@BeingIITian` | IIT Bombay, IIT Patna, IIT Guwahati Founders | `31K subscribers` | 2026-11-10 | **CORRECT** |
+| 24 | **RankBoost - Shubham Kumar Sah** | `@RanKBoosTsShubhamKumar` | NIT Kurukshetra B.Tech CSE | `88K subscribers` | 2026-11-10 | **CORRECT** |
 
 ## 🔭 Space 2: Indirect Competitors (Audited & Verified)
 | # | Channel Name | Handle | College / Authority | Subscribers | Audit Date | Status |
 |:---|---|---|---|---|---|:---|
-| 23 | **Aman Dhattarwal** | `@AmanDhattarwal` | Career & Finance Guidance Creator | `4.39M subscribers` | 2026-11-03 | **CORRECT** |
-| 24 | **Anvesha Pal** | `@anvesha_pal` | IIIT Lucknow | `5.73K subscribers` | 2026-11-01 | **CORRECT** |
-| 25 | **Arvind Kalia** | `@ArvindKaliaOfficial` | Mathematics Educator & Mentor | `72K subscribers` | 2026-11-01 | **CORRECT** |
-| 26 | **Eduniti** | `@mohitgoenka99` | IIT Kharagpur | `761K subscribers` | 2026-11-03 | **CORRECT** |
-| 27 | **Harsha Verse** | `@harshaversetelugu` | Telugu-language career & guidance | `267K subscribers` | 2026-11-01 | **CORRECT** |
-| 28 | **MathonGo** | `@mathongo` | JEE Prep / Test Series Platform | `547K subscribers` | 2026-11-01 | **CORRECT** |
-| 29 | **Nishant Jindal** | `@realnishantjindal` | IIT Delhi | `881K subscribers` | 2026-11-01 | **CORRECT** |
-| 30 | **Physics Galaxy** | `@physicsgalaxyworld` | Physics Educator (Ashish Arora) | `1.38M subscribers` | 2026-11-01 | **CORRECT** |
-| 31 | **Om Pandey** | `@OmPandey-Sir` | JEE / NEET + Class 12th boards + college counseling | `122K subscribers` | 2026-11-01 | **CORRECT** |
-| 32 | **Amit Ahuja** | `@AmitAhujaOfficial` | Career Counselor, ALLEN Career Institute | `107K subscribers` | 2026-11-01 | **CORRECT** |
-| 33 | **SubhamJM [NITW]** | `@SubhamJM` | NIT Warangal (NITW) | `32.1K subscribers` | 2026-11-02 | **CORRECT** |
-| 34 | **We Won Academy** | `@WeWonAcademy` | Aman Mishra, IISER Bhopal Alumni | `319K subscribers` | 2026-11-03 | **CORRECT** |
-| 35 | **JEE Neeti - Rushi Kale** | `@therushikale` | IIT Bombay BTech Civil Engg 2024 | `78.8K subscribers` | 2026-11-04 | **CORRECT** |
-| 36 | **Quantum Project - Tharun Speaks** | `@QuantumProject1` | IIT Kharagpur '23, Director of Growth at Vedantu | `516K subscribers` | 2026-11-04 | **CORRECT** |
-| 37 | **Edustation - Arnav Makani** | `@EdustationOfficial` | IIT Delhi, JEE Advanced AIR 3266 | `11.3K subscribers` | 2026-11-04 | **CORRECT** |
+| 25 | **Aman Dhattarwal** | `@AmanDhattarwal` | Career & Finance Guidance Creator | `4.39M subscribers` | 2026-11-03 | **CORRECT** |
+| 26 | **Anvesha Pal** | `@anvesha_pal` | IIIT Lucknow | `5.73K subscribers` | 2026-11-01 | **CORRECT** |
+| 27 | **Arvind Kalia** | `@ArvindKaliaOfficial` | Mathematics Educator & Mentor | `72K subscribers` | 2026-11-01 | **CORRECT** |
+| 28 | **Eduniti** | `@mohitgoenka99` | IIT Kharagpur | `761K subscribers` | 2026-11-03 | **CORRECT** |
+| 29 | **Harsha Verse** | `@harshaversetelugu` | Telugu-language career & guidance | `267K subscribers` | 2026-11-01 | **CORRECT** |
+| 30 | **MathonGo** | `@mathongo` | JEE Prep / Test Series Platform | `547K subscribers` | 2026-11-01 | **CORRECT** |
+| 31 | **Nishant Jindal** | `@realnishantjindal` | IIT Delhi | `881K subscribers` | 2026-11-01 | **CORRECT** |
+| 32 | **Physics Galaxy** | `@physicsgalaxyworld` | Physics Educator (Ashish Arora) | `1.38M subscribers` | 2026-11-01 | **CORRECT** |
+| 33 | **Om Pandey** | `@OmPandey-Sir` | JEE / NEET + Class 12th boards + college counseling | `122K subscribers` | 2026-11-01 | **CORRECT** |
+| 34 | **Amit Ahuja** | `@AmitAhujaOfficial` | Career Counselor, ALLEN Career Institute | `107K subscribers` | 2026-11-01 | **CORRECT** |
+| 35 | **SubhamJM [NITW]** | `@SubhamJM` | NIT Warangal (NITW) | `32.1K subscribers` | 2026-11-02 | **CORRECT** |
+| 36 | **We Won Academy** | `@WeWonAcademy` | Aman Mishra, IISER Bhopal Alumni | `319K subscribers` | 2026-11-03 | **CORRECT** |
+| 37 | **JEE Neeti - Rushi Kale** | `@therushikale` | IIT Bombay BTech Civil Engg 2024 | `78.8K subscribers` | 2026-11-04 | **CORRECT** |
+| 38 | **Quantum Project - Tharun Speaks** | `@QuantumProject1` | IIT Kharagpur '23, Director of Growth at Vedantu | `516K subscribers` | 2026-11-04 | **CORRECT** |
+| 39 | **Edustation - Arnav Makani** | `@EdustationOfficial` | IIT Delhi, JEE Advanced AIR 3266 | `11.3K subscribers` | 2026-11-04 | **CORRECT** |
 
 ## 🗑️ Discarded / Excluded Channels Log
 | # | Slug / Entity | Reason for Discard / Exclusion | Status |
@@ -75,3 +77,7 @@
 | 24 | `hopes_alive` | Hopes Alive (@Hopes-Alive, 164K subs); PW official channel, inspirational topper stories; strategy only 10% (below 20% Indirect floor), 90% mixed, zero teaching; not a JEE strategy competitor; discarded 2026-11-05. | **DISCARDED** |
 | 25 | `ashish_jot_singh` | Ashish Singh Lectures (@ASLIITJEE, 122K subs); teaching-dominant channel (strategy 40%, teaching 45%); discarded per zero-teaching rule; exact-name channel "Ashish Jot Singh" not found — audited @ASLIITJEE as presumed match; discarded 2026-11-05. | **DISCARDED** |
 | 26 | `aditi_bothra` | Aditi Bothra [IIT Madras] (@Aditi_Bothra, 3.58K subs); teaching-dominant (~63% Class 11/12 JEE maths, ~25% strategy); discarded per zero-teaching rule; IIT Madras peer but subject-teaching focus disqualifies; discarded 2026-11-05. | **DISCARDED** |
+| 27 | `kartik_talks` | Kartik Talks [IIT DELHI] (@kartiktalksiitdelhi1509, 10.4K subs); ~40% strategy, ~35% vlog/rap, dormant ~3 months; discarded per Unrelated Channel Discard Rule (audited 2026-11-10). | **DISCARDED** |
+| 28 | `iitiansolves` | IITianSolves (@iitiansolves, 279 subs); ~93% problem-solving teaching, dormant ~2 years; discarded per zero-teaching rule (audited 2026-11-10). | **DISCARDED** |
+| 29 | `aditya_speaks` | ADITYA Speaks (@ADITYASpeaks, 11.6K subs); ~75% vlog/lifestyle, only ~12% strategy, dormant ~10 months; discarded per Unrelated Channel Discard Rule (audited 2026-11-10). | **DISCARDED** |
+| 30 | `tatsam_ranjan` | Music cover channel (@ranjan_tatsam, 274 subs); 100% piano instrumental covers, 0% JEE strategy; discarded per Unrelated Channel Discard Rule (audited 2026-11-10). | **DISCARDED** |

@@ -4,7 +4,7 @@
 > **Strict Rules**: **Zero Academic Teaching** (no classroom lectures). **Zero Pure Entertainment / Bike Vlogging**. Clean, immutable snapshots preserved by ISO date (`history/YYYY-MM-DD_audit.json`).
 > **Formatting Standard**: Follow strict table and dossier syntax in [[📐 Obsidian Vault Architecture & Formatting Standard]].
 > **Unrelated Channel Discard Rule**: If any candidate channel is evaluated and is neither a Direct Competitor (JEE strategy, marks roadmaps, drop-year turnarounds, peer mentors) nor an Indirect Competitor (official counseling, exam analytics, broad college roadmaps), IMMEDIATELY DISCARD IT into `.archive/wrong_audits/` (or reject and purge). Never pollute the active radar or dossiers with non-competitors.
-> **Total Active Competitors Tracked**: **37 Channels Audited** (**22 Direct**, **15 Indirect**), **26 Not a Competitor / Discarded (archived)**, **0 Channels in Queue**.
+> **Total Active Competitors Tracked**: **39 Channels Audited** (**24 Direct**, **15 Indirect**), **30 Not a Competitor / Discarded (archived)**, **0 Channels in Queue**.
 
 ---
 
@@ -36,6 +36,8 @@
 | **IITverse** | `@iitverserk` | IIT Bombay Class of 2024, Parbhani, Maharashtra | `4.6K subscribers` | 2026-11-04 | Viral topper-interview format (~43x views-to-subs on AIR-7 video); zero teaching, pure strategy; rank-specific hooks capture high-intent traffic | [[IITverse\|Open Dossier]] |
 | **Unplugging IIT** | `@UnpluggingIIT` | IIT Bombay student/alumni operators (anonymous) | `4.58K subscribers` | 2026-11-04 | Genuine JEE topper access (AIR-1 Chidvilas Reddy, AIR-1 Ved Lahoti); campus-lifestyle Shorts; strategy 52%, zero teaching | [[Unplugging IIT\|Open Dossier]] |
 | **Dhruv Chauhan [NSUT]** | `@DhruvChauhan3k` | NSUT Delhi B.Tech CSE Class of '24, SDE @Amazon | `21.1K subscribers` | 2026-11-05 | JEE turnaround story (12→186/300, ~98+ percentile); strategy 54.5%, zero teaching; personal-narrative hooks drive 708K views | [[Dhruv Chauhan NSUT\|Open Dossier]] |
+| **Being IITian** | `@BeingIITian` | IIT Bombay (Riya Joshi, Metallurgical Engg) + IIT Patna (Mitali Awasthi) + IIT Guwahati (Palak Thakkar, CBO) | `31K subscribers` | 2026-11-10 | Three verified IIT co-founders; strategy-dominant content (~70% strategy, 100% strategy in last 30 days); owned OITS test platform ecosystem; high upload cadence (~1 video/day) | [[Being IITian\|Open Dossier]] |
+| **RankBoost - Shubham Kumar Sah** | `@RanKBoosTsShubhamKumar` | NIT Kurukshetra B.Tech CSE (Cracked JEE Main & Adv 2020) | `88K subscribers` | 2026-11-10 | Pure strategy & roadmap dominant (~70%); high-intent roadmap hooks ("Only 13 Chapters for 200+ Marks"); strong Shorts discovery engine | [[RankBoost - Shubham Kumar Sah\|Open Dossier]] |
 
 ---
 
@@ -101,3 +103,7 @@
 * `hopes_alive` — Hopes Alive (@Hopes-Alive, 164K subs); PW official channel, inspirational topper stories; strategy only 10% (below 20% Indirect floor), 90% mixed, zero teaching; not a JEE strategy competitor; discarded 2026-11-05.
 * `ashish_jot_singh` — Ashish Singh Lectures (@ASLIITJEE, 122K subs); teaching-dominant channel (strategy 40%, teaching 45%); discarded per zero-teaching rule; exact-name channel "Ashish Jot Singh" not found — audited @ASLIITJEE as presumed match; discarded 2026-11-05.
 * `aditi_bothra` — Aditi Bothra [IIT Madras] (@Aditi_Bothra, 3.58K subs); teaching-dominant (~63% Class 11/12 JEE maths, ~25% strategy); discarded per zero-teaching rule; IIT Madras peer but subject-teaching focus disqualifies; discarded 2026-11-05.
+* `kartik_talks` — Kartik Talks [IIT DELHI] (@kartiktalksiitdelhi1509, 10.4K subs, 88 videos); IIT Delhi Chem Engg, JEE AIR 2201; ~40% JEE strategy but ~35% vlog/rap/celebrity shorts + paid JEE mentorship; not pure strategy, inactive (~3 months since last upload); discarded as Not a Competitor per Unrelated Channel Discard Rule; audited 2026-11-10.
+* `iitiansolves` — IITianSolves (@iitiansolves, 279 subs, 53 videos); IIT Gandhinagar Materials Engg student, JEE Main 98.3%ile/99.3%ile; ~93% teaching/problem-solving content (disqualifies from Direct per zero-teaching rule); dormant ~2 years; no Shorts; discarded as Not a Competitor; audited 2026-11-10.
+* `aditya_speaks` — ADITYA Speaks (@ADITYASpeaks, 11.6K subs, 73 videos); IIT Delhi CSE, JEE Adv AIR 80, JEE Mains AIR 145; ~12% JEE strategy, ~75% vlog/lifestyle, ~3% teaching; dormant ~10 months since last upload; not a JEE strategy competitor; discarded as Not a Competitor; audited 2026-11-10.
+* `tatsam_ranjan` — Music cover channel (@ranjan_tatsam, 274 subs, 16 videos, 100% piano/keyboard instrumental covers, 0% JEE strategy; dormant ~6 years); discarded per Unrelated Channel Discard Rule; audited 2026-11-10.
