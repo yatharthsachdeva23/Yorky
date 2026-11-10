@@ -55,7 +55,7 @@ Tracked channels in [[00 - Master Competitor Radar]] are divided into Space 1 (D
   - Full packaging teardown (visual contrast, exact 0–5s hook text and spoken opening).
   - 4-Bucket comment mining prioritizing Pain Points (Bucket A) and Topic Requests (Bucket B).
   - Complete spoken transcript extraction and retention analysis (Dimensions A, B, and C).
-  - Synthesis into The Steal, The Shield, and deposit into [[02 - Production Intelligence Reservoir]].
+  - Synthesis into The Steal, The Shield, and deposit into [[03 - Production Intelligence Reservoir]].
 
 ### 2. Indirect Competitor Protocol (Space 2 — Selective & Trend-Radar Protocol)
 * **Scope**: Phase 0 & Phase 1 for all channels. Subsequent depth is strictly contingent on content relevance:
@@ -133,8 +133,8 @@ In addition to capturing new uploads, Yorky must track the performance trajector
   
 | Extremity Type | Observed Phenomenon | Diagnostic Mandate (Find the Root Cause) | Reservoir Action |
 |:---|:---|:---|:---|
-| **Extremity A: Exponential Explosion (Mega-Hit Outlier)** | Video did not plateau; views exploded exponentially far beyond expected range ($VSR$ doubled/tripled into long-tail recommendations). | **Why did it explode?**<br>1. *Evergreen Search Pull*: Did high-intent search terms sustain ongoing traffic?<br>2. *Seasonal Trigger*: Did exam calendar timing (e.g. forms released, 60-day mark) create fresh urgency?<br>3. *Algorithmic Retention*: Did high completion rates trigger broad browse recommendations? | Route the viral trigger into [[02 - Production Intelligence Reservoir\|The Steal Pool]] for Yatharth to adapt. |
-| **Extremity B: Catastrophic Flop (Stagnation Outlier)** | Video crashed immediately after the initial subscriber pop; views fell far below the creator's standard baseline ($VSR \ll 0.3\times$). | **Why did it fail so badly?**<br>1. *Bait-and-Switch Falloff*: Did the body fail to deliver on the hook, causing instant 10s viewer drop-off?<br>2. *Audience Fatigue / Rejection*: Did comments roast the advice as repetitive, toxic, or unhelpful?<br>3. *Perishable Angle*: Was the concept outdated or irrelevant to current student concerns? | Route the documented failure mode into [[02 - Production Intelligence Reservoir\|The Shield Pool]] to protect Yatharth from making the same mistake. |
+| **Extremity A: Exponential Explosion (Mega-Hit Outlier)** | Video did not plateau; views exploded exponentially far beyond expected range ($VSR$ doubled/tripled into long-tail recommendations). | **Why did it explode?**<br>1. *Evergreen Search Pull*: Did high-intent search terms sustain ongoing traffic?<br>2. *Seasonal Trigger*: Did exam calendar timing (e.g. forms released, 60-day mark) create fresh urgency?<br>3. *Algorithmic Retention*: Did high completion rates trigger broad browse recommendations? | Route the viral trigger into [[03 - Production Intelligence Reservoir\|The Steal Pool]] for Yatharth to adapt. |
+| **Extremity B: Catastrophic Flop (Stagnation Outlier)** | Video crashed immediately after the initial subscriber pop; views fell far below the creator's standard baseline ($VSR \ll 0.3\times$). | **Why did it fail so badly?**<br>1. *Bait-and-Switch Falloff*: Did the body fail to deliver on the hook, causing instant 10s viewer drop-off?<br>2. *Audience Fatigue / Rejection*: Did comments roast the advice as repetitive, toxic, or unhelpful?<br>3. *Perishable Angle*: Was the concept outdated or irrelevant to current student concerns? | Route the documented failure mode into [[03 - Production Intelligence Reservoir\|The Shield Pool]] to protect Yatharth from making the same mistake. |
 
 ---
 
@@ -263,18 +263,18 @@ Every transcript is audited across three essential dimensions:
 
 #### Dimension C: Yatharth Persona & Perspective Alignment (The Q&A Protocol)
 > [!IMPORTANT] Absolute Persona Primacy: External Advice Never Overrides Yatharth
-> Competitor videos often contain strong opinions, study timetables, or resource recommendations. Yorky must **never adopt competitor opinions blindly** or contradict Yatharth's established philosophy. All transcript intelligence is benchmarked against Yatharth's worldview via the dedicated space: **[[03 - Q&A with Yatharth]]**.
+> Competitor videos often contain strong opinions, study timetables, or resource recommendations. Yorky must **never adopt competitor opinions blindly** or contradict Yatharth's established philosophy. All transcript intelligence is benchmarked against Yatharth's worldview via the dedicated space: **[[04 - Q&A with Yatharth]]**.
 
 During transcript analysis, Yorky handles topics through two distinct protocols:
 * **Case 1: Yatharth's Stance is Already Known**:
   - Check Yatharth's master knowledge base in [[🧠 Yatharth Persona & Decision Scenarios]] (and [[🎭 Channel Persona & Bhaiya DNA]]).
   - Evaluate whether the competitor offers a genuinely new angle, empirical proof, or unique phrasing that could improve or expand Yatharth's stance.
-  - *Action*: If a compelling update is identified, Yorky logs a **Stance Update Proposal** in `[[03 - Q&A with Yatharth]]`. If not, keep Yatharth's stance unchanged.
+  - *Action*: If a compelling update is identified, Yorky logs a **Stance Update Proposal** in `[[04 - Q&A with Yatharth]]`. If not, keep Yatharth's stance unchanged.
 * **Case 2: Yatharth's Stance is Unknown / Unrecorded**:
   - If the competitor presents advice on a topic where Yatharth's personal opinion is not yet logged, Yorky **never invents or assumes** Yatharth's take.
-  - *Action*: Yorky extracts the competitor's core thesis and logs a **Stance Clarification Query** in `[[03 - Q&A with Yatharth]]` for Yatharth to answer asynchronously in his free time.
+  - *Action*: Yorky extracts the competitor's core thesis and logs a **Stance Clarification Query** in `[[04 - Q&A with Yatharth]]` for Yatharth to answer asynchronously in his free time.
 * **The Final Verdict Rule**:
-  - `[APPROVED]`: Angle is verified and moves to the Steal Pool in `[[02 - Production Intelligence Reservoir]]`.
+  - `[APPROVED]`: Angle is verified and moves to the Steal Pool in `[[03 - Production Intelligence Reservoir]]`.
   - `[MODIFIED]`: Yatharth provides his nuanced take, which guides future scripting.
   - `[REJECTED]`: Angle is dropped completely or converted into a counter-narrative for the Shield Pool.
 
@@ -296,7 +296,7 @@ This is where competitor intelligence translates directly into views and subscri
 > Under NO circumstances does a competitor audit push data directly into the 11-subagent pipeline or trigger subagents during an audit run. Competitor surveillance and content production operate on completely independent schedules.
 
 Instead of a real-time push, Yorky deposits the synthesized findings into the **dedicated common workspace**:
-📁 **[[02 - Production Intelligence Reservoir]]** (`Yorky Vault/02 - Competitor Intelligence/02 - Production Intelligence Reservoir.md`).
+📁 **[[03 - Production Intelligence Reservoir]]** (`Yorky Vault/02 - Competitor Intelligence/03 - Production Intelligence Reservoir.md`).
 
 The audit appends findings to three dedicated sections in the Reservoir:
 1. **The Demand Pool (Section 1)**: Appends new verified student topic requests and pain points mined from Bucket A & B.
@@ -305,7 +305,7 @@ The audit appends findings to three dedicated sections in the Reservoir:
 
 ### 3. Future Production Consumption by Subagent 1 (Async Pull Model)
 When the 11-Subagent Production Pipeline is invoked in the future on its own production schedule:
-- **Subagent 1 (Content Planner)** independently opens [[02 - Production Intelligence Reservoir]] to inspect the highest-priority topic demands and proven hook templates.
+- **Subagent 1 (Content Planner)** independently opens [[03 - Production Intelligence Reservoir]] to inspect the highest-priority topic demands and proven hook templates.
 - **Subagent 2 (Script Writer)** pulls transcript pacing blueprints and student pain vocabularies directly from the Reservoir.
 - **No Direct Connection**: The Reservoir serves as the permanent, accessible buffer connecting surveillance intelligence with creative production.
 
@@ -326,8 +326,8 @@ Each competitor has its individual markdown profile in `Yorky Vault/02 - Competi
 * Prepend the latest audit takeaways, packaging observations, and top-5 trajectory checks directly into that competitor's dedicated note.
 
 ### 3. Decoupled Shared Intelligence Buffers (Cross-Channel Aggregation)
-* **Production Pipeline Buffer**: Vetted topic demands (Bucket B), winning 0–5s hooks, transcript pacing blueprints, and competitor pitfalls are deposited into **[[02 - Production Intelligence Reservoir]]** for future production batches.
-* **Persona & Editorial Buffer**: Any unresolved stance dilemma where Yatharth's perspective is needed is logged into **[[03 - Q&A with Yatharth]]** for asynchronous review.
+* **Production Pipeline Buffer**: Vetted topic demands (Bucket B), winning 0–5s hooks, transcript pacing blueprints, and competitor pitfalls are deposited into **[[03 - Production Intelligence Reservoir]]** for future production batches.
+* **Persona & Editorial Buffer**: Any unresolved stance dilemma where Yatharth's perspective is needed is logged into **[[04 - Q&A with Yatharth]]** for asynchronous review.
 
 ---
 

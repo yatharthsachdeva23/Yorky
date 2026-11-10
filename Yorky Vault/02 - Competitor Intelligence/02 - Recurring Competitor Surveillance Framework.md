@@ -171,13 +171,13 @@ When conducting a recurring audit on a channel, follow this standardized executi
   └─ Fetch full spoken transcript of breakout upload.
   └─ Audit Dimension A: Factuality, depth, and substance vs. fluff.
   └─ Audit Dimension B: Pacing, 5–15s bridge, chapter chunking, retention anchors vs. leaks.
-  └─ Audit Dimension C: Yatharth Persona & Perspective Alignment via [[03 - Q&A with Yatharth]].
+  └─ Audit Dimension C: Yatharth Persona & Perspective Alignment via [[04 - Q&A with Yatharth]].
        ├─ Known Stance: Evaluate if competitor offers a valuable angle to update Yatharth's view.
        └─ Unknown Stance: Log question for Yatharth to answer asynchronously in his free time.
 
 [Step 7: Actionable Synthesis & Reservoir Deposit (Phase 8)]
   └─ Synthesize The Steal (proven hook & pacing format) and The Shield (mistakes/fluff to avoid).
-  └─ Deposit vetted findings directly into [[02 - Production Intelligence Reservoir]].
+  └─ Deposit vetted findings directly into [[03 - Production Intelligence Reservoir]].
   └─ NO DIRECT PUSH to 11-subagent pipeline.
 
 [Step 8: Output Generation & Battle Card Update]
@@ -216,8 +216,8 @@ When conducting a recurring audit on a channel, follow this standardized executi
 
 Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** directly execute each other. They interact asynchronously through two dedicated common workspaces:
 
-1. **[[03 - Q&A with Yatharth]]**: The asynchronous editorial alignment space where Yorky logs stance dilemmas and gets Yatharth's authentic verdicts in his free time. External creator advice *never* overrides Yatharth.
-2. **[[02 - Production Intelligence Reservoir]]**: The buffer where vetted topics, tested hooks, transcript blueprints, and shield pools are deposited for subagents to pull on demand.
+1. **[[04 - Q&A with Yatharth]]**: The asynchronous editorial alignment space where Yorky logs stance dilemmas and gets Yatharth's authentic verdicts in his free time. External creator advice *never* overrides Yatharth.
+2. **[[03 - Production Intelligence Reservoir]]**: The buffer where vetted topics, tested hooks, transcript blueprints, and shield pools are deposited for subagents to pull on demand.
 
 ```
 ┌─────────────────────────────────┐
@@ -252,4 +252,4 @@ Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** direc
 └─────────────────────────────────┘
 ```
 
-See also: [[00 - Master Competitor Radar]] • [[02 - Production Intelligence Reservoir]] • [[03 - Q&A with Yatharth]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]
+See also: [[00 - Master Competitor Radar]] • [[03 - Production Intelligence Reservoir]] • [[04 - Q&A with Yatharth]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]

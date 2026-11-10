@@ -7,7 +7,7 @@ status: active
 
 # 📥 Production Intelligence Reservoir
 
-> **Parent Hubs**: [[00 - Master Competitor Radar]] • [[01 - Recurring Competitor Surveillance Framework]] • [[03 - Q&A with Yatharth]] • [[🤖 11-Subagent Production Pipeline Architecture]]
+> **Parent Hubs**: [[00 - Master Competitor Radar]] • [[02 - Recurring Competitor Surveillance Framework]] • [[04 - Q&A with Yatharth]] • [[🤖 11-Subagent Production Pipeline Architecture]]
 >
 > [!IMPORTANT] Architectural Role: The Asynchronous Production Buffer
 > This document is the **central decoupled repository** connecting Competitor Surveillance with Content Production.

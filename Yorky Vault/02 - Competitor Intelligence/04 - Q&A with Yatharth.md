@@ -9,7 +9,7 @@
 > 1. **Check Master Persona First**: Yorky consults **[[🧠 Yatharth Persona & Decision Scenarios]]** (and **[[🎭 Channel Persona & Bhaiya DNA]]**) to see if Yatharth already has an established stance or strategic mental model on this topic.
 > 2. **If Yatharth's stance is already known**: Yorky evaluates whether the competitor offers a genuinely valuable new angle, data point, or phrasing that warrants nuancing Yatharth's perspective. If so, Yorky logs a proposal here for Yatharth's review.
 > 3. **If Yatharth's stance is unknown / unrecorded**: Yorky NEVER assumes or invents Yatharth's opinion. Yorky logs the competitor's stance and poses a direct question here for Yatharth to answer in his free time.
-> 4. **Yatharth's Verdict is Final**: If Yatharth rejects a competitor thesis, it is permanently dropped or moved to the Shield Pool (counter-narrative). If approved or modified, it transitions into the [[02 - Production Intelligence Reservoir|Production Intelligence Reservoir]] for future content planning.
+> 4. **Yatharth's Verdict is Final**: If Yatharth rejects a competitor thesis, it is permanently dropped or moved to the Shield Pool (counter-narrative). If approved or modified, it transitions into the [[03 - Production Intelligence Reservoir|Production Intelligence Reservoir]] for future content planning.
 
 ---
 
@@ -75,12 +75,12 @@ Does this video present a notable stance / advice?
 ## 📁 4. Resolved & Archived Queries (Sample Archive Format)
 
 > [!NOTE] Demonstrative Sample Archive for Yorky
-> This section serves as the template showing how resolved queries with Yatharth's verdicts will be archived and routed to the [[02 - Production Intelligence Reservoir|Production Intelligence Reservoir]].
+> This section serves as the template showing how resolved queries with Yatharth's verdicts will be archived and routed to the [[03 - Production Intelligence Reservoir|Production Intelligence Reservoir]].
 
 | ID | Date Resolved | Topic & Channel | Final Yatharth Verdict | Production Reservoir Destination |
 |:---|:---|:---|:---|:---|
-| `SAMPLE-ARCHIVE-001` | 2026-11-09 | 16-Hour Daily Study Routine (*MathonGo / Generic*) | **[REJECTED]** Toxic and counter-productive for 95% of aspirants. Emphasize sustainable 8-hour blocks. | Moved to [[02 - Production Intelligence Reservoir|Reservoir: Shield Pool]] (Counter-Narrative). |
+| `SAMPLE-ARCHIVE-001` | 2026-11-09 | 16-Hour Daily Study Routine (*MathonGo / Generic*) | **[REJECTED]** Toxic and counter-productive for 95% of aspirants. Emphasize sustainable 8-hour blocks. | Moved to [[03 - Production Intelligence Reservoir|Reservoir: Shield Pool]] (Counter-Narrative). |
 
 ---
 
-See also: [[00 - Competitor Analysis Framework]] • [[01 - Recurring Competitor Surveillance Framework]] • [[02 - Production Intelligence Reservoir]] • [[🧠 Yatharth Persona & Decision Scenarios]]
+See also: [[01 - Competitor Analysis Framework]] • [[02 - Recurring Competitor Surveillance Framework]] • [[03 - Production Intelligence Reservoir]] • [[🧠 Yatharth Persona & Decision Scenarios]]
