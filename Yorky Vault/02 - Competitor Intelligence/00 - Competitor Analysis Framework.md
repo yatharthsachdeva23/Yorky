@@ -142,8 +142,8 @@ Check for significant strategic pivots, business model changes, or content shift
 - Open YouTube's built-in transcript drawer (`...` ➔ *Show transcript*) or extract CC subtitles.
 - Extract the complete timestamped spoken text into the audit record.
 
-### 2. The Two Core Dimensions of Transcript Analysis
-Every transcript is audited across two essential dimensions:
+### 2. The Three Core Dimensions of Transcript Analysis
+Every transcript is audited across three essential dimensions:
 
 #### Dimension A: Factuality, Depth & Value Substance (Are they actually telling something good?)
 1. **Core Recommendation / Framework**: What exact study technique, chapter list, question target, or routine is the creator recommending?
@@ -157,6 +157,23 @@ Every transcript is audited across two essential dimensions:
 4. **Retention Anchors vs. Retention Leaks**:
    - **Retention Anchors (What kept them)**: Transparent personal anecdotes, clean structured lists, counter-intuitive reality checks.
    - **Retention Leaks (Where they drop off)**: Rambling tangents, sudden mid-video sponsorship plugs, repetitive restatements.
+
+#### Dimension C: Yatharth Persona & Perspective Alignment (The Q&A Protocol)
+> [!IMPORTANT] Absolute Persona Primacy: External Advice Never Overrides Yatharth
+> Competitor videos often contain strong opinions, study timetables, or resource recommendations. Yorky must **never adopt competitor opinions blindly** or contradict Yatharth's established philosophy. All transcript intelligence is benchmarked against Yatharth's worldview via the dedicated space: **[[03 - Q&A with Yatharth]]**.
+
+During transcript analysis, Yorky handles topics through two distinct protocols:
+* **Case 1: Yatharth's Stance is Already Known**:
+  - Check the Established Perspectives Knowledge Base in `[[03 - Q&A with Yatharth]]`.
+  - Evaluate whether the competitor offers a genuinely new angle, empirical proof, or unique phrasing that could improve or expand Yatharth's stance.
+  - *Action*: If a compelling update is identified, Yorky logs a **Stance Update Proposal** in `[[03 - Q&A with Yatharth]]`. If not, keep Yatharth's stance unchanged.
+* **Case 2: Yatharth's Stance is Unknown / Unrecorded**:
+  - If the competitor presents advice on a topic where Yatharth's personal opinion is not yet logged, Yorky **never invents or assumes** Yatharth's take.
+  - *Action*: Yorky extracts the competitor's core thesis and logs a **Stance Clarification Query** in `[[03 - Q&A with Yatharth]]` for Yatharth to answer asynchronously in his free time.
+* **The Final Verdict Rule**:
+  - `[APPROVED]`: Angle is verified and moves to the Steal Pool in `[[02 - Production Intelligence Reservoir]]`.
+  - `[MODIFIED]`: Yatharth provides his nuanced take, which guides future scripting.
+  - `[REJECTED]`: Angle is dropped completely or converted into a counter-narrative for the Shield Pool.
 
 ---
 

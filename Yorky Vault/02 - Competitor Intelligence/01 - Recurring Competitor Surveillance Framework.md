@@ -161,6 +161,9 @@ When conducting a recurring audit on a channel, follow this standardized executi
   └─ Fetch full spoken transcript of breakout upload.
   └─ Audit Dimension A: Factuality, depth, and substance vs. fluff.
   └─ Audit Dimension B: Pacing, 5–15s bridge, chapter chunking, retention anchors vs. leaks.
+  └─ Audit Dimension C: Yatharth Persona & Perspective Alignment via [[03 - Q&A with Yatharth]].
+       ├─ Known Stance: Evaluate if competitor offers a valuable angle to update Yatharth's view.
+       └─ Unknown Stance: Log question for Yatharth to answer asynchronously in his free time.
 
 [Step 7: Actionable Synthesis & Reservoir Deposit (Phase 8)]
   └─ Synthesize The Steal (proven hook & pacing format) and The Shield (mistakes/fluff to avoid).
@@ -199,26 +202,38 @@ When conducting a recurring audit on a channel, follow this standardized executi
 
 ---
 
-## 🚀 6. Decoupled Production Architecture: The Common Intelligence Reservoir
+## 🚀 6. Decoupled Production Architecture & Persona Alignment
 
-Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** directly execute each other. They interact asynchronously through a dedicated common workspace:
+Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** directly execute each other. They interact asynchronously through two dedicated common workspaces:
+
+1. **[[03 - Q&A with Yatharth]]**: The asynchronous editorial alignment space where Yorky logs stance dilemmas and gets Yatharth's authentic verdicts in his free time. External creator advice *never* overrides Yatharth.
+2. **[[02 - Production Intelligence Reservoir]]**: The buffer where vetted topics, tested hooks, transcript blueprints, and shield pools are deposited for subagents to pull on demand.
 
 ```
 ┌─────────────────────────────────┐
 │ Recurring Competitor Audit      │
 │ (Yorky / Periodic Surveillance) │
 └────────────────┬────────────────┘
-                 │ (Inbound Deposit: Hooks, Topics, Blueprints, Shields)
-                 ▼
-┌────────────────────────────────────────────────────────┐
-│      02 - Production Intelligence Reservoir            │
-│  • The Demand Pool (Bucket A & B Student Requests)     │
-│  • The Steal Pool (Tested 0-5s Hooks & Overlays)       │
-│  • Retention Blueprints (Phase 7 Transcript Pacing)    │
-│  • The Shield Pool (Competitor Flaws & Mistakes Avoided)│
-└────────────────┬───────────────────────────────────────┘
-                 │ (Async Inbound Pull: When new video/Short batch runs)
-                 ▼
+                 │
+                 ├──► If novel creator stance/claim detected:
+                 │    ▼
+                 │ ┌────────────────────────────────────────────────────────┐
+                 │ │ 03 - Q&A with Yatharth (Asynchronous Alignment Space)  │
+                 │ │ • Case 1: Yatharth's Stance Known ➔ Propose nuance    │
+                 │ │ • Case 2: Yatharth's Stance Unknown ➔ Ask Yatharth    │
+                 │ │ • Yatharth reviews & marks [APPROVED/MODIFIED/REJECTED]│
+                 │ └────────────────────────────┬───────────────────────────┘
+                 │                              │ (Only Approved/Modified Insights)
+                 ▼                              ▼
+┌────────────────────────────────────────────────────────────────────────┐
+│               02 - Production Intelligence Reservoir                   │
+│  • The Demand Pool (Bucket A & B Student Requests)                     │
+│  • The Steal Pool (Tested 0-5s Hooks & Overlays)                       │
+│  • Retention Blueprints (Phase 7 Transcript Pacing)                    │
+│  • The Shield Pool (Competitor Flaws & Mistakes Avoided)               │
+└────────────────────────────────┬───────────────────────────────────────┘
+                                 │ (Async Inbound Pull: When new video/Short batch runs)
+                                 ▼
 ┌─────────────────────────────────┐
 │ 11-Subagent Production Pipeline │
 │ ├─ Subagent 1: Content Planner  │ ──▶ Pulls high-demand topics & hooks
@@ -227,4 +242,4 @@ Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** direc
 └─────────────────────────────────┘
 ```
 
-See also: [[00 - Master Competitor Radar]] • [[02 - Production Intelligence Reservoir]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]
+See also: [[00 - Master Competitor Radar]] • [[02 - Production Intelligence Reservoir]] • [[03 - Q&A with Yatharth]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]
