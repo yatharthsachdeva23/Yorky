@@ -160,4 +160,4 @@ The following skills have been **archived** (moved to `.archive/` or consolidate
 
 *Last Updated: 2026-10-21*
 
-See also: [[🏠 Studio Command Center]] • [[⚡ Google Flow Master Guide]] • [[🧠 Yorky Auto-Learning Protocol]]
+See also: [[🏠 Studio Command Center]] • [[⚡ Google Flow Master Guide]] • [[🧠 Yorky Auto-Learning Protocol]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]

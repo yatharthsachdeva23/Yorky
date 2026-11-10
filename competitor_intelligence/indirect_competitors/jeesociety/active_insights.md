@@ -1,6 +1,6 @@
-# JEEsociety — Active Insights (Indirect Competitor)
+# JEEsociety — Active Insights (Direct Competitor)
 
-**Channel:** @SreyashBhaiyaIITB | **Subs:** 104K subscribers | **College:** IIT Bombay | **Classification:** Indirect Competitor
+**Channel:** @SreyashBhaiyaIITB | **Subs:** 104K subscribers | **College:** IIT Bombay | **Classification:** Direct Competitor
 
 ---
 

@@ -76,6 +76,7 @@ if "%CHOICE%"=="1" (
 )
 
 :: Step 3: Run Hermes Yorky session
+cd /d "%~dp0"
 hermes --profile youtube --accept-hooks %EXTRA_ARGS%
 
 :POST_CHAT

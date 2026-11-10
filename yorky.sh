@@ -142,7 +142,8 @@ elif [ "$MODE" = "browse" ]; then
     exit 0
 fi
 
-# 3. RUN: Launch Yorky
+# 3. RUN: Launch Yorky (always ensure we are in the project workspace root)
+cd "$WORKSPACE_DIR" || exit 1
 hermes --profile youtube --accept-hooks --yolo "${EXTRA_ARGS[@]}"
 
 # 4. PUSH: Smart Two-Way Merge & Upload on chat close

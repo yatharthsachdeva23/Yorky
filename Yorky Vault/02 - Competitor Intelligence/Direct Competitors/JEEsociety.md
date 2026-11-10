@@ -1,5 +1,5 @@
 ---
-tags: [competitor, indirect_competitor, jee_ecosystem]
+tags: [competitor, direct_competitor, jee_ecosystem]
 channel_name: "JEEsociety"
 handle: "@SreyashBhaiyaIITB"
 subscribers: "104K subscribers"
@@ -11,7 +11,7 @@ updated: 2026-11-01
 # 🎯 Competitor Dossier: JEEsociety
 
 > **Parent Hub**: [[00 - Master Competitor Radar]]
-> **Classification**: **Indirect Competitor** | **Handle**: `@SreyashBhaiyaIITB` | **Audience**: `104K subscribers` | **Pedigree**: `IIT Bombay`
+> **Classification**: **Direct Competitor** | **Handle**: `@SreyashBhaiyaIITB` | **Audience**: `104K subscribers` | **Pedigree**: `IIT Bombay`
 
 ---
 

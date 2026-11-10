@@ -89,4 +89,4 @@ Whenever memory or skills evolve, Yorky must execute this complete 4-step sequen
 
 ---
 
-See also: [[⚙️ Active Skills Architecture]] • [[📜 Historical Session Learnings]] • [[🤖 Subagent Delegation Protocol]]
+See also: [[⚙️ Active Skills Architecture]] • [[📜 Historical Session Learnings]] • [[🤖 Subagent Delegation Protocol]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]

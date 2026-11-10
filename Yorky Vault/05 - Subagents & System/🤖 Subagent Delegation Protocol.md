@@ -72,4 +72,4 @@ updated: 2026-10-22
    `[ASYNC DELEGATION BATCH COMPLETE — deleg_{ID}]`
 4. **NO Manual Chrome Launch or Process Killing**: Subagents must never call `taskkill` or execute `chrome.exe`.
 
-See also: [[⚙️ Active Skills Architecture]] • [[🔬 Pure CDP Pipeline Architecture]] • [[📜 Historical Session Learnings]]
+See also: [[⚙️ Active Skills Architecture]] • [[🔬 Pure CDP Pipeline Architecture]] • [[📜 Historical Session Learnings]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]

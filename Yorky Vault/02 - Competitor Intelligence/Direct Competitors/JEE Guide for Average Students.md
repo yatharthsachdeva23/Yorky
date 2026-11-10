@@ -5,7 +5,7 @@ handle: "@JeeGuideforAverageStudents"
 subscribers: "2.49K"
 college: "Self-prepared peer mentor"
 status: active
-updated: 2026-11-01
+updated: 2026-11-04
 ---
 
 # 🎯 Competitor Dossier: JEE Guide for Average Students
@@ -13,9 +13,9 @@ updated: 2026-11-01
 > **Parent Hub**: [[00 - Master Competitor Radar]]
 > **Classification**: **Direct Competitor** | **Handle**: `@JeeGuideforAverageStudents` | **Audience**: `2.49K` | **Pedigree**: Self-prepared peer mentor (AIR 12,337 / 98.653 percentile)
 
-## Snapshot (2026-11-01)
-- **Total videos**: 15 (stated by channel) | **Audited videos**: 10 | **Audited shorts**: 1
-- **Audience**: 2.49K subscribers
+## Snapshot (2026-11-04)
+- **Total videos**: 15 (lifetime channel total) | **Audited videos**: 14 | **Audited shorts**: 1 (100% of all public uploads)
+- **Audience**: 2.5K subscribers | 132K total channel views
 - **Cadence**: Infrequent / sporadic uploads (7 to 12 months between key videos)
 - **Classification**: Direct Competitor (100% JEE strategy/guidance; 0% teaching)
 

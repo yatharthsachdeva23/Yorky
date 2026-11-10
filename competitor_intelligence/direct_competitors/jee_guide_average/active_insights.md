@@ -1,8 +1,8 @@
 # Active Insights: JEE Guide for Average Students
-*Living battle card — updated 2026-11-01*
+*Living battle card — updated 2026-11-04*
 
 ## Classification
-**Direct Competitor** — 100% JEE strategy/guidance across all 10 audited videos + 1 short. Authentic peer mentor targeting middle-tier and struggling aspirants with realistic comeback plans and resource rationalization; zero classroom teaching.
+**Direct Competitor** — 100% JEE strategy/guidance across all 14 audited videos + 1 short (100% of channel lifetime uploads). Authentic peer mentor targeting middle-tier and struggling aspirants with realistic comeback plans and resource rationalization; zero classroom teaching.
 
 ## Hooks that work
 - **"Brutally Honest" / Reality checks**: "JEE 2026 ROADMAP | Brutally Honest Strategy to Crack IIT JEE" hit 38K views on a 2.49K sub channel (>15x subscriber multiplier).
