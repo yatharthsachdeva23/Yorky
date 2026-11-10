@@ -164,7 +164,7 @@ Every transcript is audited across three essential dimensions:
 
 During transcript analysis, Yorky handles topics through two distinct protocols:
 * **Case 1: Yatharth's Stance is Already Known**:
-  - Check the Established Perspectives Knowledge Base in `[[03 - Q&A with Yatharth]]`.
+  - Check Yatharth's master knowledge base in [[🧠 Yatharth Persona & Decision Scenarios]] (and [[🎭 Channel Persona & Bhaiya DNA]]).
   - Evaluate whether the competitor offers a genuinely new angle, empirical proof, or unique phrasing that could improve or expand Yatharth's stance.
   - *Action*: If a compelling update is identified, Yorky logs a **Stance Update Proposal** in `[[03 - Q&A with Yatharth]]`. If not, keep Yatharth's stance unchanged.
 * **Case 2: Yatharth's Stance is Unknown / Unrecorded**:
