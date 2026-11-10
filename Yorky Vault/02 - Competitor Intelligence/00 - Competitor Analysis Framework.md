@@ -311,14 +311,23 @@ When the 11-Subagent Production Pipeline is invoked in the future on its own pro
 
 ---
 
-## Phase 9: Output Generation & Living Battle Card Update
+## Phase 9: Output Generation & Multi-Tier Storage Architecture
 
-1. **Save Delta Snapshot**:
-   - Write to `competitor_intelligence/{zone}/{slug}/history/{YYYY-MM-DD}_delta.json`.
-2. **Update Living Battle Card**:
-   - Prepend date-stamped section in `competitor_intelligence/{zone}/{slug}/active_insights.md`.
-3. **Sync Obsidian Vault Dossier**:
-   - Update `subscribers`, `last_audit` date, and append the latest delta takeaways in `Yorky Vault/02 - Competitor Intelligence/{Direct,Indirect} Competitors/{Channel Name}.md`.
+Every completed audit strictly routes its findings into three dedicated storage tiers:
+
+### 1. Dedicated Channel-Specific Forensic Space (Per-Channel File System)
+Each tracked competitor owns a permanent isolated directory: `competitor_intelligence/{zone}/{slug}/`:
+* **Raw JSON Snapshot**: Save full machine-readable delta to `competitor_intelligence/{zone}/{slug}/history/{YYYY-MM-DD}_delta.json`.
+* **Living Battle Card**: Prepend a date-stamped tactical summary to `competitor_intelligence/{zone}/{slug}/active_insights.md` documenting new uploads, views, $VSR$, hook formulas, and comment signals specific to that channel.
+
+### 2. Dedicated Channel-Specific Vault Dossier (Obsidian Knowledge Base)
+Each competitor has its individual markdown profile in `Yorky Vault/02 - Competitor Intelligence/{Direct Competitors,Indirect Competitors}/{Channel Name}.md`:
+* Update frontmatter `subscribers`, `updated` date, and current upload counts.
+* Prepend the latest audit takeaways, packaging observations, and top-5 trajectory checks directly into that competitor's dedicated note.
+
+### 3. Decoupled Shared Intelligence Buffers (Cross-Channel Aggregation)
+* **Production Pipeline Buffer**: Vetted topic demands (Bucket B), winning 0–5s hooks, transcript pacing blueprints, and competitor pitfalls are deposited into **[[02 - Production Intelligence Reservoir]]** for future production batches.
+* **Persona & Editorial Buffer**: Any unresolved stance dilemma where Yatharth's perspective is needed is logged into **[[03 - Q&A with Yatharth]]** for asynchronous review.
 
 ---
 
