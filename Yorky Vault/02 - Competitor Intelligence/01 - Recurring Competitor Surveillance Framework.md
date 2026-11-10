@@ -140,10 +140,20 @@ When conducting a recurring audit on a channel, follow this standardized executi
   └─ Read existing dossier in Yorky Vault & last audit date.
   └─ Confirm Chrome CDP on port 9222.
 
-[Step 2: Delta Ingestion via Browser]
-  └─ Open YouTube `/videos` and `/shorts` sorted by Latest.
-  └─ Extract uploads published since the last audit date.
-  └─ Early Exit: If 0 new uploads, mark "Dormant / No Delta" and conclude immediately.
+[Step 2: Delta Ingestion, Trajectory Extremities & Top-5 Benchmark]
+  ├─ 2a. New Upload Delta: Extract uploads published since last audit (Title, URL, Views, VSR).
+  │      └─ Early Exit: If 0 new uploads, mark "Dormant / No Delta" and proceed to 2b & 2c.
+  ├─ 2b. Prior Breakout Extremities: Re-check previous audit's breakout videos using Title & URL (X ➔ Y).
+  │      ├─ Exponential Explosion: Diagnose viral driver (search/season/retention) ➔ Steal Pool.
+  │      └─ Catastrophic Flop: Diagnose failure mode (hook mismatch/fatigue) ➔ Shield Pool.
+  ├─ 2c. Top-5 All-Time Check: Inspect `/videos?sort=p` (Strictly Top 5 highest performing).
+  │      ├─ New Top-5 Entrant: Flag mega-breakout milestone for priority teardown.
+  │      └─ High Velocity in Top 5: Diagnose algorithmic recirculation or seasonal surge.
+  └─ 2d. Workflow Bifurcation Check:
+         ├─ Direct Competitor: Proceed immediately through Steps 3 to 8 (Full Audit).
+         └─ Indirect Competitor:
+              ├─ Directly Related Content: Proceed through Steps 3 to 8 (Full Audit).
+              └─ Non-Core Content: Log brief 3-line Trend Radar signal; defer deep teardown on-demand.
 
 [Step 3: Objective Packaging Extraction & Pattern Analysis]
   └─ Extract raw title copy, thumbnail composition, 0-5s on-screen text, first spoken line.

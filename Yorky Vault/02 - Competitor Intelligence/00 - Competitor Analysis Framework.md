@@ -13,6 +13,68 @@
 
 ---
 
+## ⚖️ Workflow Bifurcation: Direct vs. Indirect Competitor Protocol
+
+Tracked channels in [[00 - Master Competitor Radar]] are divided into Space 1 (Direct) and Space 2 (Indirect). While **Phase 0 (Pre-Flight)** and **Phase 1 (Dynamic Metrics Pulse)** are executed identically for all 39 channels, subsequent analytical depth is strictly bifurcated to maximize efficiency and strategic utility:
+
+```
+                  [Tracked Channel Audit Initiated]
+                                  │
+                                  ▼
+                  [Phase 0: Pre-Flight & Baseline]
+                  [Phase 1: Dynamic Metrics Pulse]
+                  [Phase 2: Upload Delta Isolation]
+                                  │
+          ┌───────────────────────┴───────────────────────┐
+          ▼                                               ▼
+[SPACE 1: DIRECT COMPETITORS]                  [SPACE 2: INDIRECT COMPETITORS]
+(Peer Mentors & Strategy Creators)             (Macro Authorities, Counselors, EdTech)
+          │                                               │
+          ▼                                               ▼
+[Full 9-Phase Comprehensive Audit]             Is the new content directly related
+• Full Packaging Teardown (Phases 3 & 4)       to our channel? (e.g. JEE strategy,
+• 4-Bucket Comment Mining (Phase 5)            marks roadmaps, study routines)
+• Creator Shifts Tracking (Phase 6)                       │
+• Full Spoken Transcript & Retention                      ├──► YES: [Branch A — Full Audit]
+  Architecture Teardown (Phase 7)                         │    Run Phases 3 to 7 identical
+• Actionable Synthesis & Reservoir (Phase 8)              │    to a Direct Competitor.
+                                                          │
+                                                          └──► NO: [Branch B — Trend Radar]
+                                                               • Skip deep transcript & comments.
+                                                               • Scan for breakout trends/topics
+                                                                 generating high audience love.
+                                                               • Log brief 3-line trend signal.
+                                                               • Deeper analysis deferred on-demand
+                                                                 ONLY if Yatharth decides to adapt.
+```
+
+### 1. Direct Competitor Protocol (Space 1 — Comprehensive Head-to-Head Audit)
+* **Scope**: Full, deep execution across **all phases (Phase 0 through Phase 9)**.
+* **Why**: Direct competitors compete 1-to-1 for the exact same viewer mindset (JEE score roadmaps, daily routines, drop-year recovery, 45s Shorts). We must achieve tactical superiority on hooks, delivery pacing, student pain points, and counter-positioning.
+* **Execution Requirements**:
+  - Full packaging teardown (visual contrast, exact 0–5s hook text and spoken opening).
+  - 4-Bucket comment mining prioritizing Pain Points (Bucket A) and Topic Requests (Bucket B).
+  - Complete spoken transcript extraction and retention analysis (Dimensions A, B, and C).
+  - Synthesis into The Steal, The Shield, and deposit into [[02 - Production Intelligence Reservoir]].
+
+### 2. Indirect Competitor Protocol (Space 2 — Selective & Trend-Radar Protocol)
+* **Scope**: Phase 0 & Phase 1 for all channels. Subsequent depth is strictly contingent on content relevance:
+* **Branch A: Content Directly Related to Our Channel (Full Audit)**:
+  - When an indirect creator (e.g. Aman Dhattarwal, MathonGo, Arvind Kalia) publishes a video or Short that directly overlaps with our editorial domain—such as a pure JEE score strategy, realistic daily routine, high-yield chapter roadmap, or study system that Yatharth could also post.
+  - **Action**: Run the **Full Comprehensive Audit (Phases 3 to 7)** on that specific upload to capture the packaging, comment demands, and spoken transcript blueprints.
+* **Branch B: Other / Non-Core Content (High-Level Trend Radar & Brief Logging)**:
+  - For broad counseling spreadsheets, multi-hour subject lectures, campus reviews, fest vlogs, or general tech/career videos:
+  - **Zero Deep Teardown**: Do **NOT** transcribe multi-hour lectures, parse 30+ comments, or execute deep retention chunking.
+  - **High-Level Trend Scan**: Simply scan whether any video/topic is generating massive viral traction ($VSR > 2\times$), breakout buzz, or intense audience appreciation.
+  - **Strategic Purpose**: Identify compelling cultural trends, relatable hooks, or high-resonance themes that deviate slightly from our core focus, but which Yatharth could occasionally adapt into a high-reach, relatable video or Short to capture top-of-funnel discovery.
+  - **Brief Logging**: Record only a concise 3-line entry in the delta log:
+    * *Title & Link*: Video title, URL, and VSR.
+    * *Trend Driver*: What is resonating with the audience / why is it blowing up?
+    * *Potential Relatable Angle*: How Yatharth could selectively adapt this trend for our channel.
+  - **On-Demand Deep Teardown**: Deep transcript extraction and retention breakdown are **deferred**. If and only if Yatharth decides to move forward with producing a video on that specific trend, Yorky revisits that video on demand to execute a deep Phase 7 audit.
+
+---
+
 ## Phase 0: Pre-Flight & Baseline Retrieval
 
 | Step | Action | Output |
@@ -37,17 +99,58 @@ Navigate to `https://www.youtube.com/@{handle}`. Inspect header via browser DOM 
 
 ---
 
-## Phase 2: Upload Delta Isolation (New Content Only)
+## Phase 2: Upload Delta Isolation & Prior Audit Trajectory Review
 
-Instead of re-analyzing old popular videos from 3 years ago, isolate strictly what was published **since the last audit date**:
+### 1. New Upload Delta Isolation (Since Last Audit)
+Instead of re-analyzing old popular videos from 3 years ago, isolate strictly what was published **between [Last Audit Date] and [Today]**:
 
 1. Navigate to `/videos?view=0&sort=dd` (Latest uploads) and `/shorts` (Latest shorts).
-2. Collect uploads published between **[Last Audit Date]** and **[Today]**.
-3. **Early Exit Rule**: If **zero new uploads** exist since last audit, log `"No new uploads since [Date] — Channel Dormant"`, update `last_checked` date, and conclude audit. Do not spend time analyzing unchanged channels.
+2. Collect uploads published since the last audit date.
+3. **Early Exit Rule**: If **zero new uploads** exist since last audit, log `"No new uploads since [Date] — Channel Dormant"`, update `last_checked` date, and proceed to the Trajectory Review below.
 4. If new uploads exist, record for each:
    - Video Title & URL
    - Publish date & duration
    - Current views & Views-to-Subscriber Ratio ($VSR = \text{Views} / \text{Subscribers}$)
+5. **Workflow Routing Check (Bifurcation Trigger)**:
+   - **Direct Competitor (Space 1)**: Proceed immediately with full comprehensive execution through Phase 3 to Phase 8.
+   - **Indirect Competitor (Space 2)**:
+     - *Directly related to our channel (strategy/roadmaps)*: Proceed with full audit (Phases 3 to 8).
+     - *Non-core content (lectures, campus fests, counseling lists)*: Execute **Branch B (High-Level Trend Radar)**. Log brief 3-line trend signal and conclude; defer deep teardown until Yatharth chooses to adapt the trend.
+
+---
+
+### 2. Prior Audit Trajectory & Extremities Review (Abnormal Growth vs. Stagnation Flop)
+In addition to capturing new uploads, Yorky must track the performance trajectory of the breakout videos analyzed in the **previous audit cycle**:
+
+> [!IMPORTANT] Anti-Hallucination Rule: Title & URL Logging Mandate
+> Yorky must **always record the exact Video Title and URL** of previously audited videos in the audit logs—**never rely on date alone**. This guarantees zero ambiguity, prevents agent hallucination, and enables instant direct browser navigation without re-scrolling.
+
+* **Check Baseline Delta**: Re-check views from previous audit count ($X$) to current count ($Y$) across the elapsed 15–30 day interval.
+* **Normal Expansion (Standard Shelf-Life)**:
+  - If views followed standard YouTube decay (steady plateauing after initial subscriber consumption) $\rightarrow$ Mark as `Normal Expansion / Standard Shelf-Life`. No action needed.
+* **The Extremities (When Performance Deviates Dramatically from Expectations)**:
+  - Whenever a prior audited video experiences an extreme deviation, Yorky must diagnose the root cause:
+  
+| Extremity Type | Observed Phenomenon | Diagnostic Mandate (Find the Root Cause) | Reservoir Action |
+|:---|:---|:---|:---|
+| **Extremity A: Exponential Explosion (Mega-Hit Outlier)** | Video did not plateau; views exploded exponentially far beyond expected range ($VSR$ doubled/tripled into long-tail recommendations). | **Why did it explode?**<br>1. *Evergreen Search Pull*: Did high-intent search terms sustain ongoing traffic?<br>2. *Seasonal Trigger*: Did exam calendar timing (e.g. forms released, 60-day mark) create fresh urgency?<br>3. *Algorithmic Retention*: Did high completion rates trigger broad browse recommendations? | Route the viral trigger into [[02 - Production Intelligence Reservoir\|The Steal Pool]] for Yatharth to adapt. |
+| **Extremity B: Catastrophic Flop (Stagnation Outlier)** | Video crashed immediately after the initial subscriber pop; views fell far below the creator's standard baseline ($VSR \ll 0.3\times$). | **Why did it fail so badly?**<br>1. *Bait-and-Switch Falloff*: Did the body fail to deliver on the hook, causing instant 10s viewer drop-off?<br>2. *Audience Fatigue / Rejection*: Did comments roast the advice as repetitive, toxic, or unhelpful?<br>3. *Perishable Angle*: Was the concept outdated or irrelevant to current student concerns? | Route the documented failure mode into [[02 - Production Intelligence Reservoir\|The Shield Pool]] to protect Yatharth from making the same mistake. |
+
+---
+
+### 3. Top-5 All-Time / Popular Benchmark & Velocity Check (Macro Horizon)
+In every recurring audit, Yorky must also perform a rapid macro health check by inspecting the creator's `/videos?view=0&sort=p` (Popular sort, limited strictly to the **Top 5 Highest Performing Videos**):
+
+* **Check 1: New Entrant in Top 5 (Mega-Breakout Alert)**:
+  - Has any newly published video (from the last 1–3 months) cracked the channel's all-time Top 5?
+  - *Strategic Meaning*: If yes, the creator has unlocked a structural viral breakthrough that outperformed years of channel history.
+  - *Action*: Flag immediately in the battle card and prioritize for a deep Phase 7 transcript teardown.
+* **Check 2: Velocity / Resurgence in Existing Top 5**:
+  - Compare view counts of the established Top 5 videos against the last audit ($X \rightarrow Y$).
+  - Did any older evergreen video suddenly accelerate ($2\times$ or $3\times$ higher growth than typical mature back-catalog trickle)?
+  - *Diagnostic Mandate*: Why did this mature video suddenly resurge? (e.g., YouTube algorithmic recirculation, seasonal exam deadline surge, or high search volume for a specific chapter).
+* **If Top-5 is Stable**:
+  - If the Top 5 list is unchanged and mature views are ticking up normally, mark as `Top-5 Benchmark Stable` and proceed. Keep this check lean—never audit beyond the Top 5.
 
 ---
 
