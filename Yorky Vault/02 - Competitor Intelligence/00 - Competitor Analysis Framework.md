@@ -92,18 +92,7 @@ Extract all packaging, visual, and performance data as it exists, without precon
 
 ---
 
-## Phase 5: Actionable Takeaways for Yatharth's Channel
-
-Direct translation for upcoming production:
-
-| Strategy Type | Definition | Example Application |
-|:---|:---|:---|
-| **The Steal (Adapt / Adopt)** | High-performing format or hook that worked well on their audience | If their "13 Chapters for 200 Marks" hit $1.5\times VSR$, adapt into a 45-second high-yield cutoff Short for `@yatharthsachdeva23`. |
-| **The Shield (Avoid)** | A mistake, weak packaging, or viewer complaint they suffered | If their 20-minute video felt like promo spam for a paid course, provide the transparent, free solution. |
-
----
-
-## Phase 6: 4-Bucket Comment Mining (On New Breakout Uploads)
+## Phase 5: 4-Bucket Comment Mining (On New Breakout Uploads)
 
 Navigate to the top-performing new upload, scroll the top 20–30 comments, and mine into four distinct buckets organized by analytical priority:
 
@@ -117,16 +106,46 @@ Navigate to the top-performing new upload, scroll the top 20–30 comments, and 
 
 ---
 
-## Phase 7: Competitor Move & Ecosystem Shift Detection
+## Phase 6: Competitor Moves & Ecosystem Shift Detection
 
-Check for strategic pivots since last audit:
-- Did they launch an owned course, test series, or mentorship app?
+Check for strategic pivots since the last audit:
+- Did they launch an owned course, test series, or mentorship app (e.g. OITS, RankBoost mentorship)?
 - Did they start a new recurring challenge series (e.g. "Winter Arc", "90-Day Challenge")?
-- Did they change their collaboration network or bring guest toppers?
+- Did they shift collaboration networks or bring guest authority toppers?
 
 ---
 
-## Phase 8: Output Generation
+## Phase 7: Actionable Intelligence Synthesis & Subagent Execution Loop
+
+This is where competitor intelligence translates directly into views and subscribers for Yatharth's channel (`@yatharthsachdeva23`). Synthesize findings from Phases 1–6 into immediate deliverables:
+
+### 1. The Strategy Synthesis Matrix
+| Output Type | Input Source | Concrete Extraction Rule | Example from Audit |
+|:---|:---|:---|:---|
+| **The Steal (Adapt & Adopt)** | Phase 3 (Winning Hooks) + Phase 4 (Patterns) | Take the core high-retention structural format ($VSR > 1.2\times$) and adapt it with Yatharth's authentic DTU IT perspective. | *Competitor's "13 Chapters for 200 Marks" ($1.5\times VSR$) ➔ Adapt into "The 10 High-Yield Chapters That Actually Clear Jan Mains Cutoff".* |
+| **The Shield (Avoid & Counter)** | Phase 4 (Deductions) + Phase 5 (Bucket D: Criticisms) | Isolate student complaints or competitor blind spots. Formulate an honest counter-narrative that builds authority. | *Students roasted competitor's "17-Hour Daily Study Plan" as toxic and fake ➔ Yatharth produces "The Honest 7-Hour Schedule for Droppers (Zero Burnout)".* |
+| **The Demand Capture** | Phase 5 (Bucket B: Topic Requests + Bucket A: Pain Points) | Extract the #1 repeatedly begged question in the comments. Since the competitor ignored it, Yatharth answers it directly. | *20+ comments asked "How to revise Class 11 while studying Class 12" ➔ Produce an immediate 45-second actionable roadmap Short.* |
+
+### 2. The 11-Subagent Handoff Protocol
+Once the synthesis is complete, the intelligence is passed directly into Yatharth's production pipeline:
+* **Handoff to Subagent 1 (Content Planner)**:
+  - Deliver 3 prioritized Shorts concepts based on Bucket A (Pain Points) and Bucket B (Topic Requests).
+  - Deliver target exam angle (e.g. January Attempt urgency, high-yield physics).
+* **Handoff to Subagent 2 (Script Writer)**:
+  - Deliver tested 0–5s hook formula (verbatim text overlay pattern + opening sentence structure).
+  - Inject the student's exact vocabulary mined from the comments to maximize psychological resonance.
+* **Handoff to Subagent 4 (Thumbnail & Visual Designer)**:
+  - Deliver thumbnail composition blueprint (high contrast, proof elements, scorecard framing).
+
+### 3. The Closed-Loop Validation Engine
+The intelligence cycle is not finished when the audit is saved. It forms an ongoing closed-loop:
+1. **Action Trigger**: Subagents produce and publish the counter-video or adapted Short.
+2. **Performance Benchmarking**: In the next bi-weekly pulse, track Yatharth's Short performance vs. the competitor's original video.
+3. **Loop Closure**: If Yatharth's Short achieves higher retention / view multiplier, the hook formula is permanently cataloged in `PROVEN_HOOK_TEMPLATES.md`. If it underperforms, the deduction is refined in Yorky's Auto-Learning Protocol.
+
+---
+
+## Phase 8: Output Generation & Living Battle Card Update
 
 1. **Save Delta Snapshot**:
    - Write to `competitor_intelligence/{zone}/{slug}/history/{YYYY-MM-DD}_delta.json`.

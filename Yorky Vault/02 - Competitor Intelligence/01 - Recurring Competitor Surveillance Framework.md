@@ -133,31 +133,38 @@ A channel's classification is **ONLY** re-evaluated if a sustained category drif
 
 ## 🛠️ 4. Standard Operating Procedure (SOP) for Yorky & Subagents
 
-When conducting a recurring audit on a channel, follow this sequence:
+When conducting a recurring audit on a channel, follow this standardized execution sequence:
 
 ```
-[Step 1: Check History]
-  └─ Load `history/` and read the last audit date.
+[Step 1: Check History & Baseline]
+  └─ Read existing dossier in Yorky Vault & last audit date.
+  └─ Confirm Chrome CDP on port 9222.
 
 [Step 2: Delta Ingestion via Browser]
   └─ Open YouTube `/videos` and `/shorts` sorted by Latest.
-  └─ Collect all uploads published since the last audit date.
-  └─ If no new uploads: log "Dormant / No Delta" and conclude.
+  └─ Extract uploads published since the last audit date.
+  └─ Early Exit: If 0 new uploads, mark "Dormant / No Delta" and conclude immediately.
 
-[Step 3: Identify Top & Flop Outliers]
-  └─ Rank delta videos by views.
-  └─ Isolate 1 Breakout Video ($VSR > 1.5\times$) and 1 Low-Performing Video.
+[Step 3: Objective Packaging Extraction & Pattern Analysis]
+  └─ Extract raw title copy, thumbnail composition, 0-5s on-screen text, first spoken line.
+  └─ Calculate VSR = Views / Subscribers.
+  └─ Analyze patterns; conditionally deduce flaws/bottlenecks ONLY if evidence warrants.
 
-[Step 4: Comment Teardown (2-Minute Audit)]
-  └─ Navigate to the Breakout Video.
-  └─ Scroll to load 20–30 top comments.
-  └─ Extract top 3 Aspirant Pain Points, top 2 Topic Demands, and any Creator Criticisms.
+[Step 4: 4-Bucket Comment Mining (Breakout Upload)]
+  └─ Primary Focus: Extract Bucket A (Pain Points) and Bucket B (Topic Requests).
+  └─ Supporting Signals: Extract Bucket C (Creator Praise) and Bucket D (Criticisms/Skepticism).
 
-[Step 5: Write Date-Stamped Delta Snapshot]
-  └─ Save to `competitor_intelligence/{space}/{slug}/history/{YYYY-MM-DD}_delta.json`.
+[Step 5: Actionable Intelligence Synthesis (Phase 7)]
+  └─ Define The Steal: High-retention hook/concept adapted for Yatharth (@yatharthsachdeva23).
+  └─ Define The Shield: Flaw/turn-off to avoid, deduced from data analysis.
+  └─ Dispatch to Subagents 1 & 2 (Content Planner & Script Writer) for 3 Shorts briefs.
 
-[Step 6: Update Vault Battle Card]
-  └─ Prepend findings into `active_insights.md` and update `Yorky Vault/.../{Channel Name}.md`.
+[Step 6: Output Generation & Battle Card Update]
+  └─ Save snapshot: `competitor_intelligence/{space}/{slug}/history/{YYYY-MM-DD}_delta.json`.
+  └─ Prepend findings into `active_insights.md` and sync `Yorky Vault/.../{Channel Name}.md`.
+
+[Step 7: Closed-Loop Performance Validation]
+  └─ Track Yatharth's published Short against competitor baseline in subsequent pulse.
 ```
 
 ---
