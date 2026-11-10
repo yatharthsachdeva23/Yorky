@@ -154,16 +154,24 @@ When conducting a recurring audit on a channel, follow this standardized executi
   └─ Primary Focus: Extract Bucket A (Pain Points) and Bucket B (Topic Requests).
   └─ Supporting Signals: Extract Bucket C (Creator Praise) and Bucket D (Criticisms/Skepticism).
 
-[Step 5: Actionable Intelligence Synthesis (Phase 7)]
-  └─ Define The Steal: High-retention hook/concept adapted for Yatharth (@yatharthsachdeva23).
-  └─ Define The Shield: Flaw/turn-off to avoid, deduced from data analysis.
-  └─ Dispatch to Subagents 1 & 2 (Content Planner & Script Writer) for 3 Shorts briefs.
+[Step 5: Ecosystem & Competitor Shift Tracking (Non-Exhaustive)]
+  └─ Monitor strategic pivots: product/course launches, series shifts, collab changes, or funnel moves (illustrative examples, not limited to these alone).
 
-[Step 6: Output Generation & Battle Card Update]
+[Step 6: Full Transcript Extraction & Retention Analysis (Phase 7)]
+  └─ Fetch full spoken transcript of breakout upload.
+  └─ Audit Dimension A: Factuality, depth, and substance vs. fluff.
+  └─ Audit Dimension B: Pacing, 5–15s bridge, chapter chunking, retention anchors vs. leaks.
+
+[Step 7: Actionable Synthesis & Reservoir Deposit (Phase 8)]
+  └─ Synthesize The Steal (proven hook & pacing format) and The Shield (mistakes/fluff to avoid).
+  └─ Deposit vetted findings directly into [[02 - Production Intelligence Reservoir]].
+  └─ NO DIRECT PUSH to 11-subagent pipeline.
+
+[Step 8: Output Generation & Battle Card Update]
   └─ Save snapshot: `competitor_intelligence/{space}/{slug}/history/{YYYY-MM-DD}_delta.json`.
   └─ Prepend findings into `active_insights.md` and sync `Yorky Vault/.../{Channel Name}.md`.
 
-[Step 7: Closed-Loop Performance Validation]
+[Step 9: Closed-Loop Performance Validation]
   └─ Track Yatharth's published Short against competitor baseline in subsequent pulse.
 ```
 
@@ -191,21 +199,32 @@ When conducting a recurring audit on a channel, follow this standardized executi
 
 ---
 
-## 🚀 6. Integration with Yatharth's 11-Subagent Production Pipeline
+## 🚀 6. Decoupled Production Architecture: The Common Intelligence Reservoir
 
-This framework feeds directly into the content creation engine:
+Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** directly execute each other. They interact asynchronously through a dedicated common workspace:
 
 ```
-[Recurring Competitor Surveillance]
-                ↓
-    (Extracts Pain Points + Viral Hooks)
-                ↓
-[Subagent 1: Content Planner]
-  └─ Converts comment requests into 3 weekly Shorts topics.
-                ↓
-[Subagent 2: Script Writer]
-  └─ Employs tested 0-5s visual hook formulas (contrast, myth-bust, timeline).
-  └─ Solves the exact frustration identified in competitor comments.
+┌─────────────────────────────────┐
+│ Recurring Competitor Audit      │
+│ (Yorky / Periodic Surveillance) │
+└────────────────┬────────────────┘
+                 │ (Inbound Deposit: Hooks, Topics, Blueprints, Shields)
+                 ▼
+┌────────────────────────────────────────────────────────┐
+│      02 - Production Intelligence Reservoir            │
+│  • The Demand Pool (Bucket A & B Student Requests)     │
+│  • The Steal Pool (Tested 0-5s Hooks & Overlays)       │
+│  • Retention Blueprints (Phase 7 Transcript Pacing)    │
+│  • The Shield Pool (Competitor Flaws & Mistakes Avoided)│
+└────────────────┬───────────────────────────────────────┘
+                 │ (Async Inbound Pull: When new video/Short batch runs)
+                 ▼
+┌─────────────────────────────────┐
+│ 11-Subagent Production Pipeline │
+│ ├─ Subagent 1: Content Planner  │ ──▶ Pulls high-demand topics & hooks
+│ ├─ Subagent 2: Script Writer    │ ──▶ Pulls transcript pacing blueprints
+│ └─ Subagent 4: Thumbnail Design │ ──▶ Pulls contrast & proof formulas
+└─────────────────────────────────┘
 ```
 
-See also: [[00 - Master Competitor Radar]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]
+See also: [[00 - Master Competitor Radar]] • [[02 - Production Intelligence Reservoir]] • [[🤖 11-Subagent Production Pipeline Architecture]] • [[📐 Obsidian Vault Architecture & Formatting Standard]]

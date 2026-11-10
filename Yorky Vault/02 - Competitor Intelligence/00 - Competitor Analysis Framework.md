@@ -108,44 +108,90 @@ Navigate to the top-performing new upload, scroll the top 20–30 comments, and 
 
 ## Phase 6: Competitor Moves & Ecosystem Shift Detection
 
-Check for strategic pivots since the last audit:
-- Did they launch an owned course, test series, or mentorship app (e.g. OITS, RankBoost mentorship)?
-- Did they start a new recurring challenge series (e.g. "Winter Arc", "90-Day Challenge")?
-- Did they shift collaboration networks or bring guest authority toppers?
+Check for significant strategic pivots, business model changes, or content shifts since the last audit.
+
+> [!NOTE] Illustrative Scope (Non-Exhaustive)
+> The items below are representative examples to guide observation, but detection is **not limited to these alone**. Track any meaningful shift in how the creator operates, monetizes, or positions themselves in the ecosystem.
+
+* **Product & Monetization Pivots (Examples)**:
+  - Launching an owned course, test series, mentorship platform, or study app (e.g., *Oxygen Invincible Test Series*, *RankBoost Mentorship*, *selfpadhai.in*).
+  - Introducing new affiliate arrangements, brand sponsorships, paid Telegram groups, or merchandise.
+* **Content Programming & Series Shifts (Examples)**:
+  - Starting or sunsetting recurring challenge formats (e.g., *"Winter Arc"*, *"90-Day Jan Attempt Roadmap"*, *"Score Booster Challenge"*).
+  - Sudden format experiments (e.g., pivoting to livestreams, podcasts, reaction videos, or study-with-me marathons).
+* **Network, Authority & Collaboration Changes (Examples)**:
+  - Bringing new guest educators, coaching faculty, or national toppers (e.g., HC Verma podcast, AIR 1 interviews).
+  - Joining or leaving creator collectives, coaching tie-ups (e.g., PW, Unacademy partnerships), or agency networks.
+* **Audience & Funnel Redirection (Examples)**:
+  - Pushing aggressive off-platform funnels (e.g., WhatsApp channels, pinned Google Forms, Discord servers).
+  - Any other notable strategic move that signals a shift in the creator's operational direction.
 
 ---
 
-## Phase 7: Actionable Intelligence Synthesis & Subagent Execution Loop
+## Phase 7: Full Transcript Extraction & Retention Architecture (Beyond the Hook)
 
-This is where competitor intelligence translates directly into views and subscribers for Yatharth's channel (`@yatharthsachdeva23`). Synthesize findings from Phases 1–6 into immediate deliverables:
+> [!IMPORTANT] The Retention Philosophy: The Hook Attracts, The Transcript Retains
+> In Phases 3 & 4, we analyzed the click packaging and the opening 0–5 second hook (the "advertisement" that drives CTR). 
+> 
+> However, **viewer retention, watch time, and subscriber loyalty are determined entirely by the substance of the whole video**. If the advice is superficial, inaccurate, or unstructured, the viewer drops off immediately regardless of how viral the hook was. 
+> 
+> In Phase 7, we fetch the **full spoken transcript** of the breakout video/Short and analyze its retention architecture and value delivery.
+
+### 1. Transcript Retrieval Protocol
+- Open the breakout video/Short via browser CDP.
+- Open YouTube's built-in transcript drawer (`...` ➔ *Show transcript*) or extract CC subtitles.
+- Extract the complete timestamped spoken text into the audit record.
+
+### 2. The Two Core Dimensions of Transcript Analysis
+Every transcript is audited across two essential dimensions:
+
+#### Dimension A: Factuality, Depth & Value Substance (Are they actually telling something good?)
+1. **Core Recommendation / Framework**: What exact study technique, chapter list, question target, or routine is the creator recommending?
+2. **Substance vs. Fluff Ratio**: Is the advice concrete, mathematical, and actionable (e.g., *"Solve 45 questions of 2021–2024 Mains PYQs in 90-minute blocks"*), or is it generic motivational filler (*"Believe in yourself and work hard"* )?
+3. **Accuracy & Realism Check**: Is the advice factually sound for JEE, or is it setting students up for failure (e.g. promoting 18-hour impossible timetables or claiming 200+ in 10 days from zero)?
+
+#### Dimension B: Narrative Pacing & Retention Architecture (How do they keep viewers watching?)
+1. **The Bridge (Seconds 5 to 15)**: How smoothly does the creator transition from the shock hook into the core thesis without losing momentum?
+2. **Information Chunking & Pattern Interrupts**: How is the body divided? Does the creator use numbered steps, visual resets, or change vocal inflection every 15–20 seconds to prevent cognitive fatigue?
+3. **The Payoff / Climax**: Does the video actually deliver on the promise made in the title and hook, or is the payoff withheld/anticlimactic?
+4. **Retention Anchors vs. Retention Leaks**:
+   - **Retention Anchors (What kept them)**: Transparent personal anecdotes, clean structured lists, counter-intuitive reality checks.
+   - **Retention Leaks (Where they drop off)**: Rambling tangents, sudden mid-video sponsorship plugs, repetitive restatements.
+
+---
+
+## Phase 8: Actionable Intelligence Synthesis & Subagent Execution Loop
+
+This is where competitor intelligence translates directly into views and subscribers for Yatharth's channel (`@yatharthsachdeva23`). Synthesize findings from Phases 1–7 (Hook + Substance + Audience Reaction) into immediate deliverables:
 
 ### 1. The Strategy Synthesis Matrix
 | Output Type | Input Source | Concrete Extraction Rule | Example from Audit |
 |:---|:---|:---|:---|
-| **The Steal (Adapt & Adopt)** | Phase 3 (Winning Hooks) + Phase 4 (Patterns) | Take the core high-retention structural format ($VSR > 1.2\times$) and adapt it with Yatharth's authentic DTU IT perspective. | *Competitor's "13 Chapters for 200 Marks" ($1.5\times VSR$) ➔ Adapt into "The 10 High-Yield Chapters That Actually Clear Jan Mains Cutoff".* |
-| **The Shield (Avoid & Counter)** | Phase 4 (Deductions) + Phase 5 (Bucket D: Criticisms) | Isolate student complaints or competitor blind spots. Formulate an honest counter-narrative that builds authority. | *Students roasted competitor's "17-Hour Daily Study Plan" as toxic and fake ➔ Yatharth produces "The Honest 7-Hour Schedule for Droppers (Zero Burnout)".* |
+| **The Steal (Adapt & Adopt)** | Phase 3 (Hooks) + Phase 7 (Transcript Substance) | Take the winning hook structure AND the best transcript delivery format, adapting it with Yatharth's authentic DTU IT perspective. | *Competitor's "13 Chapters for 200 Marks" ($1.5\times VSR$) ➔ Adapt into "The 10 High-Yield Chapters That Actually Clear Jan Mains Cutoff" using their clean chunking format.* |
+| **The Shield (Avoid & Counter)** | Phase 4 (Deductions) + Phase 5 (Criticisms) + Phase 7 (Retention Leaks) | Isolate student complaints, fluff in transcripts, or competitor blind spots. Formulate an honest counter-narrative that builds authority. | *Students roasted competitor's "17-Hour Daily Study Plan" as toxic and fake ➔ Yatharth produces "The Honest 7-Hour Schedule for Droppers (Zero Burnout)".* |
 | **The Demand Capture** | Phase 5 (Bucket B: Topic Requests + Bucket A: Pain Points) | Extract the #1 repeatedly begged question in the comments. Since the competitor ignored it, Yatharth answers it directly. | *20+ comments asked "How to revise Class 11 while studying Class 12" ➔ Produce an immediate 45-second actionable roadmap Short.* |
 
-### 2. The 11-Subagent Handoff Protocol
-Once the synthesis is complete, the intelligence is passed directly into Yatharth's production pipeline:
-* **Handoff to Subagent 1 (Content Planner)**:
-  - Deliver 3 prioritized Shorts concepts based on Bucket A (Pain Points) and Bucket B (Topic Requests).
-  - Deliver target exam angle (e.g. January Attempt urgency, high-yield physics).
-* **Handoff to Subagent 2 (Script Writer)**:
-  - Deliver tested 0–5s hook formula (verbatim text overlay pattern + opening sentence structure).
-  - Inject the student's exact vocabulary mined from the comments to maximize psychological resonance.
-* **Handoff to Subagent 4 (Thumbnail & Visual Designer)**:
-  - Deliver thumbnail composition blueprint (high contrast, proof elements, scorecard framing).
+### 2. Deposit into the Central Production Intelligence Reservoir
+> [!IMPORTANT] Architectural Decoupling: Zero Direct Subagent Push
+> Under NO circumstances does a competitor audit push data directly into the 11-subagent pipeline or trigger subagents during an audit run. Competitor surveillance and content production operate on completely independent schedules.
 
-### 3. The Closed-Loop Validation Engine
-The intelligence cycle is not finished when the audit is saved. It forms an ongoing closed-loop:
-1. **Action Trigger**: Subagents produce and publish the counter-video or adapted Short.
-2. **Performance Benchmarking**: In the next bi-weekly pulse, track Yatharth's Short performance vs. the competitor's original video.
-3. **Loop Closure**: If Yatharth's Short achieves higher retention / view multiplier, the hook formula is permanently cataloged in `PROVEN_HOOK_TEMPLATES.md`. If it underperforms, the deduction is refined in Yorky's Auto-Learning Protocol.
+Instead of a real-time push, Yorky deposits the synthesized findings into the **dedicated common workspace**:
+📁 **[[02 - Production Intelligence Reservoir]]** (`Yorky Vault/02 - Competitor Intelligence/02 - Production Intelligence Reservoir.md`).
+
+The audit appends findings to three dedicated sections in the Reservoir:
+1. **The Demand Pool (Section 1)**: Appends new verified student topic requests and pain points mined from Bucket A & B.
+2. **The Steal Pool (Section 2 & 3)**: Appends verified winning hook copy, 0–5s visual overlays, and transcript retention blueprints ($VSR > 1.2\times$).
+3. **The Shield Pool (Section 4)**: Appends documented competitor pitfalls, toxic timetable claims, or audience friction points to guard against.
+
+### 3. Future Production Consumption by Subagent 1 (Async Pull Model)
+When the 11-Subagent Production Pipeline is invoked in the future on its own production schedule:
+- **Subagent 1 (Content Planner)** independently opens [[02 - Production Intelligence Reservoir]] to inspect the highest-priority topic demands and proven hook templates.
+- **Subagent 2 (Script Writer)** pulls transcript pacing blueprints and student pain vocabularies directly from the Reservoir.
+- **No Direct Connection**: The Reservoir serves as the permanent, accessible buffer connecting surveillance intelligence with creative production.
 
 ---
 
-## Phase 8: Output Generation & Living Battle Card Update
+## Phase 9: Output Generation & Living Battle Card Update
 
 1. **Save Delta Snapshot**:
    - Write to `competitor_intelligence/{zone}/{slug}/history/{YYYY-MM-DD}_delta.json`.
