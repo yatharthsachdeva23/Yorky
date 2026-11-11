@@ -228,7 +228,7 @@ Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** direc
                  ├──► If novel creator stance/claim detected:
                  │    ▼
                  │ ┌────────────────────────────────────────────────────────┐
-                 │ │ 03 - Q&A with Yatharth (Asynchronous Alignment Space)  │
+                 │ │ 04 - Q&A with Yatharth (Asynchronous Alignment Space)  │
                  │ │ • Case 1: Yatharth's Stance Known ➔ Propose nuance    │
                  │ │ • Case 2: Yatharth's Stance Unknown ➔ Ask Yatharth    │
                  │ │ • Yatharth reviews & marks [APPROVED/MODIFIED/REJECTED]│
@@ -236,7 +236,7 @@ Competitor Surveillance and the 11-Subagent Production Pipeline do **NOT** direc
                  │                              │ (Only Approved/Modified Insights)
                  ▼                              ▼
 ┌────────────────────────────────────────────────────────────────────────┐
-│               02 - Production Intelligence Reservoir                   │
+│               03 - Production Intelligence Reservoir                   │
 │  • The Demand Pool (Bucket A & B Student Requests)                     │
 │  • The Steal Pool (Tested 0-5s Hooks & Overlays)                       │
 │  • Retention Blueprints (Phase 7 Transcript Pacing)                    │
