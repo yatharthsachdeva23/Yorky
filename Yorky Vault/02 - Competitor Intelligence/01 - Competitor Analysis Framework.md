@@ -125,7 +125,8 @@ In addition to capturing new uploads, Yorky must track the performance trajector
 > [!IMPORTANT] Anti-Hallucination Rule: Title & URL Logging Mandate
 > Yorky must **always record the exact Video Title and URL** of previously audited videos in the audit logs—**never rely on date alone**. This guarantees zero ambiguity, prevents agent hallucination, and enables instant direct browser navigation without re-scrolling.
 
-* **Check Baseline Delta**: Re-check views from previous audit count ($X$) to current count ($Y$) across the elapsed 15–30 day interval.
+* **Check Baseline Delta**: Re-check views from previous audit count ($X$) to current count ($Y$) across the elapsed 15–30 day interval (pull $X$ from the existing Vault dossier or prior snapshot).
+* **Baseline Context Rule (Long-Form vs. Shorts Subscribers)**: When evaluating Extremities on a long-form video, compare its views against **both** total subscriber $VSR$ **and** the channel's established long-form Top-5 / recent baseline. On channels with Shorts-driven subscriber counts (e.g., 470K subs where Top-5 long-form videos are 48K–67K), a 135K long-form upload ($0.29\times$ subscriber VSR) is a **Top-5 Long-Form Breakout**, NOT a flop.
 * **Normal Expansion (Standard Shelf-Life)**:
   - If views followed standard YouTube decay (steady plateauing after initial subscriber consumption) $\rightarrow$ Mark as `Normal Expansion / Standard Shelf-Life`. No action needed.
 * **The Extremities (When Performance Deviates Dramatically from Expectations)**:
@@ -273,10 +274,11 @@ During transcript analysis, Yorky handles topics through two distinct protocols:
 * **Case 1: Yatharth's Stance is Already Known**:
   - Check Yatharth's master knowledge base in [[🧠 Yatharth Persona & Decision Scenarios]] (and [[🎭 Channel Persona & Bhaiya DNA]]).
   - Evaluate whether the competitor offers a genuinely new angle, empirical proof, or unique phrasing that could improve or expand Yatharth's stance.
-  - *Action*: If a compelling update is identified, Yorky logs a **Stance Update Proposal** in `[[04 - Q&A with Yatharth]]`. If not, keep Yatharth's stance unchanged.
+  - *Action*: If a compelling update is identified, Yorky logs a **Stance Update Proposal** in `[[04 - Q&A with Yatharth]]`. If not, keep Yatharth's stance unchanged (no Q&A row needed).
 * **Case 2: Yatharth's Stance is Unknown / Unrecorded**:
   - If the competitor presents advice on a topic where Yatharth's personal opinion is not yet logged, Yorky **never invents or assumes** Yatharth's take.
   - *Action*: Yorky extracts the competitor's core thesis and logs a **Stance Clarification Query** in `[[04 - Q&A with Yatharth]]` for Yatharth to answer asynchronously in his free time.
+  - *(Note: Logging to `04 - Q&A with Yatharth` is **conditional** — only add entries when a transcript actually surfaces a Case 1 or Case 2 dilemma; do not force empty or artificial Q&A rows.)*
 * **The Final Verdict Rule**:
   - `[APPROVED]`: Angle is verified and moves to the Steal Pool in `[[03 - Production Intelligence Reservoir]]`.
   - `[MODIFIED]`: Yatharth provides his nuanced take, which guides future scripting.
