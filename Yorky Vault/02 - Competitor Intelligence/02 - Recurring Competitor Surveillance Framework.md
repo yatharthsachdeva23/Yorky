@@ -86,6 +86,10 @@ Viewers decide whether to stay or swipe within the first 3 to 5 seconds. Analyze
 ### Pillar 4: Comment Section & Aspirant Demand Mining
 The comment section is the most undervalued intelligence asset in the ecosystem. Extract comments across four distinct buckets, divided by analytical priority:
 
+* **Comment Sampling Rule**:
+  * **Small Creators / Low-Volume Videos**: Mine **all available comments**, as genuine aspirants often leave high-signal requests even in small comment sections.
+  * **Large Creators / Mega-Videos (1,000+ Comments)**: Sample **~50 representative comments** (mix of top-liked and recent) to capture the audience pulse cleanly without noise or token bloat.
+
 #### 🌟 Primary Focus (High Strategic Value)
 | Bucket | What to Look For | Value to Yatharth |
 | :--- | :--- | :--- |

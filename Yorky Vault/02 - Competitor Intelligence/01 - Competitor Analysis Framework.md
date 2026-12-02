@@ -197,7 +197,11 @@ Extract all packaging, visual, and performance data as it exists, without precon
 
 ## Phase 5: 4-Bucket Comment Mining (On New Breakout Uploads)
 
-Navigate to the top-performing new upload, scroll the top 20–30 comments, and mine into four distinct buckets organized by analytical priority:
+Navigate to the top-performing new upload and mine comments into four distinct buckets organized by analytical priority:
+
+* **Comment Sampling Rule (Scale-Adaptive Extraction)**:
+  * **Small Creators / Low-Volume Videos**: Mine **all available comments** (even if there are only a handful). On smaller channels, genuine students frequently leave specific questions, anxieties, and topic requests with high signal.
+  * **Large Creators / High-Volume Videos (1,000+ Comments)**: Do not scrape or read the entire thread. Sample **~50 mixed comments** (combining top-engaged and recent comments) to capture the overall audience pulse and demand without token bloat.
 
 ### 🌟 High-Priority Core Signals (Highest Strategic Value)
 1. **Bucket A: Aspirant Pain Points (Primary Focus)**: Real student anxieties, emotional bottlenecks, and prep roadblocks (*"Bhaiya, marks stuck at 120 in Allen mocks"*, *"Backlogs piling up in Organic Chemistry"*). Directly fuels Yatharth's upcoming empathetic hooks.
